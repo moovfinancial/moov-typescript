@@ -1,4 +1,4 @@
-speakeasyVersion: 1.811.0
+speakeasyVersion: 1.814.2
 sources:
     latest:
         sourceNamespace: typescript-v2026.10.00
@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:8e0ec91f4b367d0025157231198fcb54ef3e11e35a6fa0211042b0bfe2d1a10f
         sourceBlobDigest: sha256:0207b20dcf0a60ea39b2e31d9f3fac68de39df7bf1a8c9af9185c601d8bc1934
         codeSamplesNamespace: v2026.10.00-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:3e7cb95ae3b4e46abdf4b3ee1e8ac3cebdba37ac0c899eff9a09b8729f9b4f19
+        codeSamplesRevisionDigest: sha256:036d977bb88896840d1bdd153dce4751fb1c5a3021ee857265f998b6ad6d40ad
     moov:
         source: latest
         sourceNamespace: api-latest

@@ -45,10 +45,12 @@ export const MicroDepositValidationError$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new MicroDepositValidationError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new MicroDepositValidationError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

@@ -60,10 +60,12 @@ export const Cancellation$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new Cancellation(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new Cancellation(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

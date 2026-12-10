@@ -86,10 +86,12 @@ export const CreateInvoiceError$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new CreateInvoiceError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new CreateInvoiceError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

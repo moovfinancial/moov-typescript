@@ -3,17 +3,17 @@ id: 14ab5d0c-dee4-4376-a445-53afe1ba3300
 management:
   docChecksum: 044f221026867ee91819675c232d5ccf
   docVersion: v2026.10.00
-  speakeasyVersion: 1.811.0
-  generationVersion: 2.968.1
-  releaseVersion: 26.10.0-dev.11
-  configChecksum: 68fb96794689d2b5debe38ae0c484df3
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 26.10.0
+  configChecksum: 1462252db94f953d584c7dce1831ac28
   repoURL: https://github.com/moovfinancial/moov-typescript.git
   installationURL: https://github.com/moovfinancial/moov-typescript
   published: true
 persistentEdits:
-  generation_id: 15110b3a-4cd3-425d-922e-7a532ab3393f
-  pristine_commit_hash: 7d3da7f67262ee8149a17487b100e3162080f497
-  pristine_tree_hash: 854eda11ad3399a8cd2c0f7b95cca81e57d13c62
+  generation_id: a993b46e-e133-4bf1-ac87-77aeb20903a1
+  pristine_commit_hash: 425541c68b754798aba04931f32c3e1334f0912a
+  pristine_tree_hash: 7e43d83c5f19c985c6f3e5d32c8e390dd5598c83
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -5345,12 +5345,12 @@ trackedFiles:
     pristine_git_object: 77daecd56bbf85997f566635dde43f16bb41c3c5
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:573ad3738650bb14c8735cc207bd04cedee0defd
-    pristine_git_object: bbb39ed3df397f825aa68067a80d0db557c8682b
+    last_write_checksum: sha1:3c62225b893f77c5db8f2bfe916ef6cdbc2c7d14
+    pristine_git_object: 2321b22b304ce0f97b65cb3475568b24514367fc
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:3176b701c418f35c0227bac626fc3ff25a72ac6e
-    pristine_git_object: bbed4e3b348afb2e79fabfbf8a98363c64947274
+    last_write_checksum: sha1:527e59c48486163e6a3b2480d166b82f1067d5b7
+    pristine_git_object: faaa7204e8d0e2a6469492a8c4e3ddf495e4e497
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:f1a89ae47767866c800c98a98c1ab3ac06a9baf7
@@ -6217,8 +6217,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:8eae2ce82ec356e0dca45a91156187a75dcec98b
-    pristine_git_object: 65c38aed29db1dce9e3587c3c4c8a60a7a45ecb4
+    last_write_checksum: sha1:c67c8eb49e7fcf876bba6512c8edeb6681b7bf4a
+    pristine_git_object: 7310012f5767b0b3b799c9866f6ff2974a0b3930
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -6289,8 +6289,8 @@ trackedFiles:
     pristine_git_object: 0955a573c2ce989d63c737410ab8cc28706d9f74
   src/mcp-server/mcp-server.ts:
     id: aabbc4ab07c1
-    last_write_checksum: sha1:d649f814fcc5baea2f5b409887b85c71559b1aff
-    pristine_git_object: 989c0a1499ad0169f0db9a3eed784084fba381f0
+    last_write_checksum: sha1:d54ca0ce56ad7dbbe8ba545a6a47dd8c6310f799
+    pristine_git_object: 94534a74f03f9a3fe3016057fd213a28ac6a6469
   src/mcp-server/prompts.ts:
     id: 26f3d73cbf31
     last_write_checksum: sha1:1474437c4dc07eea051be8de63cf7718bdd1161f
@@ -6305,8 +6305,8 @@ trackedFiles:
     pristine_git_object: c25696d4c4f70e081fa5d87ad6891874c509a577
   src/mcp-server/server.ts:
     id: 2784dd48e82a
-    last_write_checksum: sha1:37790b2b3696b4534a67ff315eff51d5772be67c
-    pristine_git_object: 0e82974ffec02c58989914541b36048afe983a6b
+    last_write_checksum: sha1:35d2f6b671e8837b96da09f0994c20ca8d50deb1
+    pristine_git_object: 850ef3113fd38254b31202e27cb7196b816929f5
   src/mcp-server/shared.ts:
     id: 074e80d4be1e
     last_write_checksum: sha1:c4c1d8169a3a283584b8f13ea1533e438fe6fd69
@@ -10061,300 +10061,300 @@ trackedFiles:
     pristine_git_object: 9caabc9e525ec96c5773a85ce86c5773ee4a7324
   src/models/errors/accountterminalapplicationerror.ts:
     id: 19aeefe86138
-    last_write_checksum: sha1:c2ac4058e296871247c75368a7f4a1495b39adbe
-    pristine_git_object: 82853449b430a401fd8472cd88463276be08fcdc
+    last_write_checksum: sha1:7885e7f4ce570dd5f9abf6d71b79bac751357fe9
+    pristine_git_object: 4ad951cc6e5dd84d6288f49d2c64bc2ddacc523c
   src/models/errors/addcapabilitieserror.ts:
     id: 1979f71c251c
-    last_write_checksum: sha1:c24e6140e62fea56c95ad9886f9e1f7494d1fd5d
-    pristine_git_object: 46b46939ebedef848686e70527b8f24cfbf42152
+    last_write_checksum: sha1:114000721beb0e166cb892f1c31c47e9d16857b7
+    pristine_git_object: 43b8518af2ede14d41eb7a3d22ad7110057456fe
   src/models/errors/apierror.ts:
     id: e2280e075454
     last_write_checksum: sha1:57f0ec2250c5c811131839170e0479c1cda9f05f
     pristine_git_object: aece3858991d59c4ec1f0209327f878451104697
   src/models/errors/assigncountrieserror.ts:
     id: 54185abbd981
-    last_write_checksum: sha1:90b522fc64986b6496a9b9690ab18cb84b840858
-    pristine_git_object: 632e352f7c8e9f2857c67278a13b2e35d6ae556d
+    last_write_checksum: sha1:cb36cebc007e0c61ca7ef99f7dafc4ab82ada690
+    pristine_git_object: 130ab16857768af87f594070c299a6a41ae146b7
   src/models/errors/authorizationsimulationvalidationerror.ts:
     id: 0ff81553f490
-    last_write_checksum: sha1:9c986249a3fd8465557add51d0e29499e70ec2d5
-    pristine_git_object: 6d7041cb8df3eba2226740ce907c857c872725dc
+    last_write_checksum: sha1:5236932535eb48296bc3423650ded7f26a7001c0
+    pristine_git_object: fcad4aee4b70a5727eb06c77e86520adc8eb0ed4
   src/models/errors/authtokenrequesterror.ts:
     id: fa0471b20729
-    last_write_checksum: sha1:fa9ff239fc65e730fa14857aad29b70a9cabe4e8
-    pristine_git_object: df57d39b88597feee262ba3160efb5ab6a0ccd9a
+    last_write_checksum: sha1:edd89aa5ca14b967c80436f78bd76974e8b2fc98
+    pristine_git_object: a838a09338a0c120f0ed8076b9337ee6d7c60cf4
   src/models/errors/bankaccountattestationvalidationerror.ts:
     id: 55f969f2906a
-    last_write_checksum: sha1:f8977f6de071fb4764c9e85d4044bfd8fb2a080d
-    pristine_git_object: 6bca9e19c0e57fbbf91a940a8097332e85e07ec3
+    last_write_checksum: sha1:296ace756720d5d9b4b6b0ae0ad12704d226c8e3
+    pristine_git_object: 1fd70bb4bd18bc2f5060c9707e5d8de82edc96a0
   src/models/errors/bankaccountvalidationerror.ts:
     id: c8d9643e4f37
-    last_write_checksum: sha1:ecf5d79c0ea283f4213727332d306bc68e3a960e
-    pristine_git_object: 1cc17fb7a3ad2a84641b742767fb7c8f16b4e7b0
+    last_write_checksum: sha1:8f065d73d26cb66b823ffb6afa80941fe15e9698
+    pristine_git_object: d0f46c88a4e844c4038a45325f0d1afc614c5e5f
   src/models/errors/brandvalidationerror.ts:
     id: 55343df51312
-    last_write_checksum: sha1:be77ca0a3d28d3b430aeaf1e7cf82e9c00a77746
-    pristine_git_object: 0f8c8767dc2bc301632caf4f9b00f9e4ebae9fe6
+    last_write_checksum: sha1:a2742f973dd1139982a888bbb2d81007e8752ec6
+    pristine_git_object: 6771d4520205e6e49606801fea32e038cb9422d3
   src/models/errors/cancellation.ts:
     id: 53af61c340ea
-    last_write_checksum: sha1:c58cd293796a8c81a6c1674f1f7a22b692300ea1
-    pristine_git_object: 88c92752b1c1d2acdd8961859b5736ebd37e8821
+    last_write_checksum: sha1:b9354a222f882f8c0c2fd00e62ff73e9a7d414d0
+    pristine_git_object: 1c4e51b28fdbc1005d4d74bc345f139a44943f84
   src/models/errors/capturevalidationerror.ts:
     id: 446bcd06398e
-    last_write_checksum: sha1:b1c50460c94216e6aaa98413712be374e4304c1a
-    pristine_git_object: 8d19ef33623337bfb4a4e34f5e0b9d408a12b218
+    last_write_checksum: sha1:5f26ba3065f73ae7c36ff3fa8aadb4ea13b6ebd7
+    pristine_git_object: e0d2cad1fc03e75f3a80566b3569e22ab88a1c40
   src/models/errors/cardacquiringrefund.ts:
     id: b4cf77e2fa71
-    last_write_checksum: sha1:f97cca535f64ace597a06ace90d47766fdc343bc
-    pristine_git_object: b2e7dbc3b77c382631ad1533ec08afce69e8a28f
+    last_write_checksum: sha1:f6a8ea67706bd5acafa52e25a70a801101fc665d
+    pristine_git_object: abe3d50f4f632ff57aa459d6e377971ed888b756
   src/models/errors/cardmetadatarequesterror.ts:
     id: b09018bf1240
-    last_write_checksum: sha1:79e4bd11c17c64de2f45bc602ca051e336baf94c
-    pristine_git_object: ce4d78831c1a995ecf4242ce5111e7209ee993ad
+    last_write_checksum: sha1:9331419359e5ae8cb12109b3fea0049e950d7fc7
+    pristine_git_object: 9902bc79a09d67c6d97772705f7712f4a763ed5b
   src/models/errors/clearingsimulationvalidationerror.ts:
     id: 2d2631230db9
-    last_write_checksum: sha1:a1e76daca12ee139ea91f5da456a37a6d115330d
-    pristine_git_object: c98dfeda8a3800ed7be62561efd63d7ce99190a8
+    last_write_checksum: sha1:fb1c857c47d42a8d627a7393a8ed8b50f6fbb6d4
+    pristine_git_object: 6857901a39eab243e4925fac9b1ebf51d031d14a
   src/models/errors/connectaccountrequestvalidationerror.ts:
     id: bcee9b7e93f6
-    last_write_checksum: sha1:cfadc4d014b1c6b62750f1276ac22cd67e0ae377
-    pristine_git_object: f0c75cceef055a1fa35ea862df67a33c6bffaad5
+    last_write_checksum: sha1:d522215a0505b9fb54b69fc75eee04e90574195e
+    pristine_git_object: bfd516e536745c8ecb4585f5b0ee349a91deba36
   src/models/errors/createaccounterror.ts:
     id: adeb53c94b72
-    last_write_checksum: sha1:27b651556cf1e69ddf0ff9f28bf770d923b0e54e
-    pristine_git_object: 7e25e10e9d402e22317561c338dae1686e095096
+    last_write_checksum: sha1:1b1f95244d88f4c4a5adff4de2ecd41a6c37cfd2
+    pristine_git_object: e99c22fa4a98da4b0463ec829a9ae5ab989bc44b
   src/models/errors/createcancellation.ts:
     id: 86d2aee499e2
     last_write_checksum: sha1:d291e38b43a4530bc820d31baaceb05d010792e7
     pristine_git_object: 4d95ba951f39754c5fecc9ecfc1c2637f29fc987
   src/models/errors/createinvoiceerror.ts:
     id: d796c48a6080
-    last_write_checksum: sha1:b5abb46dba53317c7f8094c2e1a7bdea8885beda
-    pristine_git_object: d3ac7299d38c5234f57ac957b8567cb357692f67
+    last_write_checksum: sha1:2f03690c8e4819b4a09381115376dfb364acf9c9
+    pristine_git_object: b513418a3723e211a220009c61499cfc0142a33a
   src/models/errors/createinvoicepaymenterror.ts:
     id: cd1de7ab5c39
-    last_write_checksum: sha1:244e82a48f09a59382a7c02504bcc9ef528985c9
-    pristine_git_object: 7caa6fcbee9fc250d16328b44534430d056cf3e6
+    last_write_checksum: sha1:936c8e7c03a2b89fd7785416f6e0e2123a857706
+    pristine_git_object: 383c10d9ac7b7c2f205407fc574fb5a133652130
   src/models/errors/createpaymentlinkerror.ts:
     id: e38b0937cc07
-    last_write_checksum: sha1:c80be6900123f0bbe0c576247e7eb0643781e753
-    pristine_git_object: b930ee93689ecdf35ca2f13d6ec2d76c5d7788a7
+    last_write_checksum: sha1:1f4dba7fb33137de8780ae922b3bd31534c187e8
+    pristine_git_object: ebd4b20c4c3f815864dfcc328fe8d2f42d397e01
   src/models/errors/createresolutionlinkerror.ts:
     id: bd165deec4ed
-    last_write_checksum: sha1:71aeeb03a392679fd7dbdb7494af4cb019e3f199
-    pristine_git_object: 473443e30955f569cfc6c94d92f623256495d2be
+    last_write_checksum: sha1:e61fe2fbb5ad0045df64db075c0e3227257f3ba2
+    pristine_git_object: c6a4cde2521498c7b4f16ab6af1b1099df0c181c
   src/models/errors/createsweepconfigerror.ts:
     id: 19981d7f65c5
-    last_write_checksum: sha1:d53d7feff751846972137a6b01dd6bcfa36be185
-    pristine_git_object: 59983ad414a3d84a12c626a0d8d4621e1fa87190
+    last_write_checksum: sha1:d18c4874829e0626f8fa084b16b2ee831a1e5806
+    pristine_git_object: e8c49b8d6043eec372cfc1cdc6e17bc7538e8bbf
   src/models/errors/createticketerror.ts:
     id: e3b68309489a
-    last_write_checksum: sha1:7c78df354052b8ebcbb2593dd700a2aebb8b0b61
-    pristine_git_object: 17bffb04a4b668efbb08e68d3bbb2e51198fab1b
+    last_write_checksum: sha1:0bf1bd27c903c72f9acd6690460769e75bc2f605
+    pristine_git_object: 59e35ad6c63ea565a7de5ddc8b22989bbe8143e8
   src/models/errors/createwalletvalidationerror.ts:
     id: 7f08d1e67525
-    last_write_checksum: sha1:077bcc0adf5ca1117f81716b0cc888ecce22926f
-    pristine_git_object: 51eef7ff8131f6ce6ab88d001fdd1da1559d8a3d
+    last_write_checksum: sha1:500d8b30e7ae6879e4c0760e7bd02431df66e0c5
+    pristine_git_object: 332d0932f2d018afee3dd535ffe30ea763e85f0e
   src/models/errors/createwebhookvalidationerror.ts:
     id: cfa8f949ddd5
-    last_write_checksum: sha1:086b343fd3f8c82910f1aa8509a50bc8cd0fbedb
-    pristine_git_object: fcb6228d0c7d1f65e85b800b0cf92fa284587ede
+    last_write_checksum: sha1:081db5e32e11da5c550049f90387716cb18e3640
+    pristine_git_object: 9ba9cf6dad8000d4eb24c0f48550e775104a8c8c
   src/models/errors/depositaccountvalidationerror.ts:
     id: 4f373d0dd3e3
-    last_write_checksum: sha1:665656338b5888cc22128b5d888102f1f08357ba
-    pristine_git_object: 3c9063022cff29ef7458611b1fb169b6c4944ac1
+    last_write_checksum: sha1:f99eae1dd3e4f6dc5c6218f821521aa92488c8f7
+    pristine_git_object: c41250ca99ae008900467ce808516487aa113c7e
   src/models/errors/duplicatecarderror.ts:
     id: 6b6e22465400
-    last_write_checksum: sha1:7bfde48cb387cc3b22e7d8720b3d5781092bb277
-    pristine_git_object: 2129fc89ea58ffbed50583d63ee80ec0a1bae276
+    last_write_checksum: sha1:8de76408c81ced0dc1d31d85b87ee55c37ca24c3
+    pristine_git_object: 7940f919fd94661c3f8d7cd4388088612199f0a0
   src/models/errors/feeplanagreementerror.ts:
     id: 1e80e03a8ac6
-    last_write_checksum: sha1:06a21e10e7d77924c52e56a07d40e529ede3fb3e
-    pristine_git_object: 85686b238462f26a28880c8c0b451f49b86b75cb
+    last_write_checksum: sha1:5a77b55dd3f7494a3c672d269ef027749a634660
+    pristine_git_object: 9d1cd55e337e2634f935deedd7481d84d6323f40
   src/models/errors/fileuploadvalidationerror.ts:
     id: 9ee3c302b259
-    last_write_checksum: sha1:61c6c8ba4c4fc9d8ab4f090a117653be97b11262
-    pristine_git_object: 8f04d89ba7f9485f1f4ea9b35e42b98162c0e9f2
+    last_write_checksum: sha1:42f618715d0eb0342a720b276991fa3f5c48bfbe
+    pristine_git_object: a8642fff50769ccefa32a762b5ede0e0cb6ae8a2
   src/models/errors/filevalidationerror.ts:
     id: a6041d2dadbe
-    last_write_checksum: sha1:a0810e2f29328ccb581af1ecb9c01b03cea311d8
-    pristine_git_object: bdf80ef3af55b35c31bc205395ec8962373e3c26
+    last_write_checksum: sha1:65cd8c529045c44dc17a5a9d91e389e2acc25b9e
+    pristine_git_object: fc20091649bf52a50ae0c5767ed871393da2a55a
   src/models/errors/genericerror.ts:
     id: 7fee0b9e2e2c
-    last_write_checksum: sha1:e40fc207fb92cb40c755d24fd8e2b5f83d8b0401
-    pristine_git_object: 9d627755821ed5215bbb18495ba9f45c83fadc6c
+    last_write_checksum: sha1:453241edb2c671334b2482292db1caf12ab0c502
+    pristine_git_object: 43ec91c71b585d5755ca74c59abb3833f2a95268
   src/models/errors/httpclienterrors.ts:
     id: 6948de76af99
     last_write_checksum: sha1:994ced121c54fecd0af038ccfb7855fbfd3868ec
     pristine_git_object: b34f612124c797c2a1106b9735708f679a90b74f
   src/models/errors/imagemetadata.ts:
     id: 626f5a08ecaa
-    last_write_checksum: sha1:128a54010faa48518c1ab08c7682e8546e80a762
-    pristine_git_object: 3fbdfca267d9e801c6b9b4dd08252ce6ab8d7008
+    last_write_checksum: sha1:ebf19f7fc0bc1b647260192afed5cb14586798cb
+    pristine_git_object: 32fa5936bc886327aebc90c9d0f8ab6bcbebd365
   src/models/errors/imagemetadatavalidationerror.ts:
     id: 24d358060a03
-    last_write_checksum: sha1:fdf54478ffa9848642b7f8b244f82f6ed7400637
-    pristine_git_object: fd5898dbe594a51f018b9206c520b3d3aff0bd76
+    last_write_checksum: sha1:2eb9b8d1c379d6ee5bb52bad56ed6db8b75ce97e
+    pristine_git_object: 8df6c1b782bdef7a4c6f0c792a4cd23ce8a3a648
   src/models/errors/imagerequestvalidationerror.ts:
     id: ff8b3101d191
-    last_write_checksum: sha1:f90c647ba3e4796cc1d6af57008377c3c96e189f
-    pristine_git_object: 9b710ce910042d6046355f32bca0200e6fa87c50
+    last_write_checksum: sha1:975345c8b9c9ea5b644c237c71d58dc94751dc6d
+    pristine_git_object: 4ae6c8c16ff5ef0b149d7b6a013379bdeb8d748b
   src/models/errors/index.ts:
     id: c4e22507cb83
     last_write_checksum: sha1:517bde738b66bc309b9b8769bb754657b05185fb
     pristine_git_object: b1f1124110111a91aed10ff2fd1bc8fe70c59cfc
   src/models/errors/invoicenotificationerror.ts:
     id: 09029c5ab919
-    last_write_checksum: sha1:f8a64d61ba85db683bf78f070a7c3fc4b9a074a7
-    pristine_git_object: 28b0466864ecd8c95928f312f512dc4ad57bdbd2
+    last_write_checksum: sha1:9587cf90d87597b6f050b16aa9582c30e4b8d993
+    pristine_git_object: 48ee9aaabe1878b17cc315c843f82f27ffa4f6c8
   src/models/errors/invoicenotificationratelimitederror.ts:
     id: 5c2c3a1a9877
-    last_write_checksum: sha1:20d6717ff14ea9f94a07d2603a7bb5260447e9ac
-    pristine_git_object: 8e1be8a66f3c0e0172bf772fc2f38c0466402661
+    last_write_checksum: sha1:e88f44bac78c3af645c8e59ad4cd8d642e99d499
+    pristine_git_object: 882438c6188d975c7643aa57ea4e8d29f45e3ee7
   src/models/errors/linkapplepayerror.ts:
     id: 7bbc220d298b
-    last_write_checksum: sha1:845f8dccbcebf62dd837a6cb1c87b7bec80e4ffa
-    pristine_git_object: cd843cdbf7d06ffee9f084122906d6b9470c0002
+    last_write_checksum: sha1:91b8e9593206e96ddb01cb98cae754e9ac19b6f0
+    pristine_git_object: 025210e00eb0c5011232a9450a4618114bdb0fa0
   src/models/errors/linkcarderror.ts:
     id: 18822f0290a9
-    last_write_checksum: sha1:d345be0a9355f7b8c8e5ae92c6f8b543d98cb7ce
-    pristine_git_object: a896b969739ed75c0cc4d0fc3846650c1f46b82b
+    last_write_checksum: sha1:b927190ee7853db522d857487772693a3846613b
+    pristine_git_object: e09fe69b0f305e3244bcc8cff201b071a859194e
   src/models/errors/linkgooglepayerror.ts:
     id: 05f70340b60f
-    last_write_checksum: sha1:d6d102e8d4e0ec7d2867554253bcea8bed26f85d
-    pristine_git_object: 1136be6097b74ca9de44a96b78ab967aff3e4edb
+    last_write_checksum: sha1:ba5b6db50317199c511ff25baf29741769c63388
+    pristine_git_object: 6e830dc1524ceb2e1ebac447c7d0314cbb5768dc
   src/models/errors/listinvoicesvalidationerror.ts:
     id: 5d6971a6ffdb
-    last_write_checksum: sha1:8e3ae9114476f96f267dbae7503ebac7e78ce7be
-    pristine_git_object: b12837aac9234039e2e2005046f7f0d6ebf1b535
+    last_write_checksum: sha1:fb4405da388f24a0d27a0405adf5c53ed67acde2
+    pristine_git_object: ecaf615c8b5ef798febf08af3115a2259a1e8647
   src/models/errors/listtransfersvalidationerror.ts:
     id: d492685174ab
-    last_write_checksum: sha1:9bb7c2114f92d3d03a24aa7837a92e218bf12819
-    pristine_git_object: 5341bfdfdeb1ecdd949c7963e3e5e31452160d78
+    last_write_checksum: sha1:a40e28c8eeb485184c7814fb56442eacd0b8e678
+    pristine_git_object: 24bb66de68caeb9e30ca4da5d086f13bf86a1b4e
   src/models/errors/listwalletsvalidationerror.ts:
     id: 85c0c59f8003
-    last_write_checksum: sha1:9f15b728ebe7cbcff1ed642d22a563231b48686e
-    pristine_git_object: 2e0c97dcc484abec67b41feee765b47df6c7fcb0
+    last_write_checksum: sha1:7a5191cc071c84e500136ce5771e9706a2f8da9f
+    pristine_git_object: 6994be88c7a427f2b766bc8d84e3639664434067
   src/models/errors/listwallettransactionsvalidationerror.ts:
     id: e3821693b65b
-    last_write_checksum: sha1:e4573fe05d2bfcbddd325ff59a14f621361799e3
-    pristine_git_object: f6b85766452d49ef440308a21f5acfd3805967b1
+    last_write_checksum: sha1:fd11f0bc3c5e1d93927eb4fa1291fae52367e9a6
+    pristine_git_object: 8c4315f38185d0a7ba1e44372a0ef7c302014b53
   src/models/errors/microdepositvalidationerror.ts:
     id: 7b5d2f624985
-    last_write_checksum: sha1:e37f771ffcd23423286a01069e5a762f77233bcb
-    pristine_git_object: f9c53bd5eaa8312ee2ec66bc4db65538f20bfc49
+    last_write_checksum: sha1:31496a4f585a50d366ba93e6490995fb5defc10a
+    pristine_git_object: 0cebfe1b9193da3e1810477dfe2d82a23a92e86e
   src/models/errors/mooverror.ts:
     id: 893d92f7952d
     last_write_checksum: sha1:c7841365539529581efbcfba82f2b330a9633125
     pristine_git_object: f998eebfeb927dfcd3a1a010af78a468bc06a555
   src/models/errors/onboardinginviteerror.ts:
     id: a190aa6738dc
-    last_write_checksum: sha1:ff658b91e617bae80d230fe396567d34e3cb37da
-    pristine_git_object: 5e0266e8f8a5cdc91a075d0fe082088f2f43d2f5
+    last_write_checksum: sha1:b8cf2f9536121b9f54788dd940ce6a5b5effd256
+    pristine_git_object: c8ce0d736048e7587040b08dc5398858c3c70bfa
   src/models/errors/patchaccounterror.ts:
     id: 529ce90c6c68
-    last_write_checksum: sha1:edfb0db7d12c1a5c8a4192901cbc2b8cbe1f104a
-    pristine_git_object: c3e51744ed339ef57d0e1d6f2df10771ed8dfe92
+    last_write_checksum: sha1:6dcb4dbc9d3fb6dbcace7f93896ff9b203d05ba1
+    pristine_git_object: 30cd3127927fb48181280ee0b3f53c2fa4d67350
   src/models/errors/patchsweepconfigerror.ts:
     id: 59a08eb9aec8
-    last_write_checksum: sha1:cc722903403f05feb3093ea9129f1e817b1718e9
-    pristine_git_object: 212f2bbf6bd5276f35d20d5fb0b6f7b30b8d4c25
+    last_write_checksum: sha1:fd4f168821d16fc55aa7b435b11860f2cbdb7503
+    pristine_git_object: 859f4d0edf43e4ca67617712bc8eca8db307904d
   src/models/errors/patchtransfervalidationerror.ts:
     id: 7e5989d4ef79
-    last_write_checksum: sha1:9dc1891b8c141b6a8f5bb3abc334d2df5e113c0f
-    pristine_git_object: 413d5399c82f049617ecc230665d7abce4a604ee
+    last_write_checksum: sha1:2740a519d684e9c162591067da9a519cbab8b332
+    pristine_git_object: 66f9e3a0d8fb9a279bf0e8c0cfea5b3610110c45
   src/models/errors/patchwalletvalidationerror.ts:
     id: bf3eecf46ee9
-    last_write_checksum: sha1:1eaf2bd959498c929b9788f74690dd064926f907
-    pristine_git_object: 8bfaa653e9cb6284941d66b036e2759cb236ee47
+    last_write_checksum: sha1:91a22371a2ade328ea22190e8efb8da1a1273371
+    pristine_git_object: cd609a0285a33d2567f0c7552c2156031bcb9464
   src/models/errors/productrequestvalidationerror.ts:
     id: c5b5f564071a
-    last_write_checksum: sha1:9caeaa9d25dd4042c0281630bcd0496b742ffe0c
-    pristine_git_object: 6d53ace148a07b0eff2a79228c3ce2db9efbdb60
+    last_write_checksum: sha1:93c971c221ec7da4916593cac1c165a8f09877cd
+    pristine_git_object: 5932a7a8b07b7f0d363b9941ee7699d4de8f1e9a
   src/models/errors/refundvalidationerror.ts:
     id: 4259534a0e7f
-    last_write_checksum: sha1:1d159dc7f50c972c8b4695fd73ffab5238274118
-    pristine_git_object: c9e605c485e25dc6a63285ce38a5e86b1e617ad0
+    last_write_checksum: sha1:8a28d0ec2fe901dcdf0f02d39d9668030c197f0f
+    pristine_git_object: 20931e9e33adbf293928b2b070b277af1b9fe88a
   src/models/errors/representativevalidationerror.ts:
     id: e400d267b7d2
-    last_write_checksum: sha1:fdb73cb6ac6eccd6b06087df9b6f93bf7f533319
-    pristine_git_object: f51f2380065a725a10ba13c51ac9dbc5bfdc4c57
+    last_write_checksum: sha1:82520d7efd0d1854b44931d3e2ba49d248570485
+    pristine_git_object: 56dd95c95cd20e6f027a128027ae3a898170d950
   src/models/errors/requestcarderror.ts:
     id: c0b3ed340f10
-    last_write_checksum: sha1:708e48dee826c558d6f39fa766c17f18e8a1acde
-    pristine_git_object: 72636806d1e8055798498d45aa14ff4af4844360
+    last_write_checksum: sha1:48dd4cfebc8c148d7d9b4331036b19f52ac77a14
+    pristine_git_object: 098d62b4bc298d2e5108fd8a8bf8a1e023a36e47
   src/models/errors/responsevalidationerror.ts:
     id: 88ff98a41be9
     last_write_checksum: sha1:01d206c695a10bb1bfc6d643a9c50aaa26ead469
     pristine_git_object: bedaf783939e021280945b8c3a49576e7f319d4f
   src/models/errors/reversalvalidationerror.ts:
     id: 36d039e1df99
-    last_write_checksum: sha1:30d35262d566555208c21e1cdf6a9317ca0b67f6
-    pristine_git_object: 3de12c65fc1211adf8a72ff826f39399a79c5690
+    last_write_checksum: sha1:cd846c916ebf11a0eb6fbecebc1e16e6bce9eee6
+    pristine_git_object: 082b2cee2f03230eca07804a32c2f5e8976a8bce
   src/models/errors/revoketokenrequesterror.ts:
     id: 8a8b976f8c19
-    last_write_checksum: sha1:25110de1a50f6d239e2895d6f121c28a4dd973d2
-    pristine_git_object: 25678597328ba5d99b8ef478d4eb610377a1e5d8
+    last_write_checksum: sha1:b726ffffd21b1b70453540c52753cc95c8ca4e02
+    pristine_git_object: d184c18b83b65e32c0bb8208cdfad7c8a0c77c1f
   src/models/errors/schedulevalidationerror.ts:
     id: ee41b270d8e2
-    last_write_checksum: sha1:9a5e77fae2f3ea6692fe1bdb13cedfaef14e512a
-    pristine_git_object: ed7767d7348a11081c96c1a74cbc5985346bed6e
+    last_write_checksum: sha1:0e329af3e7bb5af44198cd6cc34ee9fac3f2d76e
+    pristine_git_object: 357a48e00148c5f210efa0716888c518a6bdde7a
   src/models/errors/sdkvalidationerror.ts:
     id: fb6b2b49c445
     last_write_checksum: sha1:a69da17627bcc32b820544608f3400423ea53f26
     pristine_git_object: 6826e1208a5d7b7d310535d18909646522bf0fbd
   src/models/errors/terminalapplicationerror.ts:
     id: 770274583bda
-    last_write_checksum: sha1:8ea8b96342e0c7c58515a1e92cd92cfe1d259f1e
-    pristine_git_object: 677fa48bdff5ef4f7bf1b0bc469595ddec15b4a4
+    last_write_checksum: sha1:5b359135b5ef3501abb3d965ee8b966d2e74d286
+    pristine_git_object: 1e80b97ed3eb4749df7bd060912742d30e253cbe
   src/models/errors/transfer.ts:
     id: f06582c078d2
-    last_write_checksum: sha1:866785596a904c319ae654ca7b2c2c0e542f741e
-    pristine_git_object: 5936c48761cedcee23229bafb5577d29de501d2a
+    last_write_checksum: sha1:c1b49ea41a260651977536dddc1c03cd46a17b2e
+    pristine_git_object: 393c009b42acea3850c04b965cce1cacb03ba18e
   src/models/errors/transferconfigvalidationerror.ts:
     id: cc9d29d7c8ea
-    last_write_checksum: sha1:136a18a85b4c891d445f13a7b3400649f3592abb
-    pristine_git_object: 9e8c504ae20c4665bed243891b6c8c49a319ad97
+    last_write_checksum: sha1:917b1dce01d7be7ef2e0d1cc1a946f612848d74c
+    pristine_git_object: 66807d8ff481724b7841cf286a8047bc086c1116
   src/models/errors/transferoptionsvalidationerror.ts:
     id: e1a3247f68d4
-    last_write_checksum: sha1:15955f009d2a603ea4105b8581031fe9bced91b9
-    pristine_git_object: 977163d05101262ac06d9cd4f4c7271d437d612c
+    last_write_checksum: sha1:d75ac60bbb735781bb0c6963212f43d679f9c089
+    pristine_git_object: d986e05592c734368f01366b1a4ccf60c1de6813
   src/models/errors/transfervalidationerror.ts:
     id: 16db5c916fe3
-    last_write_checksum: sha1:27e205223c7bacb1cfa9cb422c587b5f304836eb
-    pristine_git_object: 9b51ab19279823d926a450ee5965090db49d617b
+    last_write_checksum: sha1:fce5b917b67c402663d0f27a87da4baf88e10b61
+    pristine_git_object: 534161237a77875b520adc5d9e64c392cea94876
   src/models/errors/updatecarderror.ts:
     id: b62da26aae5c
-    last_write_checksum: sha1:f34b4f7c1353fd3d8fd7f09f7c2366c325372f34
-    pristine_git_object: e802cdff583c6917627e22e9a3334d4de0286a8a
+    last_write_checksum: sha1:b22fef777c1777a81524658223b61436b4ffe9f1
+    pristine_git_object: d19e37a3282cee5a6da32254d18a1da6f3b63584
   src/models/errors/updateinvoiceerror.ts:
     id: 3c5267564da4
-    last_write_checksum: sha1:d3475c8529e196f31df2cb64ed12a105a298908f
-    pristine_git_object: 9c9fd28c5eb237a37aef81c7a33ccc31edd02efb
+    last_write_checksum: sha1:cddb2b2bf04a0faf7f9636af7c5f1feac76df663
+    pristine_git_object: 9ecba37a832950414c271c0ed47f267c2fe77bc1
   src/models/errors/updateissuedcarderror.ts:
     id: a5bbe8c1a31e
-    last_write_checksum: sha1:e6136a7f25b58a1e3004904c85f9483cd4e00ad6
-    pristine_git_object: 0c2dae4678a179ab46f8f14ff4a6b78a6085085d
+    last_write_checksum: sha1:100c9a023220be9d58475ec3e9ea0f64449f55e6
+    pristine_git_object: da090854a31c00918122ba894a4b28eb7a46cfb3
   src/models/errors/updatepaymentlinkerror.ts:
     id: de94c41767f5
-    last_write_checksum: sha1:5c38f03644bac96a8f51ef1487a6da24f33b0364
-    pristine_git_object: 3f07eed8f5b259ec0a9a762eef7004468fa7e403
+    last_write_checksum: sha1:6e23908bcf6cdbf03e136be2c7e186982c22e306
+    pristine_git_object: 7175ef4a95af627e15fa9285e0ab469be968c1c8
   src/models/errors/updateticketerror.ts:
     id: e6abcd9a978b
-    last_write_checksum: sha1:a2445a021155dfe75fb09eab925c07d9ec28c78e
-    pristine_git_object: 330136f0af4aafbef71cda7ac0fdc6e690c2e168
+    last_write_checksum: sha1:d07ea61c43f1e6e2df704073725a2319a79e7cf3
+    pristine_git_object: 6c6706816c7990ac37329ed78c1035948ee60fd7
   src/models/errors/updateunderwritingerror.ts:
     id: 5a7e6c91f3c2
-    last_write_checksum: sha1:3bbbb7976ac658b892617b2d2c53e97e1f2939b8
-    pristine_git_object: 55fe01b57218a8979227883a7002f718005bbccf
+    last_write_checksum: sha1:842723fe82b22d8b5673388175d429662cbb076b
+    pristine_git_object: b7b139423b7d815a8c1312f7e6aa3211518230b7
   src/models/errors/updatewebhookvalidationerror.ts:
     id: e48097726336
-    last_write_checksum: sha1:3182bf7a9c989dbc1fab8cc73399e3ac563b9fbe
-    pristine_git_object: 7a218b10ce1bb7d450ce949027cac21a83512d17
+    last_write_checksum: sha1:d68bd68ed2940759aa23163feb92bcfd2cde664c
+    pristine_git_object: bef4fb3188de26c408001cf1f56504f7411c33b7
   src/models/errors/upsertunderwritingerror.ts:
     id: 56ae301da475
-    last_write_checksum: sha1:2c828d71b731f69ccf3b095155195a9dded36067
-    pristine_git_object: 83e02b1ad22646be74e600f3a8fdeba65ba9ceea
+    last_write_checksum: sha1:d53034bd52be38af0c30c69c593cf537887546fe
+    pristine_git_object: 63cde109003f6c17cd9a253600e164b5ce276a87
   src/models/operations/acceptdispute.ts:
     id: 6841d68b5d2e
     last_write_checksum: sha1:713fdb1ba58c84043aa408d6c9582ebc5d89461f
@@ -14782,7 +14782,6 @@ examples:
           application/json: [{"eventID": "ns2eh7abvvjv3llz7dwklgo7tu_xfevt", "eventType": "transfer", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"transfer": {"status": "pending"}}, "occurredOn": "2026-08-25T14:00:00Z"}, {"eventID": "lgplcwrtejix5bfoxym5sbn4uy_xfevt", "eventType": "ach-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achDebit": {"status": "initiated"}}, "occurredOn": "2026-08-25T14:00:01Z"}, {"eventID": "2eujpmsezbo2dfqsauwm6vsjqe_xfevt", "eventType": "ach-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achDebit": {"status": "completed"}}, "occurredOn": "2026-08-25T14:00:02Z"}, {"eventID": "2bt3eg7khziuvkwvrpfgbr6bmm_xfevt", "eventType": "ach-credit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achCredit": {"status": "initiated"}}, "occurredOn": "2026-08-25T14:00:03Z"}, {"eventID": "2cefzpmzqzp2blzqdpjbk2p3ou_xfevt", "eventType": "ach-credit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achCredit": {"status": "completed"}}, "occurredOn": "2026-08-25T14:00:04Z"}, {"eventID": "uww2s3fd3vnvtcbd4wyh7vxpou_xfevt", "eventType": "transfer", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"transfer": {"status": "completed"}}, "occurredOn": "2026-08-25T14:00:05Z"}, {"eventID": "2hlvny5xbvoddagp27onxermj4_xfevt", "eventType": "ach-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achDebit": {"status": "returned"}}, "occurredOn": "2026-08-25T14:05:00Z"}, {"eventID": "rolfxjseibjolp5gqenmpx3a4a_xfevt", "eventType": "wallet-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"walletDebit": {"accountID": "7e4b26c2-b399-49ef-8390-50e1ea44d550", "walletID": "4a1e1e9b-e711-42cb-9558-dad3e40d9e3c", "transactionID": "fffee6fa-7359-4a96-9c95-f09df39f139d", "transactionType": "ach-reversal"}}, "occurredOn": "2026-08-25T14:05:01Z"}, {"eventID": "rkirb4ummrokbnhrknhh7srx6q_xfevt", "eventType": "transfer", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"transfer": {"status": "reversed"}}, "occurredOn": "2026-08-25T14:05:02Z"}]
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Typescript SDK Changes:\n* `moov.invoices.updateInvoice()`: \n  *  `request.updateInvoice.status` **Changed** (Breaking ⚠️)\n* `moov.transfers.listTransferEvents()`: **Added**\n* `moov.invoices.getInvoice()`:  `response.status[200].content[application/pdf` **Added**\n* `moov.statements.list()`:  `response.[].achFees.bankAccountRiskVerification` **Added**\n* `moov.statements.get()`:  `response.achFees.bankAccountRiskVerification` **Added**\n* `moov.transfers.create()`: \n  *  `request.createTransfer.options.cardPayment` **Changed**\n  *  `response` **Changed**\n  *  `error` **Changed**\n* `moov.transfers.list()`:  `response.[]` **Changed**\n* `moov.transfers.batchGetTransfers()`:  `response.Map<Transfer>` **Changed**\n* `moov.transfers.get()`:  `response` **Changed**\n* `moov.transfers.update()`:  `response` **Changed**\n* `moov.transfers.createReversal()`: \n  *  `request.createReversal.amount` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .npmignore
