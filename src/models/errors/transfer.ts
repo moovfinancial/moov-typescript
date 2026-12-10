@@ -294,10 +294,12 @@ export const Transfer$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new Transfer(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new Transfer(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

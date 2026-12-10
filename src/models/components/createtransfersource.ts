@@ -7,12 +7,6 @@ import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import {
-  CreateTransferPaymentToken,
-  CreateTransferPaymentToken$inboundSchema,
-  CreateTransferPaymentToken$Outbound,
-  CreateTransferPaymentToken$outboundSchema,
-} from "./createtransferpaymenttoken.js";
 
 /**
  * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
@@ -26,14 +20,7 @@ export type CreateTransferSource = {
    */
   transferID?: string | undefined;
   paymentMethodID?: string | undefined;
-  /**
-   * A single-use payment token to use as the transfer's source.
-   *
-   * @remarks
-   *
-   * The payment is authorized when the transfer is created.
-   */
-  paymentToken?: CreateTransferPaymentToken | undefined;
+  paymentToken?: string | undefined;
 };
 
 /** @internal */
@@ -45,14 +32,14 @@ export const CreateTransferSource$inboundSchema: z.ZodType<
   z.object({
     transferID: types.optional(types.string()),
     paymentMethodID: types.optional(types.string()),
-    paymentToken: types.optional(CreateTransferPaymentToken$inboundSchema),
+    paymentToken: types.optional(types.string()),
   })
 );
 /** @internal */
 export type CreateTransferSource$Outbound = {
   transferID?: string | undefined;
   paymentMethodID?: string | undefined;
-  paymentToken?: CreateTransferPaymentToken$Outbound | undefined;
+  paymentToken?: string | undefined;
 };
 
 /** @internal */
@@ -64,7 +51,7 @@ export const CreateTransferSource$outboundSchema: z.ZodType<
   z.object({
     transferID: z.string().optional(),
     paymentMethodID: z.string().optional(),
-    paymentToken: CreateTransferPaymentToken$outboundSchema.optional(),
+    paymentToken: z.string().optional(),
   })
 );
 

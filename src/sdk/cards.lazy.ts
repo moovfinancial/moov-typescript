@@ -98,24 +98,6 @@ const cardsGetMetadata =
       )).then((module) => module.cardsGetMetadata(...args).$inspect()),
     )) as typeof import("../funcs/cardsGetMetadata.js").cardsGetMetadata;
 
-let cardsTokenize$module:
-  | Promise<typeof import("../funcs/cardsTokenize.js")>
-  | undefined;
-const cardsTokenize =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/cardsTokenize.js").cardsTokenize
-    >
-  ) =>
-    new APIPromise(
-      (cardsTokenize$module ??= import("../funcs/cardsTokenize.js").catch(
-        (error: unknown) => {
-          cardsTokenize$module = undefined;
-          throw error;
-        },
-      )).then((module) => module.cardsTokenize(...args).$inspect()),
-    )) as typeof import("../funcs/cardsTokenize.js").cardsTokenize;
-
 export class Cards extends ClientSDK {
   /**
    * Link a card to an existing Moov account.
@@ -242,26 +224,6 @@ export class Cards extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetCardMetadataResponse> {
     return unwrapAsync(cardsGetMetadata(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Exchange card data for a single-use payment token. Use the token as `source.paymentToken.token` when
-   * [creating a transfer](https://docs.moov.io/api/money-movement/transfers/create/).
-   *
-   * Tokenizing does not link the card to an account, verify the card, or contact the card networks.
-   * The card is authorized when the transfer is created.
-   *
-   * Call this endpoint directly from the browser using Moov's card Drop, so card data never reaches your servers.
-   */
-  async tokenize(
-    request: components.CreatePaymentToken,
-    options?: RequestOptions,
-  ): Promise<operations.CreatePaymentTokenResponse> {
-    return unwrapAsync(cardsTokenize(
       this,
       request,
       options,

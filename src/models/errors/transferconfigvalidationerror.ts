@@ -67,16 +67,17 @@ export const TransferConfigValidationError$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      const remapped = remap$(v, {
+      const { request$, response$, body$, ...data } = v;
+      const remapped = remap$(data, {
         "TipPresets.CalculationBasis": "tipPresetsCalculationBasis",
         "TipPresets.PercentageOptions": "tipPresetsPercentageOptions",
         "TipPresets.FixedAmountOptions": "tipPresetsFixedAmountOptions",
       });
 
       return new TransferConfigValidationError(remapped, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

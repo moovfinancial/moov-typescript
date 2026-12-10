@@ -1,20 +1,20 @@
-speakeasyVersion: 1.811.0
+speakeasyVersion: 1.814.2
 sources:
     latest:
-        sourceNamespace: typescript-dev
-        sourceRevisionDigest: sha256:04dc79a56c7eac212f7e7c5936109b1415a4bc53febf768344edba3d9175767e
-        sourceBlobDigest: sha256:9e15a8ed6dc5f242fd24158252852fe1eab2440fc30b26c1cff80fe714192c7b
+        sourceNamespace: typescript-v2027.01.00
+        sourceRevisionDigest: sha256:f4d23ed05d54746f3d4de09db9184b4b44b658966dfdb844dfcfd23c59745d26
+        sourceBlobDigest: sha256:cbddc9c2f309b75e7fcdcf3812a7be446262107ea1c716bface87ac199bd802d
         tags:
             - latest
-            - dev
+            - v2027.01.00
 targets:
     latest:
         source: latest
-        sourceNamespace: typescript-dev
-        sourceRevisionDigest: sha256:04dc79a56c7eac212f7e7c5936109b1415a4bc53febf768344edba3d9175767e
-        sourceBlobDigest: sha256:9e15a8ed6dc5f242fd24158252852fe1eab2440fc30b26c1cff80fe714192c7b
-        codeSamplesNamespace: dev-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:c22a15a1b19dba158fcf9674459a3392b1eab0ea65b0f2d5254a47742d5e913b
+        sourceNamespace: typescript-v2027.01.00
+        sourceRevisionDigest: sha256:f4d23ed05d54746f3d4de09db9184b4b44b658966dfdb844dfcfd23c59745d26
+        sourceBlobDigest: sha256:cbddc9c2f309b75e7fcdcf3812a7be446262107ea1c716bface87ac199bd802d
+        codeSamplesNamespace: v2027.01.00-typescript-code-samples
+        codeSamplesRevisionDigest: sha256:99c2903c4b3cba305e4fd4486bd2dace647cad09beb79f3406c236c5d5d7120f
     moov:
         source: latest
         sourceNamespace: api-latest
@@ -28,11 +28,11 @@ workflow:
     sources:
         latest:
             inputs:
-                - location: registry.speakeasyapi.dev/moov/moov/api-dev
+                - location: registry.speakeasyapi.dev/moov/moov/api-v2027.01.00
             overlays:
                 - location: ./.speakeasy/overlays/access-token.yaml
             registry:
-                location: registry.speakeasyapi.dev/moov/moov/typescript-dev
+                location: registry.speakeasyapi.dev/moov/moov/typescript-v2027.01.00
     targets:
         latest:
             target: typescript
@@ -42,7 +42,7 @@ workflow:
                     token: $npm_token
             codeSamples:
                 registry:
-                    location: registry.speakeasyapi.dev/moov/moov/dev-typescript-code-samples
+                    location: registry.speakeasyapi.dev/moov/moov/v2027.01.00-typescript-code-samples
                 labelOverride:
                     fixedValue: Typescript (SDK)
                 blocking: false

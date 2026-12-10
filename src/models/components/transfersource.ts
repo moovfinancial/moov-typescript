@@ -8,23 +8,23 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import {
+  ApplePayResponse,
+  ApplePayResponse$inboundSchema,
+  ApplePayResponse$Outbound,
+  ApplePayResponse$outboundSchema,
+} from "./applepayresponse.js";
+import {
+  GooglePayResponse,
+  GooglePayResponse$inboundSchema,
+  GooglePayResponse$Outbound,
+  GooglePayResponse$outboundSchema,
+} from "./googlepayresponse.js";
+import {
   TransferAccount,
   TransferAccount$inboundSchema,
   TransferAccount$Outbound,
   TransferAccount$outboundSchema,
 } from "./transferaccount.js";
-import {
-  TransferApplePay,
-  TransferApplePay$inboundSchema,
-  TransferApplePay$Outbound,
-  TransferApplePay$outboundSchema,
-} from "./transferapplepay.js";
-import {
-  TransferGooglePay,
-  TransferGooglePay$inboundSchema,
-  TransferGooglePay$Outbound,
-  TransferGooglePay$outboundSchema,
-} from "./transfergooglepay.js";
 import {
   TransferPaymentMethodsBankAccount,
   TransferPaymentMethodsBankAccount$inboundSchema,
@@ -76,13 +76,13 @@ export type TransferSource = {
    */
   card?: TransferPaymentMethodsCard | undefined;
   /**
-   * Describes the Apple Pay token used as a transfer's source.
+   * Describes an Apple Pay token on a Moov account.
    */
-  applePay?: TransferApplePay | undefined;
+  applePay?: ApplePayResponse | undefined;
   /**
-   * Describes the Google Pay token used as a transfer's source.
+   * Describes a Google Pay token on a Moov account.
    */
-  googlePay?: TransferGooglePay | undefined;
+  googlePay?: GooglePayResponse | undefined;
   /**
    * Describes payment card details captured with tap or in-person payment.
    */
@@ -105,8 +105,8 @@ export const TransferSource$inboundSchema: z.ZodType<
     ),
     wallet: types.optional(TransferPaymentMethodsWallet$inboundSchema),
     card: types.optional(TransferPaymentMethodsCard$inboundSchema),
-    applePay: types.optional(TransferApplePay$inboundSchema),
-    googlePay: types.optional(TransferGooglePay$inboundSchema),
+    applePay: types.optional(ApplePayResponse$inboundSchema),
+    googlePay: types.optional(GooglePayResponse$inboundSchema),
     terminalCard: types.optional(TransferTerminalCard$inboundSchema),
   })
 );
@@ -119,8 +119,8 @@ export type TransferSource$Outbound = {
   bankAccount?: TransferPaymentMethodsBankAccount$Outbound | undefined;
   wallet?: TransferPaymentMethodsWallet$Outbound | undefined;
   card?: TransferPaymentMethodsCard$Outbound | undefined;
-  applePay?: TransferApplePay$Outbound | undefined;
-  googlePay?: TransferGooglePay$Outbound | undefined;
+  applePay?: ApplePayResponse$Outbound | undefined;
+  googlePay?: GooglePayResponse$Outbound | undefined;
   terminalCard?: TransferTerminalCard$Outbound | undefined;
 };
 
@@ -138,8 +138,8 @@ export const TransferSource$outboundSchema: z.ZodType<
     bankAccount: TransferPaymentMethodsBankAccount$outboundSchema.optional(),
     wallet: TransferPaymentMethodsWallet$outboundSchema.optional(),
     card: TransferPaymentMethodsCard$outboundSchema.optional(),
-    applePay: TransferApplePay$outboundSchema.optional(),
-    googlePay: TransferGooglePay$outboundSchema.optional(),
+    applePay: ApplePayResponse$outboundSchema.optional(),
+    googlePay: GooglePayResponse$outboundSchema.optional(),
     terminalCard: TransferTerminalCard$outboundSchema.optional(),
   })
 );
