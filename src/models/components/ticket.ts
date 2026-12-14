@@ -14,6 +14,12 @@ import {
   TicketContact$outboundSchema,
 } from "./ticketcontact.js";
 import {
+  TicketPaymentReport,
+  TicketPaymentReport$inboundSchema,
+  TicketPaymentReport$Outbound,
+  TicketPaymentReport$outboundSchema,
+} from "./ticketpaymentreport.js";
+import {
   TicketStatus,
   TicketStatus$inboundSchema,
   TicketStatus$outboundSchema,
@@ -30,6 +36,10 @@ export type Ticket = {
   latestMessageOn?: Date | undefined;
   closedOn?: Date | undefined;
   foreignID?: string | undefined;
+  /**
+   * The reported payment and reason, present only on tickets created from a payment report.
+   */
+  paymentReport?: TicketPaymentReport | undefined;
 };
 
 /** @internal */
@@ -46,6 +56,7 @@ export const Ticket$inboundSchema: z.ZodType<Ticket, z.ZodTypeDef, unknown> =
       latestMessageOn: types.optional(types.date()),
       closedOn: types.optional(types.date()),
       foreignID: types.optional(types.string()),
+      paymentReport: types.optional(TicketPaymentReport$inboundSchema),
     })
   );
 /** @internal */
@@ -60,6 +71,7 @@ export type Ticket$Outbound = {
   latestMessageOn?: string | undefined;
   closedOn?: string | undefined;
   foreignID?: string | undefined;
+  paymentReport?: TicketPaymentReport$Outbound | undefined;
 };
 
 /** @internal */
@@ -79,6 +91,7 @@ export const Ticket$outboundSchema: z.ZodType<
     latestMessageOn: z.date().transform(v => v.toISOString()).optional(),
     closedOn: z.date().transform(v => v.toISOString()).optional(),
     foreignID: z.string().optional(),
+    paymentReport: TicketPaymentReport$outboundSchema.optional(),
   })
 );
 

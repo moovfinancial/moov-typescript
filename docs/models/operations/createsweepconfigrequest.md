@@ -12,6 +12,7 @@ let value: CreateSweepConfigRequest = {
     status: "enabled",
     pushPaymentMethodID: "<id>",
     pullPaymentMethodID: "<id>",
+    minimumBalance: "1000.00",
     schedule: {
       cutoffTime: "<value>",
       timezone: "America/New_York",

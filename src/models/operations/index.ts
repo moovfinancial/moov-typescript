@@ -59,6 +59,7 @@ export * from "./downloadfile.js";
 export * from "./generateendtoendkey.js";
 export * from "./getaccount.js";
 export * from "./getaccountcountries.js";
+export * from "./getaccountnetworkids.js";
 export * from "./getaccountterminalapplication.js";
 export * from "./getadjustment.js";
 export * from "./getapplepaymerchantdomains.js";

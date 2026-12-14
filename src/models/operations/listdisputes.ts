@@ -26,11 +26,11 @@ export type ListDisputesRequest = {
    */
   endDateTime?: Date | undefined;
   /**
-   * Optional date-time which exclusively filters all disputes with respond by before this date-time.
+   * Optional date-time which filters all disputes with respond by at or after this date-time.
    */
   respondStartDateTime?: Date | undefined;
   /**
-   * Optional date-time which exclusively filters all disputes with respond by before this date-time.
+   * Optional date-time which filters all disputes with respond by before this date-time.
    */
   respondEndDateTime?: Date | undefined;
   /**

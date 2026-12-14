@@ -19,7 +19,7 @@ const routes = buildRouteMap({
 export const app = buildApplication(routes, {
   name: "mcp",
   versionInfo: {
-    currentVersion: "27.1.0-dev.0",
+    currentVersion: "27.1.0-dev.1",
   },
 });
 
