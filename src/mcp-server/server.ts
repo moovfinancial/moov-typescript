@@ -20,6 +20,7 @@ import { tool$accountsDisconnect } from "./tools/accountsDisconnect.js";
 import { tool$accountsGet } from "./tools/accountsGet.js";
 import { tool$accountsGetCountries } from "./tools/accountsGetCountries.js";
 import { tool$accountsGetMerchantProcessingAgreement } from "./tools/accountsGetMerchantProcessingAgreement.js";
+import { tool$accountsGetNetworkIDs } from "./tools/accountsGetNetworkIDs.js";
 import { tool$accountsGetTermsOfServiceToken } from "./tools/accountsGetTermsOfServiceToken.js";
 import { tool$accountsList } from "./tools/accountsList.js";
 import { tool$accountsListConnected } from "./tools/accountsListConnected.js";
@@ -198,7 +199,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "Moov",
-    version: "25.9.15",
+    version: "25.9.16",
   });
 
   const client = new MoovCore({
@@ -239,6 +240,7 @@ export function createMCPServer(deps: {
   tool(tool$accountsGetCountries);
   tool(tool$accountsAssignCountries);
   tool(tool$accountsGetMerchantProcessingAgreement);
+  tool(tool$accountsGetNetworkIDs);
   tool(tool$accountsGetTermsOfServiceToken);
   tool(tool$adjustmentsList);
   tool(tool$adjustmentsGet);

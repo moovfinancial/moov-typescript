@@ -20,6 +20,13 @@ export type WalletAvailableBalance = {
    * In USD this is cents, for example, $12.04 is 1204 and $0.99 is 99.
    */
   value: number;
+  /**
+   * A decimal-formatted numerical string that represents up to 9 decimal place precision.
+   *
+   * @remarks
+   *
+   * For example, $12.987654321 is '12.987654321'.
+   */
   valueDecimal: string;
 };
 

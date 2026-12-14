@@ -95,13 +95,21 @@ export type TransferDestination = {
    */
   cardDetails?: CardTransactionDetails | undefined;
   /**
-   * DEPRECATED: use `InstantBankTransactionDetails` instead (v2026.04.00 or later). RTP specific details about the transaction.
+   *   DEPRECATED: Update to API `v2026.10.00` and use `processingDetails.instantBankCredit` instead.
+   *
+   * @remarks
+   *
+   *   RTP specific details about the transaction.
    *
    * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
    */
   rtpDetails?: RTPTransactionDetails | undefined;
   /**
-   * Instant-bank specific details about the transaction.
+   *   Instant-bank specific details about the transaction.
+   *
+   * @remarks
+   *
+   *   WARNING: `instantBankDetails` is removed in all future API versions. Starting with API `v2026.10.00`, use `processingDetails.instantBankCredit` instead.
    */
   instantBankDetails?: InstantBankTransactionDetails | undefined;
 };

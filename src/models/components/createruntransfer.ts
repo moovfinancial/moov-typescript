@@ -26,7 +26,7 @@ import {
 } from "./schedulepaymentmethod.js";
 
 /**
- * Defines the attributes of a transfer.
+ * Details of the transfer to create when the occurrence runs.
  */
 export type CreateRunTransfer = {
   amount: Amount;
