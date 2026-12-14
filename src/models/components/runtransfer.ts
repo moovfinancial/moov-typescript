@@ -25,6 +25,9 @@ import {
   SchedulePaymentMethod$outboundSchema,
 } from "./schedulepaymentmethod.js";
 
+/**
+ * Details of the transfer to create when the occurrence runs.
+ */
 export type RunTransfer = {
   amount: Amount;
   /**
