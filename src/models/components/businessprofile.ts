@@ -66,7 +66,17 @@ export type BusinessProfile = {
    * Indicates whether a tax ID has been provided for this business.
    */
   taxIDProvided?: boolean | undefined;
+  /**
+   * Add representatives with the [add a representative endpoint](https://docs.moov.io/api/moov-accounts/representatives/create/).
+   */
   representatives?: Array<Representative> | undefined;
+  /**
+   *   Whether individuals who own 25% or more of the business have been identified within representatives.
+   *
+   * @remarks
+   *
+   *   Once all representatives have been added, update `profile.business.ownersProvided` with the [update an account endpoint](https://docs.moov.io/api/moov-accounts/accounts/patch/).
+   */
   ownersProvided: boolean;
   industryCodes?: IndustryCodes | undefined;
   /**

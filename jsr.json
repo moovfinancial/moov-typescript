@@ -2,7 +2,7 @@
 
 {
   "name": "@moovio/sdk",
-  "version": "25.12.15",
+  "version": "25.12.16",
   "exports": {
     ".": "./src/index.ts",
     "./node": "./src/node.ts",

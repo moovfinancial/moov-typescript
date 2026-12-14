@@ -1939,3 +1939,13 @@ Based on:
 - [typescript v25.12.15] .
 ### Releases
 - [NPM v25.12.15] https://www.npmjs.com/package/@moovio/sdk/v/25.12.15 - .
+
+## 2026-12-14 16:50:44
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v25.12.16] .
+### Releases
+- [NPM v25.12.16] https://www.npmjs.com/package/@moovio/sdk/v/25.12.16 - .
