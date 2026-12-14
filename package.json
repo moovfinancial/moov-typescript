@@ -1,6 +1,6 @@
 {
   "name": "@moovio/sdk",
-  "version": "24.3.15",
+  "version": "24.3.16",
   "author": "Moov",
   "engines": {
     "node": ">=20"

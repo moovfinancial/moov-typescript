@@ -57,6 +57,9 @@ export type PatchBusiness = {
    * An EIN (employer identification number) for the business. For sole proprietors, an SSN can be used as the EIN.
    */
   taxID?: TaxIDUpdate | undefined;
+  /**
+   * Whether individuals who own 25% or more of the business have been identified within representatives.
+   */
   ownersProvided?: boolean | undefined;
   industryCodes?: IndustryCodes | undefined;
   /**

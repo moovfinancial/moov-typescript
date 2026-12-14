@@ -1,9 +1,9 @@
-speakeasyVersion: 1.811.0
+speakeasyVersion: 1.814.4
 sources:
     latest:
         sourceNamespace: typescript-v2024.01.00
-        sourceRevisionDigest: sha256:2551ff6a5946ce44ae359172e5c6dbe3995cf1b10bbd82947376b6c574aa8407
-        sourceBlobDigest: sha256:4e3276f0dd0aefe53b996f4456a99ecc3ef28ec876d91e1ed24015182206d022
+        sourceRevisionDigest: sha256:cbe9153b7f5fa2711e3743ca6f3473c2131f98c607de3fca2e217695675c3463
+        sourceBlobDigest: sha256:3e20a22be1db9a11aed113c666d80f6c8448836f8e80936fab01e09e45ca9c37
         tags:
             - latest
             - v2024.01.00
@@ -11,10 +11,10 @@ targets:
     latest:
         source: latest
         sourceNamespace: typescript-v2024.01.00
-        sourceRevisionDigest: sha256:2551ff6a5946ce44ae359172e5c6dbe3995cf1b10bbd82947376b6c574aa8407
-        sourceBlobDigest: sha256:4e3276f0dd0aefe53b996f4456a99ecc3ef28ec876d91e1ed24015182206d022
+        sourceRevisionDigest: sha256:cbe9153b7f5fa2711e3743ca6f3473c2131f98c607de3fca2e217695675c3463
+        sourceBlobDigest: sha256:3e20a22be1db9a11aed113c666d80f6c8448836f8e80936fab01e09e45ca9c37
         codeSamplesNamespace: v2024.01.00-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:cf80a67da4f7a8b5e79432c0f8d08112bf2819539271f96738899a4fee940091
+        codeSamplesRevisionDigest: sha256:71d824ac2f3eccd2b7b6c063dc881be465c7fa455a892ad2ed6a9dce26fe0e28
     moov:
         source: latest
         sourceNamespace: api-latest

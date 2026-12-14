@@ -9,6 +9,7 @@ import { accountsDisconnect } from "../funcs/accountsDisconnect.js";
 import { accountsGet } from "../funcs/accountsGet.js";
 import { accountsGetCountries } from "../funcs/accountsGetCountries.js";
 import { accountsGetMerchantProcessingAgreement } from "../funcs/accountsGetMerchantProcessingAgreement.js";
+import { accountsGetNetworkIDs } from "../funcs/accountsGetNetworkIDs.js";
 import { accountsGetTermsOfServiceToken } from "../funcs/accountsGetTermsOfServiceToken.js";
 import { accountsList } from "../funcs/accountsList.js";
 import { accountsListConnected } from "../funcs/accountsListConnected.js";
@@ -210,6 +211,24 @@ export class Accounts extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetMerchantProcessingAgreementResponse> {
     return unwrapAsync(accountsGetMerchantProcessingAgreement(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Retrieve the payment network merchant identifiers (MIDs) assigned to an account.
+   *
+   * In `v2027.01.00` and later, returns every distinct enabled `(cardBrand, program, mid)` tuple across `acquiring`, `push`, `pull`, and separate `card-present` assignments, with `mid` represented as a string to preserve leading zeros and `updatedOn` set to the latest update among records contributing a MID. For American Express (`amex`), `mid` maps to the Amex Direct SE number or OptBlue Seller ID associated with the enabled program. Multiple MIDs may be returned for the same brand and program, and unconfigured combinations are omitted. For an accessible account with no contributing MIDs, returns `200` with `networkIDs: []` and `updatedOn: null`.
+   *
+   * In versions prior to `v2027.01.00`, returns nullable per-brand acquiring-only fields (`visaMid`, `mastercardMid`, `discoverMid`, `amexMid`, and `updatedOn`), where `amexMid` maps to the Amex Direct SE number or OptBlue Seller ID, and legacy status codes (including `404` when no acquiring MIDs are configured for the account).
+   */
+  async getNetworkIDs(
+    request: operations.GetAccountNetworkIDsRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetAccountNetworkIDsResponse> {
+    return unwrapAsync(accountsGetNetworkIDs(
       this,
       request,
       options,

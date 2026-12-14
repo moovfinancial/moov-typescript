@@ -7,6 +7,9 @@ import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * ACH-specific options to apply to scheduled transfers.
+ */
 export type AchDetails = {
   /**
    * An optional override of the default NACHA company entry description for a transfer.
@@ -18,6 +21,9 @@ export type AchDetails = {
   originatingCompanyName?: string | undefined;
 };
 
+/**
+ * Card-specific options to apply to scheduled transfers.
+ */
 export type CardDetails = {
   /**
    * An optional override of the default card statement descriptor for a transfer. Accounts must be enabled by Moov to set this field.
@@ -27,7 +33,13 @@ export type CardDetails = {
 
 export type SchedulePaymentMethod = {
   paymentMethodID: string;
+  /**
+   * ACH-specific options to apply to scheduled transfers.
+   */
   achDetails?: AchDetails | undefined;
+  /**
+   * Card-specific options to apply to scheduled transfers.
+   */
   cardDetails?: CardDetails | undefined;
 };
 
