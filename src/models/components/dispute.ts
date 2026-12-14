@@ -49,6 +49,9 @@ export type Dispute = {
    */
   networkReasonDescription?: string | undefined;
   transfer: DisputeTransferDetails;
+  /**
+   * The deadline to respond to the dispute by accepting it or submitting evidence.
+   */
   respondBy: Date;
   /**
    * The status of a particular dispute.
