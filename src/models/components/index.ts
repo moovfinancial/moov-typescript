@@ -7,6 +7,7 @@ export * from "./accountcapability.js";
 export * from "./accountcountries.js";
 export * from "./accountfees.js";
 export * from "./accountnameverification.js";
+export * from "./accountnetworkids.js";
 export * from "./accountterminalapplication.js";
 export * from "./accounttype.js";
 export * from "./accountverificationstatus.js";

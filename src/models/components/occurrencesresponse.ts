@@ -42,8 +42,17 @@ export type OccurrencesResponse = {
    */
   indefinite?: boolean | undefined;
   canceledOn?: Date | undefined;
+  /**
+   * Timestamp the occurrence is scheduled to run its transfer after.
+   */
   runOn: Date;
+  /**
+   * Details of the transfer to create when the occurrence runs.
+   */
   runTransfer: RunTransfer;
+  /**
+   * Timestamp when the occurrence ran. Present only after the occurrence has run.
+   */
   ranOn?: Date | undefined;
   ranTransferID?: string | undefined;
   /**

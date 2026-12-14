@@ -11,6 +11,13 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  * Describes a terminal configuration.
  */
 export type TerminalConfiguration = {
+  /**
+   * An opaque configuration value for the Moov Terminal SDK. Pass it to the SDK unmodified.
+   *
+   * @remarks
+   *
+   * The value is sensitive and time-limited. Fetch it when needed rather than caching or logging it.
+   */
   configuration: string;
 };
 

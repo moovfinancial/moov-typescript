@@ -23,6 +23,9 @@ export type ManualTermsOfServiceUpdate = {
    * The user-agent of the user making the request.
    */
   acceptedUserAgent?: string | undefined;
+  /**
+   * The URL of the website or app where the terms of service were accepted.
+   */
   acceptedDomain?: string | undefined;
 };
 
