@@ -63,7 +63,13 @@ export type TransferData = {
    */
   moovFees?: Array<components.MoovFee> | undefined;
   groupID?: string | undefined;
+  /**
+   * Total amount of refunds initiated against the transfer.
+   */
   refundedAmount?: components.AmountDecimal | undefined;
+  /**
+   * Total amount of disputes initiated against the transfer.
+   */
   disputedAmount?: components.AmountDecimal | undefined;
   /**
    * ID of the sweep that created this transfer.
@@ -95,10 +101,7 @@ export type TransferData = {
    */
   amountDetails?: components.TransferAmountDetails | undefined;
   /**
-   * Authorization amounts.
-   *
-   * @remarks
-   * This field is present only for an auth-capture `card-payment` transfer.
+   * Authorization amounts. Only present for auth-capture `card-payment` transfers.
    */
   authorization?: components.TransferAuthorization | undefined;
   options: components.TransferRailOptions;
@@ -160,7 +163,13 @@ export class Transfer extends MoovError {
    */
   moovFees?: Array<components.MoovFee> | undefined;
   groupID?: string | undefined;
+  /**
+   * Total amount of refunds initiated against the transfer.
+   */
   refundedAmount?: components.AmountDecimal | undefined;
+  /**
+   * Total amount of disputes initiated against the transfer.
+   */
   disputedAmount?: components.AmountDecimal | undefined;
   /**
    * ID of the sweep that created this transfer.
@@ -192,10 +201,7 @@ export class Transfer extends MoovError {
    */
   amountDetails?: components.TransferAmountDetails | undefined;
   /**
-   * Authorization amounts.
-   *
-   * @remarks
-   * This field is present only for an auth-capture `card-payment` transfer.
+   * Authorization amounts. Only present for auth-capture `card-payment` transfers.
    */
   authorization?: components.TransferAuthorization | undefined;
   options: components.TransferRailOptions;

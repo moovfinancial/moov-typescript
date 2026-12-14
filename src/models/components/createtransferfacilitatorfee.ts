@@ -15,6 +15,30 @@ import {
 } from "./amountdecimal.js";
 
 /**
+ * Markup facilitator fee. Only either `total` or `markup` can be set.
+ *
+ * @remarks
+ *
+ * Deprecated in v2026.10 and later: a card payment request that sets it returns a `400`. Use `total` instead.
+ *
+ * @deprecated class: This will be removed in a future release, please migrate away from it as soon as possible.
+ */
+export type Markup = {
+  /**
+   * A 3-letter ISO 4217 currency code.
+   */
+  currency: string;
+  /**
+   * A decimal-formatted numerical string that represents up to 9 decimal place precision.
+   *
+   * @remarks
+   *
+   * For example, $12.987654321 is '12.987654321'.
+   */
+  valueDecimal: string;
+};
+
+/**
  * Total or markup fee to apply when creating a transfer.
  */
 export type CreateTransferFacilitatorFee = {
@@ -24,9 +48,54 @@ export type CreateTransferFacilitatorFee = {
   total?: AmountDecimal | undefined;
   /**
    * Markup facilitator fee. Only either `total` or `markup` can be set.
+   *
+   * @remarks
+   *
+   * Deprecated in v2026.10 and later: a card payment request that sets it returns a `400`. Use `total` instead.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
    */
-  markup?: AmountDecimal | undefined;
+  markup?: Markup | undefined;
 };
+
+/** @internal */
+export const Markup$inboundSchema: z.ZodType<Markup, z.ZodTypeDef, unknown> =
+  /* @__PURE__ */ lazySchema$(() =>
+    z.object({
+      currency: types.string(),
+      valueDecimal: types.string(),
+    })
+  );
+/** @internal */
+export type Markup$Outbound = {
+  currency: string;
+  valueDecimal: string;
+};
+
+/** @internal */
+export const Markup$outboundSchema: z.ZodType<
+  Markup$Outbound,
+  z.ZodTypeDef,
+  Markup
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    currency: z.string(),
+    valueDecimal: z.string(),
+  })
+);
+
+export function markupToJSON(markup: Markup): string {
+  return JSON.stringify(Markup$outboundSchema.parse(markup));
+}
+export function markupFromJSON(
+  jsonString: string,
+): SafeParseResult<Markup, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => Markup$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'Markup' from JSON`,
+  );
+}
 
 /** @internal */
 export const CreateTransferFacilitatorFee$inboundSchema: z.ZodType<
@@ -36,13 +105,13 @@ export const CreateTransferFacilitatorFee$inboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     total: types.optional(AmountDecimal$inboundSchema),
-    markup: types.optional(AmountDecimal$inboundSchema),
+    markup: types.optional(z.lazy(() => Markup$inboundSchema)),
   })
 );
 /** @internal */
 export type CreateTransferFacilitatorFee$Outbound = {
   total?: AmountDecimal$Outbound | undefined;
-  markup?: AmountDecimal$Outbound | undefined;
+  markup?: Markup$Outbound | undefined;
 };
 
 /** @internal */
@@ -53,7 +122,7 @@ export const CreateTransferFacilitatorFee$outboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     total: AmountDecimal$outboundSchema.optional(),
-    markup: AmountDecimal$outboundSchema.optional(),
+    markup: z.lazy(() => Markup$outboundSchema).optional(),
   })
 );
 

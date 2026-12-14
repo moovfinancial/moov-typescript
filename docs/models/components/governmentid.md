@@ -12,5 +12,5 @@ let value: GovernmentID = {};
 
 | Field                                              | Type                                               | Required                                           | Description                                        |
 | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- |
-| `ssn`                                              | [components.Ssn](../../models/components/ssn.md)   | :heavy_minus_sign:                                 | N/A                                                |
-| `itin`                                             | [components.Itin](../../models/components/itin.md) | :heavy_minus_sign:                                 | N/A                                                |
+| `ssn`                                              | [components.Ssn](../../models/components/ssn.md)   | :heavy_minus_sign:                                 | Social security number.                            |
+| `itin`                                             | [components.Itin](../../models/components/itin.md) | :heavy_minus_sign:                                 | Individual taxpayer identification number.         |

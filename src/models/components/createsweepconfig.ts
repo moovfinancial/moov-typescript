@@ -34,6 +34,13 @@ export type CreateSweepConfig = {
    * The text that appears on the banking statement. The default descriptor is a 10 character ID if an override is not set in the sweep configs statementDescriptor.
    */
   statementDescriptor?: string | undefined;
+  /**
+   *   A minimum target balance for the sweep wallet. If the balance falls below the minimumBalance, money is pulled in.
+   *
+   * @remarks
+   *
+   *   If there is excess money above the minimumBalance, the amount is pushed out.
+   */
   minimumBalance?: string | undefined;
   /**
    * Overrides the time of day this wallet's sweep runs. Sweeps only run on US banking days.
