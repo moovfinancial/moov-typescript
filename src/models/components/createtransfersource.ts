@@ -21,7 +21,7 @@ import {
 } from "./createtransfersourcecard.js";
 
 /**
- * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
+ * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, `transferID`, or `captureID` (v2026.10 and later).
  */
 export type CreateTransferSource = {
   /**
@@ -32,6 +32,9 @@ export type CreateTransferSource = {
    */
   transferID?: string | undefined;
   paymentMethodID?: string | undefined;
+  /**
+   * A single-use token that can be used to fund a transfer instead of a saved payment method.
+   */
   paymentToken?: string | undefined;
   cardDetails?: CreateTransferSourceCard | undefined;
   achDetails?: CreateTransferSourceACH | undefined;

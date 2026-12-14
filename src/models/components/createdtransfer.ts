@@ -133,8 +133,14 @@ export type CreatedTransfer = {
   moovFeeDetails?: MoovFeeDetails | undefined;
   groupID?: string | undefined;
   cancellations?: Array<Cancellation> | undefined;
+  /**
+   * Total amount of refunds initiated against the transfer.
+   */
   refundedAmount?: Amount | undefined;
   refunds?: Array<CardAcquiringRefund> | undefined;
+  /**
+   * Total amount of disputes initiated against the transfer.
+   */
   disputedAmount?: Amount | undefined;
   disputes?: Array<CardAcquiringDispute> | undefined;
   sweepID?: string | undefined;

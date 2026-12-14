@@ -52,7 +52,7 @@ import {
 
 export type CreateTransfer = {
   /**
-   * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
+   * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, `transferID`, or `captureID` (v2026.10 and later).
    */
   source: CreateTransferSource;
   /**

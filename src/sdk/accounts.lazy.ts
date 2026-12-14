@@ -185,6 +185,24 @@ const accountsGetMerchantProcessingAgreement =
       ),
     )) as typeof import("../funcs/accountsGetMerchantProcessingAgreement.js").accountsGetMerchantProcessingAgreement;
 
+let accountsGetNetworkIDs$module:
+  | Promise<typeof import("../funcs/accountsGetNetworkIDs.js")>
+  | undefined;
+const accountsGetNetworkIDs =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/accountsGetNetworkIDs.js").accountsGetNetworkIDs
+    >
+  ) =>
+    new APIPromise(
+      (accountsGetNetworkIDs$module ??= import(
+        "../funcs/accountsGetNetworkIDs.js"
+      ).catch((error: unknown) => {
+        accountsGetNetworkIDs$module = undefined;
+        throw error;
+      })).then((module) => module.accountsGetNetworkIDs(...args).$inspect()),
+    )) as typeof import("../funcs/accountsGetNetworkIDs.js").accountsGetNetworkIDs;
+
 let accountsGetTermsOfServiceToken$module:
   | Promise<typeof import("../funcs/accountsGetTermsOfServiceToken.js")>
   | undefined;
@@ -397,6 +415,24 @@ export class Accounts extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetMerchantProcessingAgreementResponse> {
     return unwrapAsync(accountsGetMerchantProcessingAgreement(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Retrieve the payment network merchant identifiers (MIDs) assigned to an account.
+   *
+   * In `v2027.01.00` and later, returns every distinct enabled `(cardBrand, program, mid)` tuple across `acquiring`, `push`, `pull`, and separate `card-present` assignments, with `mid` represented as a string to preserve leading zeros and `updatedOn` set to the latest update among records contributing a MID. For American Express (`amex`), `mid` maps to the Amex Direct SE number or OptBlue Seller ID associated with the enabled program. Multiple MIDs may be returned for the same brand and program, and unconfigured combinations are omitted. For an accessible account with no contributing MIDs, returns `200` with `networkIDs: []` and `updatedOn: null`.
+   *
+   * In versions prior to `v2027.01.00`, returns nullable per-brand acquiring-only fields (`visaMid`, `mastercardMid`, `discoverMid`, `amexMid`, and `updatedOn`), where `amexMid` maps to the Amex Direct SE number or OptBlue Seller ID, and legacy status codes (including `404` when no acquiring MIDs are configured for the account).
+   */
+  async getNetworkIDs(
+    request: operations.GetAccountNetworkIDsRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetAccountNetworkIDsResponse> {
+    return unwrapAsync(accountsGetNetworkIDs(
       this,
       request,
       options,

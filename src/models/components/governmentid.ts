@@ -8,18 +8,42 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Social security number.
+ */
 export type Ssn = {
+  /**
+   * Full social security number.
+   */
   full?: string | undefined;
+  /**
+   * Last four digits of social security number.
+   */
   lastFour?: string | undefined;
 };
 
+/**
+ * Individual taxpayer identification number.
+ */
 export type Itin = {
+  /**
+   * Full individual taxpayer identification number.
+   */
   full?: string | undefined;
+  /**
+   * Last four digits of individual taxpayer identification number.
+   */
   lastFour?: string | undefined;
 };
 
 export type GovernmentID = {
+  /**
+   * Social security number.
+   */
   ssn?: Ssn | undefined;
+  /**
+   * Individual taxpayer identification number.
+   */
   itin?: Itin | undefined;
 };
 

@@ -84,10 +84,12 @@ export const LinkCardError$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new LinkCardError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new LinkCardError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

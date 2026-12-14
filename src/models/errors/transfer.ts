@@ -64,8 +64,14 @@ export type TransferData = {
   moovFees?: Array<components.MoovFee> | undefined;
   groupID?: string | undefined;
   cancellations?: Array<components.Cancellation> | undefined;
+  /**
+   * Total amount of refunds initiated against the transfer.
+   */
   refundedAmount?: components.Amount | undefined;
   refunds?: Array<components.CardAcquiringRefund> | undefined;
+  /**
+   * Total amount of disputes initiated against the transfer.
+   */
   disputedAmount?: components.Amount | undefined;
   disputes?: Array<components.CardAcquiringDispute> | undefined;
   /**
@@ -159,8 +165,14 @@ export class Transfer extends MoovError {
   moovFees?: Array<components.MoovFee> | undefined;
   groupID?: string | undefined;
   cancellations?: Array<components.Cancellation> | undefined;
+  /**
+   * Total amount of refunds initiated against the transfer.
+   */
   refundedAmount?: components.Amount | undefined;
   refunds?: Array<components.CardAcquiringRefund> | undefined;
+  /**
+   * Total amount of disputes initiated against the transfer.
+   */
   disputedAmount?: components.Amount | undefined;
   disputes?: Array<components.CardAcquiringDispute> | undefined;
   /**
@@ -296,10 +308,12 @@ export const Transfer$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new Transfer(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new Transfer(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

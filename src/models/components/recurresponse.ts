@@ -22,6 +22,9 @@ export type RecurResponse = {
    *   Generators available online at the following sites - https://freetools.textmagic.com/rrule-generator, https://jkbrzt.github.io/rrule/
    */
   recurrenceRule: string;
+  /**
+   * Details of the transfer to create when the occurrence runs.
+   */
   runTransfer: RunTransfer;
   /**
    * True if the RRule set runs indefinitely.

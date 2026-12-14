@@ -34,7 +34,7 @@ export type Occurrence = {
    */
   runOn?: Date | undefined;
   /**
-   * Defines the attributes of a transfer.
+   * Details of the transfer to create when the occurrence runs.
    */
   runTransfer?: CreateRunTransfer | undefined;
 };

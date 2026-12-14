@@ -38,6 +38,9 @@ export type UpdateInvoice = {
    */
   lineItems?: CreateInvoiceLineItemsUpdate | undefined;
   invoiceDate?: Date | null | undefined;
+  /**
+   * A notification email will be sent to the customer once the invoice is 24 hours past due, or 24 hours after the invoice is sent if that is later.
+   */
   dueDate?: Date | null | undefined;
   /**
    *   The status can be updated to one of the following values under specific conditions:
