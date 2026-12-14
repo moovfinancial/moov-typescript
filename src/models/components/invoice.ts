@@ -101,6 +101,9 @@ export type Invoice = {
   invoicePayments?: Array<InvoicePayment> | undefined;
   createdOn: Date;
   invoiceDate?: Date | undefined;
+  /**
+   * A notification email will be sent to the customer once the invoice is 24 hours past due, or 24 hours after the invoice is sent if that is later.
+   */
   dueDate?: Date | undefined;
   sentOn?: Date | undefined;
   paidOn?: Date | undefined;

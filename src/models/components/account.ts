@@ -95,8 +95,17 @@ export type Account = {
    * User provided settings to manage an account.
    */
   settings?: Settings | undefined;
+  /**
+   * The date and time the account was created.
+   */
   createdOn: Date;
+  /**
+   * The date and time the account was updated.
+   */
   updatedOn: Date;
+  /**
+   * The date and time the account was disconnected.
+   */
   disconnectedOn?: Date | undefined;
 };
 
