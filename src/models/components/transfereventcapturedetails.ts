@@ -25,6 +25,10 @@ export type TransferEventCaptureDetails = {
   captureID: string;
   status: CaptureStatus;
   failureCode?: CardTransactionFailureCode | undefined;
+  /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -37,6 +41,7 @@ export const TransferEventCaptureDetails$inboundSchema: z.ZodType<
     captureID: types.string(),
     status: CaptureStatus$inboundSchema,
     failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+    failureDescription: types.optional(types.string()),
   })
 );
 /** @internal */
@@ -44,6 +49,7 @@ export type TransferEventCaptureDetails$Outbound = {
   captureID: string;
   status: string;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -56,6 +62,7 @@ export const TransferEventCaptureDetails$outboundSchema: z.ZodType<
     captureID: z.string(),
     status: CaptureStatus$outboundSchema,
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
   })
 );
 

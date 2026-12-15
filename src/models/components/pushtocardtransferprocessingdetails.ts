@@ -27,6 +27,10 @@ export type PushToCardTransferProcessingDetails = {
   networkTransactionID?: string | undefined;
   networkResponseCode?: string | undefined;
   failureCode?: CardTransactionFailureCode | undefined;
+  /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -41,6 +45,7 @@ export const PushToCardTransferProcessingDetails$inboundSchema: z.ZodType<
     networkTransactionID: types.optional(types.string()),
     networkResponseCode: types.optional(types.string()),
     failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+    failureDescription: types.optional(types.string()),
   })
 );
 /** @internal */
@@ -50,6 +55,7 @@ export type PushToCardTransferProcessingDetails$Outbound = {
   networkTransactionID?: string | undefined;
   networkResponseCode?: string | undefined;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -64,6 +70,7 @@ export const PushToCardTransferProcessingDetails$outboundSchema: z.ZodType<
     networkTransactionID: z.string().optional(),
     networkResponseCode: z.string().optional(),
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
   })
 );
 

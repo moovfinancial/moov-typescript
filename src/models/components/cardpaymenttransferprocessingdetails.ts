@@ -27,6 +27,10 @@ export type CardPaymentTransferProcessingDetails = {
   networkTransactionID?: string | undefined;
   failureCode?: CardTransactionFailureCode | undefined;
   /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
+  /**
    * The retrieval reference number assigned by the card network to the card payment.
    */
   retrievalReferenceNumber?: string | undefined;
@@ -43,6 +47,7 @@ export const CardPaymentTransferProcessingDetails$inboundSchema: z.ZodType<
     authorizationCode: types.optional(types.string()),
     networkTransactionID: types.optional(types.string()),
     failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+    failureDescription: types.optional(types.string()),
     retrievalReferenceNumber: types.optional(types.string()),
   })
 );
@@ -52,6 +57,7 @@ export type CardPaymentTransferProcessingDetails$Outbound = {
   authorizationCode?: string | undefined;
   networkTransactionID?: string | undefined;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
   retrievalReferenceNumber?: string | undefined;
 };
 
@@ -66,6 +72,7 @@ export const CardPaymentTransferProcessingDetails$outboundSchema: z.ZodType<
     authorizationCode: z.string().optional(),
     networkTransactionID: z.string().optional(),
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
     retrievalReferenceNumber: z.string().optional(),
   })
 );
