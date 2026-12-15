@@ -79,6 +79,10 @@ export type Capture = {
    */
   facilitatorFeeAmount?: AmountDecimal | undefined;
   failureCode?: CardTransactionFailureCode | undefined;
+  /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -97,6 +101,7 @@ export const Capture$inboundSchema: z.ZodType<Capture, z.ZodTypeDef, unknown> =
       amountDetails: types.optional(TransferAmountDetails$inboundSchema),
       facilitatorFeeAmount: types.optional(AmountDecimal$inboundSchema),
       failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+      failureDescription: types.optional(types.string()),
     })
   );
 /** @internal */
@@ -113,6 +118,7 @@ export type Capture$Outbound = {
   amountDetails?: TransferAmountDetails$Outbound | undefined;
   facilitatorFeeAmount?: AmountDecimal$Outbound | undefined;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -134,6 +140,7 @@ export const Capture$outboundSchema: z.ZodType<
     amountDetails: TransferAmountDetails$outboundSchema.optional(),
     facilitatorFeeAmount: AmountDecimal$outboundSchema.optional(),
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
   })
 );
 
