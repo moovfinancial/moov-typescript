@@ -86,10 +86,12 @@ export const UpdatePaymentLinkError$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new UpdatePaymentLinkError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new UpdatePaymentLinkError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

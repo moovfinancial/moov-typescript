@@ -34,18 +34,42 @@ export type UpdateRepresentativeBirthDate = {
   year?: number | undefined;
 };
 
+/**
+ * Social security number.
+ */
 export type UpdateRepresentativeSsn = {
+  /**
+   * Full social security number.
+   */
   full?: string | undefined;
+  /**
+   * Last four digits of social security number.
+   */
   lastFour?: string | undefined;
 };
 
+/**
+ * Individual taxpayer identification number.
+ */
 export type UpdateRepresentativeItin = {
+  /**
+   * Full individual taxpayer identification number.
+   */
   full?: string | undefined;
+  /**
+   * Last four digits of individual taxpayer identification number.
+   */
   lastFour?: string | undefined;
 };
 
 export type UpdateRepresentativeGovernmentID = {
+  /**
+   * Social security number.
+   */
   ssn?: UpdateRepresentativeSsn | undefined;
+  /**
+   * Individual taxpayer identification number.
+   */
   itin?: UpdateRepresentativeItin | undefined;
 };
 

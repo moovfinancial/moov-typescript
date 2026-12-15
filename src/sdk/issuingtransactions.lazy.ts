@@ -7,6 +7,132 @@ import * as operations from "../models/operations/index.js";
 import { APIPromise } from "../types/async.js";
 import { unwrapAsync } from "../types/fp.js";
 
+let issuingTransactionsCreateRTAConfig$module:
+  | Promise<typeof import("../funcs/issuingTransactionsCreateRTAConfig.js")>
+  | undefined;
+const issuingTransactionsCreateRTAConfig =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsCreateRTAConfig.js").issuingTransactionsCreateRTAConfig
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsCreateRTAConfig$module ??= import(
+        "../funcs/issuingTransactionsCreateRTAConfig.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsCreateRTAConfig$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsCreateRTAConfig(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsCreateRTAConfig.js").issuingTransactionsCreateRTAConfig;
+
+let issuingTransactionsGetRTAConfig$module:
+  | Promise<typeof import("../funcs/issuingTransactionsGetRTAConfig.js")>
+  | undefined;
+const issuingTransactionsGetRTAConfig =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsGetRTAConfig.js").issuingTransactionsGetRTAConfig
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsGetRTAConfig$module ??= import(
+        "../funcs/issuingTransactionsGetRTAConfig.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsGetRTAConfig$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsGetRTAConfig(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsGetRTAConfig.js").issuingTransactionsGetRTAConfig;
+
+let issuingTransactionsUpdateRTAConfig$module:
+  | Promise<typeof import("../funcs/issuingTransactionsUpdateRTAConfig.js")>
+  | undefined;
+const issuingTransactionsUpdateRTAConfig =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsUpdateRTAConfig.js").issuingTransactionsUpdateRTAConfig
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsUpdateRTAConfig$module ??= import(
+        "../funcs/issuingTransactionsUpdateRTAConfig.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsUpdateRTAConfig$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsUpdateRTAConfig(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsUpdateRTAConfig.js").issuingTransactionsUpdateRTAConfig;
+
+let issuingTransactionsCreateRTASigningSecret$module:
+  | Promise<
+    typeof import("../funcs/issuingTransactionsCreateRTASigningSecret.js")
+  >
+  | undefined;
+const issuingTransactionsCreateRTASigningSecret =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsCreateRTASigningSecret.js").issuingTransactionsCreateRTASigningSecret
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsCreateRTASigningSecret$module ??= import(
+        "../funcs/issuingTransactionsCreateRTASigningSecret.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsCreateRTASigningSecret$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsCreateRTASigningSecret(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsCreateRTASigningSecret.js").issuingTransactionsCreateRTASigningSecret;
+
+let issuingTransactionsListRTASigningSecrets$module:
+  | Promise<
+    typeof import("../funcs/issuingTransactionsListRTASigningSecrets.js")
+  >
+  | undefined;
+const issuingTransactionsListRTASigningSecrets =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsListRTASigningSecrets.js").issuingTransactionsListRTASigningSecrets
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsListRTASigningSecrets$module ??= import(
+        "../funcs/issuingTransactionsListRTASigningSecrets.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsListRTASigningSecrets$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsListRTASigningSecrets(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsListRTASigningSecrets.js").issuingTransactionsListRTASigningSecrets;
+
+let issuingTransactionsRetireRTASigningSecret$module:
+  | Promise<
+    typeof import("../funcs/issuingTransactionsRetireRTASigningSecret.js")
+  >
+  | undefined;
+const issuingTransactionsRetireRTASigningSecret =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsRetireRTASigningSecret.js").issuingTransactionsRetireRTASigningSecret
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsRetireRTASigningSecret$module ??= import(
+        "../funcs/issuingTransactionsRetireRTASigningSecret.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsRetireRTASigningSecret$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsRetireRTASigningSecret(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsRetireRTASigningSecret.js").issuingTransactionsRetireRTASigningSecret;
+
 let issuingTransactionsListActivity$module:
   | Promise<typeof import("../funcs/issuingTransactionsListActivity.js")>
   | undefined;
@@ -146,6 +272,115 @@ const issuingTransactionsGet =
     )) as typeof import("../funcs/issuingTransactionsGet.js").issuingTransactionsGet;
 
 export class IssuingTransactions extends ClientSDK {
+  /**
+   * Create the account's real-time authorization (RTA) configuration.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async createRTAConfig(
+    request: operations.CreateRTAConfigRequest,
+    options?: RequestOptions,
+  ): Promise<operations.CreateRTAConfigResponse> {
+    return unwrapAsync(issuingTransactionsCreateRTAConfig(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Retrieve the account's real-time authorization configuration, including Moov's defaults where applicable for unset values.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async getRTAConfig(
+    request: operations.GetRTAConfigRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetRTAConfigResponse> {
+    return unwrapAsync(issuingTransactionsGetRTAConfig(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Update the account's real-time authorization configuration.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async updateRTAConfig(
+    request: operations.UpdateRTAConfigRequest,
+    options?: RequestOptions,
+  ): Promise<operations.UpdateRTAConfigResponse> {
+    return unwrapAsync(issuingTransactionsUpdateRTAConfig(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Generate a new primary signing secret. The previous primary secret becomes the secondary secret, and any
+   * earlier secondary secret is retired. The response is the only time Moov returns the secret value.
+   *
+   * Requires an existing configuration.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async createRTASigningSecret(
+    request: operations.CreateRTASigningSecretRequest,
+    options?: RequestOptions,
+  ): Promise<operations.CreateRTASigningSecretResponse> {
+    return unwrapAsync(issuingTransactionsCreateRTASigningSecret(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * List the account's signing secrets. Secret values are not returned.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async listRTASigningSecrets(
+    request: operations.ListRTASigningSecretsRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ListRTASigningSecretsResponse> {
+    return unwrapAsync(issuingTransactionsListRTASigningSecrets(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Retire a secondary signing secret after you stop using it to verify messages, so Moov stops signing with it.
+   *
+   * If you do not retire it, Moov retires it when you generate the next secret.
+   *
+   * You cannot retire the primary secret. Generate a new one instead.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async retireRTASigningSecret(
+    request: operations.RetireRTASigningSecretRequest,
+    options?: RequestOptions,
+  ): Promise<operations.RetireRTASigningSecretResponse | undefined> {
+    return unwrapAsync(issuingTransactionsRetireRTASigningSecret(
+      this,
+      request,
+      options,
+    ));
+  }
+
   /**
    * List issued card activity associated with a Moov account.
    *

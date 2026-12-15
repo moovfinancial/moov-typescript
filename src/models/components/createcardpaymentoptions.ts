@@ -47,8 +47,7 @@ export type CreateCardPaymentOptions = {
    *
    * @remarks
    *
-   * Crucial for recurring and merchant-initiated transactions as per card scheme rules.
-   * Omit for customer-initiated e-commerce transactions.
+   * Not supported in v2026.10 and later when the source is a `card-payment`, `apple-pay`, or `google-pay` payment method.
    */
   transactionSource?: TransactionSource | undefined;
   /**

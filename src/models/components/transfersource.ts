@@ -60,6 +60,10 @@ export type TransferSource = {
    * String present only if the transfer is part of a transfer group.
    */
   transferID?: string | undefined;
+  /**
+   * ID of the capture this transfer is chained off. Present only if the transfer was created with `source.captureID`, in which case `transferID` is omitted.
+   */
+  captureID?: string | undefined;
   paymentMethodID?: string | undefined;
   /**
    * The payment method type that represents a payment rail and directionality
@@ -97,6 +101,7 @@ export const TransferSource$inboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     transferID: types.optional(types.string()),
+    captureID: types.optional(types.string()),
     paymentMethodID: types.optional(types.string()),
     paymentMethodType: types.optional(TransferPaymentMethodType$inboundSchema),
     account: types.optional(TransferAccount$inboundSchema),
@@ -113,6 +118,7 @@ export const TransferSource$inboundSchema: z.ZodType<
 /** @internal */
 export type TransferSource$Outbound = {
   transferID?: string | undefined;
+  captureID?: string | undefined;
   paymentMethodID?: string | undefined;
   paymentMethodType?: string | undefined;
   account?: TransferAccount$Outbound | undefined;
@@ -132,6 +138,7 @@ export const TransferSource$outboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     transferID: z.string().optional(),
+    captureID: z.string().optional(),
     paymentMethodID: z.string().optional(),
     paymentMethodType: TransferPaymentMethodType$outboundSchema.optional(),
     account: TransferAccount$outboundSchema.optional(),

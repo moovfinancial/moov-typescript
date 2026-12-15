@@ -2019,3 +2019,13 @@ Based on:
 - [typescript v0.0.0-dev.38] .
 ### Releases
 - [NPM v0.0.0-dev.38] https://www.npmjs.com/package/@moovio/sdk/v/0.0.0-dev.38 - .
+
+## 2026-12-15 00:14:25
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v0.0.0-dev.39] .
+### Releases
+- [NPM v0.0.0-dev.39] https://www.npmjs.com/package/@moovio/sdk/v/0.0.0-dev.39 - .

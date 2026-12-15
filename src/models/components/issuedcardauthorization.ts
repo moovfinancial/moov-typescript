@@ -18,6 +18,11 @@ import {
   IssuingAuthorizationStatus$outboundSchema,
 } from "./issuingauthorizationstatus.js";
 import {
+  IssuingAVSResult,
+  IssuingAVSResult$inboundSchema,
+  IssuingAVSResult$outboundSchema,
+} from "./issuingavsresult.js";
+import {
   IssuingDeclineReason,
   IssuingDeclineReason$inboundSchema,
   IssuingDeclineReason$outboundSchema,
@@ -66,6 +71,10 @@ export type IssuedCardAuthorization = {
    * authorization or event has been declined.
    */
   declineReason?: IssuingDeclineReason | undefined;
+  /**
+   * The result of Moov's address verification (AVS) check.
+   */
+  avsResult?: IssuingAVSResult | undefined;
 };
 
 /** @internal */
@@ -87,6 +96,7 @@ export const IssuedCardAuthorization$inboundSchema: z.ZodType<
     createdOn: types.date(),
     cardTransactions: types.optional(z.array(types.string())),
     declineReason: types.optional(IssuingDeclineReason$inboundSchema),
+    avsResult: types.optional(IssuingAVSResult$inboundSchema),
   })
 );
 /** @internal */
@@ -103,6 +113,7 @@ export type IssuedCardAuthorization$Outbound = {
   createdOn: string;
   cardTransactions?: Array<string> | undefined;
   declineReason?: string | undefined;
+  avsResult?: string | undefined;
 };
 
 /** @internal */
@@ -124,6 +135,7 @@ export const IssuedCardAuthorization$outboundSchema: z.ZodType<
     createdOn: z.date().transform(v => v.toISOString()),
     cardTransactions: z.array(z.string()).optional(),
     declineReason: IssuingDeclineReason$outboundSchema.optional(),
+    avsResult: IssuingAVSResult$outboundSchema.optional(),
   })
 );
 

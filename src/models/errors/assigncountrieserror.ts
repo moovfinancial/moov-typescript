@@ -45,10 +45,12 @@ export const AssignCountriesError$inboundSchema: z.ZodType<
     body$: z.string(),
   })
     .transform((v) => {
-      return new AssignCountriesError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new AssignCountriesError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     })
 );

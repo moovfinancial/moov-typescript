@@ -131,7 +131,13 @@ export type CreatedTransfer = {
    */
   moovFeeDetails?: MoovFeeDetails | undefined;
   groupID?: string | undefined;
+  /**
+   * Total amount of refunds initiated against the transfer.
+   */
   refundedAmount?: AmountDecimal | undefined;
+  /**
+   * Total amount of disputes initiated against the transfer.
+   */
   disputedAmount?: AmountDecimal | undefined;
   sweepID?: string | undefined;
   scheduleID?: string | undefined;
@@ -156,10 +162,7 @@ export type CreatedTransfer = {
    */
   amountDetails?: TransferAmountDetails | undefined;
   /**
-   * Authorization amounts.
-   *
-   * @remarks
-   * This field is present only for an auth-capture `card-payment` transfer.
+   * Authorization amounts. Only present for auth-capture `card-payment` transfers.
    */
   authorization?: TransferAuthorization | undefined;
   options: TransferRailOptions;

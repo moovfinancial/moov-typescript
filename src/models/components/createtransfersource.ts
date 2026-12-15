@@ -15,7 +15,7 @@ import {
 } from "./createtransferpaymenttoken.js";
 
 /**
- * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
+ * Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, `transferID`, or `captureID` (v2026.10 and later).
  */
 export type CreateTransferSource = {
   /**
@@ -25,13 +25,17 @@ export type CreateTransferSource = {
    * associating the new transfer with a parent transfer.
    */
   transferID?: string | undefined;
-  paymentMethodID?: string | undefined;
   /**
-   * A single-use payment token to use as the transfer's source.
+   * A `captureID` is used to create a transfer group, associating the new transfer with a capture.
    *
    * @remarks
-   *
-   * The payment is authorized when the transfer is created.
+   * As with `transferID`, the new transfer executes when the capture completes and is canceled if the capture fails.
+   * Requires a capture from a manual-capture card authorization (for example, a `card-payment` transfer with `captureMethod: manual`); attempting to chain off a capture from an automatic-capture transfer with `captureID` returns a `422`.
+   */
+  captureID?: string | undefined;
+  paymentMethodID?: string | undefined;
+  /**
+   * A single-use token that can be used to fund a transfer instead of a saved payment method.
    */
   paymentToken?: CreateTransferPaymentToken | undefined;
 };
@@ -44,6 +48,7 @@ export const CreateTransferSource$inboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     transferID: types.optional(types.string()),
+    captureID: types.optional(types.string()),
     paymentMethodID: types.optional(types.string()),
     paymentToken: types.optional(CreateTransferPaymentToken$inboundSchema),
   })
@@ -51,6 +56,7 @@ export const CreateTransferSource$inboundSchema: z.ZodType<
 /** @internal */
 export type CreateTransferSource$Outbound = {
   transferID?: string | undefined;
+  captureID?: string | undefined;
   paymentMethodID?: string | undefined;
   paymentToken?: CreateTransferPaymentToken$Outbound | undefined;
 };
@@ -63,6 +69,7 @@ export const CreateTransferSource$outboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     transferID: z.string().optional(),
+    captureID: z.string().optional(),
     paymentMethodID: z.string().optional(),
     paymentToken: CreateTransferPaymentToken$outboundSchema.optional(),
   })

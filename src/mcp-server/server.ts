@@ -20,6 +20,7 @@ import { tool$accountsDisconnect } from "./tools/accountsDisconnect.js";
 import { tool$accountsGet } from "./tools/accountsGet.js";
 import { tool$accountsGetCountries } from "./tools/accountsGetCountries.js";
 import { tool$accountsGetMerchantProcessingAgreement } from "./tools/accountsGetMerchantProcessingAgreement.js";
+import { tool$accountsGetNetworkIDs } from "./tools/accountsGetNetworkIDs.js";
 import { tool$accountsGetTermsOfServiceToken } from "./tools/accountsGetTermsOfServiceToken.js";
 import { tool$accountsList } from "./tools/accountsList.js";
 import { tool$accountsListConnected } from "./tools/accountsListConnected.js";
@@ -122,13 +123,19 @@ import { tool$invoicesGetInvoice } from "./tools/invoicesGetInvoice.js";
 import { tool$invoicesListInvoicePayments } from "./tools/invoicesListInvoicePayments.js";
 import { tool$invoicesListInvoices } from "./tools/invoicesListInvoices.js";
 import { tool$invoicesUpdateInvoice } from "./tools/invoicesUpdateInvoice.js";
+import { tool$issuingTransactionsCreateRTAConfig } from "./tools/issuingTransactionsCreateRTAConfig.js";
+import { tool$issuingTransactionsCreateRTASigningSecret } from "./tools/issuingTransactionsCreateRTASigningSecret.js";
 import { tool$issuingTransactionsGet } from "./tools/issuingTransactionsGet.js";
 import { tool$issuingTransactionsGetActivity } from "./tools/issuingTransactionsGetActivity.js";
 import { tool$issuingTransactionsGetAuthorization } from "./tools/issuingTransactionsGetAuthorization.js";
+import { tool$issuingTransactionsGetRTAConfig } from "./tools/issuingTransactionsGetRTAConfig.js";
 import { tool$issuingTransactionsList } from "./tools/issuingTransactionsList.js";
 import { tool$issuingTransactionsListActivity } from "./tools/issuingTransactionsListActivity.js";
 import { tool$issuingTransactionsListAuthorizationEvents } from "./tools/issuingTransactionsListAuthorizationEvents.js";
 import { tool$issuingTransactionsListAuthorizations } from "./tools/issuingTransactionsListAuthorizations.js";
+import { tool$issuingTransactionsListRTASigningSecrets } from "./tools/issuingTransactionsListRTASigningSecrets.js";
+import { tool$issuingTransactionsRetireRTASigningSecret } from "./tools/issuingTransactionsRetireRTASigningSecret.js";
+import { tool$issuingTransactionsUpdateRTAConfig } from "./tools/issuingTransactionsUpdateRTAConfig.js";
 import { tool$onboardingCreateInvite } from "./tools/onboardingCreateInvite.js";
 import { tool$onboardingGetInvite } from "./tools/onboardingGetInvite.js";
 import { tool$onboardingListInvites } from "./tools/onboardingListInvites.js";
@@ -233,7 +240,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "Moov",
-    version: "0.0.0-dev.38",
+    version: "0.0.0-dev.39",
   });
 
   const client = new MoovCore({
@@ -274,6 +281,7 @@ export function createMCPServer(deps: {
   tool(tool$accountsGetCountries);
   tool(tool$accountsAssignCountries);
   tool(tool$accountsGetMerchantProcessingAgreement);
+  tool(tool$accountsGetNetworkIDs);
   tool(tool$accountsGetTermsOfServiceToken);
   tool(tool$adjustmentsList);
   tool(tool$adjustmentsGet);
@@ -450,6 +458,12 @@ export function createMCPServer(deps: {
   tool(tool$cardIssuingGet);
   tool(tool$cardIssuingUpdate);
   tool(tool$cardIssuingGetFull);
+  tool(tool$issuingTransactionsCreateRTAConfig);
+  tool(tool$issuingTransactionsGetRTAConfig);
+  tool(tool$issuingTransactionsUpdateRTAConfig);
+  tool(tool$issuingTransactionsCreateRTASigningSecret);
+  tool(tool$issuingTransactionsListRTASigningSecrets);
+  tool(tool$issuingTransactionsRetireRTASigningSecret);
   tool(tool$issuingTransactionsListActivity);
   tool(tool$issuingTransactionsGetActivity);
   tool(tool$issuingTransactionsListAuthorizations);

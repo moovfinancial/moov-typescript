@@ -61,6 +61,7 @@ export * from "./requestcarderror.js";
 export * from "./responsevalidationerror.js";
 export * from "./reversalvalidationerror.js";
 export * from "./revoketokenrequesterror.js";
+export * from "./rtaconfigerror.js";
 export * from "./schedulevalidationerror.js";
 export * from "./sdkvalidationerror.js";
 export * from "./terminalapplicationerror.js";
