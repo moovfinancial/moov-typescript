@@ -16,6 +16,10 @@ import {
 export type CardPaymentRefundProcessingDetails = {
   networkTransactionID?: string | undefined;
   failureCode?: CardTransactionFailureCode | undefined;
+  /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -27,12 +31,14 @@ export const CardPaymentRefundProcessingDetails$inboundSchema: z.ZodType<
   z.object({
     networkTransactionID: types.optional(types.string()),
     failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+    failureDescription: types.optional(types.string()),
   })
 );
 /** @internal */
 export type CardPaymentRefundProcessingDetails$Outbound = {
   networkTransactionID?: string | undefined;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -44,6 +50,7 @@ export const CardPaymentRefundProcessingDetails$outboundSchema: z.ZodType<
   z.object({
     networkTransactionID: z.string().optional(),
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
   })
 );
 

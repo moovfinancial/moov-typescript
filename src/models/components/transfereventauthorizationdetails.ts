@@ -25,6 +25,10 @@ export type TransferEventAuthorizationDetails = {
   authorizationID: string;
   status: TransferEventAuthorizationStatus;
   failureCode?: CardTransactionFailureCode | undefined;
+  /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -37,6 +41,7 @@ export const TransferEventAuthorizationDetails$inboundSchema: z.ZodType<
     authorizationID: types.string(),
     status: TransferEventAuthorizationStatus$inboundSchema,
     failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+    failureDescription: types.optional(types.string()),
   })
 );
 /** @internal */
@@ -44,6 +49,7 @@ export type TransferEventAuthorizationDetails$Outbound = {
   authorizationID: string;
   status: string;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -56,6 +62,7 @@ export const TransferEventAuthorizationDetails$outboundSchema: z.ZodType<
     authorizationID: z.string(),
     status: TransferEventAuthorizationStatus$outboundSchema,
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
   })
 );
 

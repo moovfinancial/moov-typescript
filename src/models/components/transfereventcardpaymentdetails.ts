@@ -24,6 +24,10 @@ export type TransferEventCardPaymentDetails = {
    */
   status: CardPaymentTransactionStatus;
   failureCode?: CardTransactionFailureCode | undefined;
+  /**
+   * A user-friendly description about the failure. Present only if failureCode is set.
+   */
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -35,12 +39,14 @@ export const TransferEventCardPaymentDetails$inboundSchema: z.ZodType<
   z.object({
     status: CardPaymentTransactionStatus$inboundSchema,
     failureCode: types.optional(CardTransactionFailureCode$inboundSchema),
+    failureDescription: types.optional(types.string()),
   })
 );
 /** @internal */
 export type TransferEventCardPaymentDetails$Outbound = {
   status: string;
   failureCode?: string | undefined;
+  failureDescription?: string | undefined;
 };
 
 /** @internal */
@@ -52,6 +58,7 @@ export const TransferEventCardPaymentDetails$outboundSchema: z.ZodType<
   z.object({
     status: CardPaymentTransactionStatus$outboundSchema,
     failureCode: CardTransactionFailureCode$outboundSchema.optional(),
+    failureDescription: z.string().optional(),
   })
 );
 
