@@ -46,6 +46,10 @@ export type IncurredFee = {
    */
   createdOn?: Date | undefined;
   /**
+   * The date and time the fee was billed. Determines which statement includes the fee. Statement periods start and end in Central Time (America/Chicago). Omitted until the fee is billed.
+   */
+  billedOn?: Date | undefined;
+  /**
    * Name of the fee.
    */
   feeName?: string | undefined;
@@ -82,6 +86,7 @@ export const IncurredFee$inboundSchema: z.ZodType<
     accountID: types.optional(types.string()),
     walletID: types.optional(types.string()),
     createdOn: types.optional(types.date()),
+    billedOn: types.optional(types.date()),
     feeName: types.optional(types.string()),
     amount: types.optional(AmountDecimal$inboundSchema),
     generatedBy: types.optional(GeneratedBy$inboundSchema),
@@ -96,6 +101,7 @@ export type IncurredFee$Outbound = {
   accountID?: string | undefined;
   walletID?: string | undefined;
   createdOn?: string | undefined;
+  billedOn?: string | undefined;
   feeName?: string | undefined;
   amount?: AmountDecimal$Outbound | undefined;
   generatedBy?: GeneratedBy$Outbound | undefined;
@@ -115,6 +121,7 @@ export const IncurredFee$outboundSchema: z.ZodType<
     accountID: z.string().optional(),
     walletID: z.string().optional(),
     createdOn: z.date().transform(v => v.toISOString()).optional(),
+    billedOn: z.date().transform(v => v.toISOString()).optional(),
     feeName: z.string().optional(),
     amount: AmountDecimal$outboundSchema.optional(),
     generatedBy: GeneratedBy$outboundSchema.optional(),

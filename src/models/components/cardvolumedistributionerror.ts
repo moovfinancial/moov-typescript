@@ -8,10 +8,25 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Validation errors for `cardVolumeDistribution`.
+ */
 export type CardVolumeDistributionError = {
+  /**
+   * Error message for `ecommercePercentage`.
+   */
   ecommercePercentage?: string | undefined;
+  /**
+   * Error message for `cardPresentPercentage`.
+   */
   cardPresentPercentage?: string | undefined;
+  /**
+   * Error message for `mailOrPhonePercentage`.
+   */
   mailOrPhonePercentage?: string | undefined;
+  /**
+   * Error message for `debtRepaymentPercentage`.
+   */
   debtRepaymentPercentage?: string | undefined;
 };
 

@@ -8,9 +8,21 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * The percentage of transactions by customer type. The percentages should total 100.
+ */
 export type VolumeShareByCustomerType = {
+  /**
+   * Percentage of transactions with business customers (B2B). Minimum value is 0, maximum is 100.
+   */
   business?: number | undefined;
+  /**
+   * Percentage of transactions with consumers (B2C). Minimum value is 0, maximum is 100.
+   */
   consumer?: number | undefined;
+  /**
+   * Percentage of transactions that are person-to-person (P2P). Minimum value is 0, maximum is 100.
+   */
   p2p?: number | undefined;
 };
 

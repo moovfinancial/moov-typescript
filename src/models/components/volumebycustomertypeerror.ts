@@ -8,8 +8,17 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Validation errors for `volumeByCustomerType`.
+ */
 export type VolumeByCustomerTypeError = {
+  /**
+   * Error message for `businessToBusinessPercentage`.
+   */
   businessToBusinessPercentage?: string | undefined;
+  /**
+   * Error message for `consumerToBusinessPercentage`.
+   */
   consumerToBusinessPercentage?: string | undefined;
 };
 

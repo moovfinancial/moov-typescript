@@ -385,7 +385,7 @@ const value: components.WebhookDataAuthorizationExpiring = {
   merchantAccountID: "<id>",
   partnerAccountID: "<id>",
   authorizationID: "<id>",
-  expiresOn: new Date("2026-07-21T20:32:06.125Z"),
+  expiresOn: new Date("2027-07-22T00:06:27.141Z"),
 };
 ```
 

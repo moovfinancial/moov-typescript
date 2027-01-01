@@ -7,11 +7,17 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import * as openEnums from "../../types/enums.js";
 import { OpenEnum } from "../../types/enums.js";
 
+/**
+ * Where the business's customers are located.
+ */
 export const GeographicReach = {
   InternationalOnly: "international-only",
   UsAndInternational: "us-and-international",
   UsOnly: "us-only",
 } as const;
+/**
+ * Where the business's customers are located.
+ */
 export type GeographicReach = OpenEnum<typeof GeographicReach>;
 
 /** @internal */

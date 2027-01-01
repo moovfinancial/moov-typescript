@@ -21,7 +21,7 @@ let value: GetAdjustmentResponse = {
       currency: "USD",
       valueDecimal: "12.987654321",
     },
-    createdOn: new Date("2024-06-26T00:18:45.111Z"),
+    createdOn: new Date("2025-06-26T20:26:10.800Z"),
   },
 };
 ```

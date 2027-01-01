@@ -14,7 +14,13 @@ import {
   EstimatedActivity$outboundSchema,
 } from "./estimatedactivity.js";
 
+/**
+ * Underwriting data for the `send-funds.push-to-card` capability.
+ */
 export type SendFundsPushToCard = {
+  /**
+   * Estimated transaction activity for sending funds through push-to-card transfers.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

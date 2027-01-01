@@ -27,7 +27,7 @@ let value: GetWalletTransactionResponse = {
     sourceID: "<id>",
     status: "completed",
     memo: "<value>",
-    createdOn: new Date("2025-06-22T18:29:55.677Z"),
+    createdOn: new Date("2026-06-23T06:42:03.236Z"),
     currency: "USD",
     grossAmount: 862334,
     grossAmountDecimal: "<value>",

@@ -8,8 +8,8 @@
 ```typescript
 const value: components.CardAcquiringRefund = {
   refundID: "<id>",
-  createdOn: new Date("2026-06-07T20:56:11.094Z"),
-  updatedOn: new Date("2024-10-25T09:30:32.179Z"),
+  createdOn: new Date("2027-06-08T01:28:19.405Z"),
+  updatedOn: new Date("2025-10-26T02:58:28.975Z"),
   status: "created",
   amount: {
     currency: "USD",
@@ -29,7 +29,7 @@ const value: components.CardAcquiringRefund = {
 ```typescript
 const value: components.AsyncCreatedRefund = {
   refundID: "<id>",
-  createdOn: new Date("2026-11-13T01:32:10.890Z"),
+  createdOn: new Date("2027-11-13T02:36:28.617Z"),
   amount: {
     currency: "USD",
     value: 1204,

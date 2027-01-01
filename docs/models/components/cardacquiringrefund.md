@@ -9,8 +9,8 @@ import { CardAcquiringRefund } from "@moovio/sdk/models/components";
 
 let value: CardAcquiringRefund = {
   refundID: "<id>",
-  createdOn: new Date("2026-06-07T20:56:11.094Z"),
-  updatedOn: new Date("2024-10-25T09:30:32.179Z"),
+  createdOn: new Date("2027-06-08T01:28:19.405Z"),
+  updatedOn: new Date("2025-10-26T02:58:28.975Z"),
   status: "created",
   amount: {
     currency: "USD",

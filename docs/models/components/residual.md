@@ -8,8 +8,8 @@ import { Residual } from "@moovio/sdk/models/components";
 let value: Residual = {
   residualID: "<id>",
   partnerAccountID: "<id>",
-  periodStart: new Date("2024-07-08T15:36:45.257Z"),
-  periodEnd: new Date("2024-09-04T13:40:51.094Z"),
+  periodStart: new Date("2025-07-09T11:27:34.705Z"),
+  periodEnd: new Date("2025-09-05T08:15:34.624Z"),
   merchantFees: {
     currency: "USD",
     valueDecimal: "12.987654321",
@@ -27,8 +27,8 @@ let value: Residual = {
     currency: "USD",
     valueDecimal: "12.987654321",
   },
-  createdOn: new Date("2024-10-07T09:59:23.847Z"),
-  updatedOn: new Date("2024-03-27T23:35:26.423Z"),
+  createdOn: new Date("2025-10-08T03:50:58.041Z"),
+  updatedOn: new Date("2025-03-28T21:41:09.373Z"),
 };
 ```
 

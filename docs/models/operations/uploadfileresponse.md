@@ -15,10 +15,10 @@ let value: UploadFileResponse = {
     fileStatus: "pending",
     metadata:
       "{\"error_code\": \"document-name-mismatch\", \"requirement_id\": \"document.individual.verification\", \"representative_id\": \"c63ab175-251d-497e-a267-7346d087e180\", \"comment\": \"testing comment\"",
-    decisionReason: "not correct file",
+    decisionReason: "Incorrect file",
     fileSizeBytes: 896328,
-    createdOn: new Date("2026-12-04T11:10:20.106Z"),
-    updatedOn: new Date("2025-01-01T21:57:10.934Z"),
+    createdOn: new Date("2027-12-04T11:46:30.708Z"),
+    updatedOn: new Date("2026-01-02T13:55:06.271Z"),
   },
 };
 ```

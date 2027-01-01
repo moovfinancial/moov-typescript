@@ -14,6 +14,9 @@ import {
 } from "./addresssuggestion.js";
 
 export type EnrichedAddressResponse = {
+  /**
+   * A list of addresses that match the search criteria.
+   */
   suggestions: Array<AddressSuggestion>;
 };
 

@@ -32,8 +32,8 @@ let value: Representative = {
     ownershipPercentage: 38,
     jobTitle: "CEO",
   },
-  createdOn: new Date("2026-10-24T15:01:06.684Z"),
-  updatedOn: new Date("2025-12-04T05:34:14.629Z"),
+  createdOn: new Date("2027-10-24T16:30:56.769Z"),
+  updatedOn: new Date("2026-12-04T14:10:17.353Z"),
 };
 ```
 

@@ -21,7 +21,7 @@ export type IndustryTaxonomy = {
    */
   displayName: string;
   /**
-   * Category slug
+   * Identifier for the broader category the industry belongs to.
    */
   category: string;
   /**
