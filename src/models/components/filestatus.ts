@@ -7,17 +7,11 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import * as openEnums from "../../types/enums.js";
 import { OpenEnum } from "../../types/enums.js";
 
-/**
- * The file's status.
- */
 export const FileStatus = {
   Pending: "pending",
   Approved: "approved",
   Rejected: "rejected",
 } as const;
-/**
- * The file's status.
- */
 export type FileStatus = OpenEnum<typeof FileStatus>;
 
 /** @internal */

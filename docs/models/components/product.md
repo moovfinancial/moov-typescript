@@ -36,8 +36,8 @@ let value: Product = {
     fullName: "Food, Beverages & Tobacco > Beverages",
     level: 2,
   },
-  createdOn: new Date("2026-01-24T01:11:05.530Z"),
-  updatedOn: new Date("2024-01-29T12:17:53.381Z"),
+  createdOn: new Date("2027-01-24T08:40:22.222Z"),
+  updatedOn: new Date("2025-01-29T11:40:25.686Z"),
 };
 ```
 

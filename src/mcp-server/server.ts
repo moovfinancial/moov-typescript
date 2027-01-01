@@ -60,6 +60,7 @@ import { tool$capabilitiesList } from "./tools/capabilitiesList.js";
 import { tool$capabilitiesRequest } from "./tools/capabilitiesRequest.js";
 import { tool$cardIssuingCreateAuthorization } from "./tools/cardIssuingCreateAuthorization.js";
 import { tool$cardIssuingCreateClearing } from "./tools/cardIssuingCreateClearing.js";
+import { tool$cardIssuingCreateIncremental } from "./tools/cardIssuingCreateIncremental.js";
 import { tool$cardIssuingCreateReversal } from "./tools/cardIssuingCreateReversal.js";
 import { tool$cardIssuingGet } from "./tools/cardIssuingGet.js";
 import { tool$cardIssuingGetFull } from "./tools/cardIssuingGetFull.js";
@@ -233,7 +234,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "Moov",
-    version: "26.10.2",
+    version: "26.10.3",
   });
 
   const client = new MoovCore({
@@ -444,6 +445,7 @@ export function createMCPServer(deps: {
   tool(tool$cardIssuingListMerchantCategories);
   tool(tool$cardIssuingCreateAuthorization);
   tool(tool$cardIssuingCreateClearing);
+  tool(tool$cardIssuingCreateIncremental);
   tool(tool$cardIssuingCreateReversal);
   tool(tool$cardIssuingRequest);
   tool(tool$cardIssuingList);

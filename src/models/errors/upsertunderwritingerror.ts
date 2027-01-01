@@ -9,13 +9,25 @@ import * as components from "../components/index.js";
 import { MoovError } from "./mooverror.js";
 
 export type UpsertUnderwritingErrorData = {
+  /**
+   * Error message for `geographicReach`.
+   */
   geographicReach?: string | undefined;
+  /**
+   * Error message for `businessPresence`.
+   */
   businessPresence?: string | undefined;
   pendingLitigation?: string | undefined;
+  /**
+   * Validation errors for `volumeShareByCustomerType`.
+   */
   volumeShareByCustomerType?:
     | components.VolumeShareByCustomerTypeError
     | undefined;
   collectFunds?: components.CollectFundsError | undefined;
+  /**
+   * Validation errors for `moneyTransfer`.
+   */
   moneyTransfer?: components.MoneyTransferError | undefined;
   sendFunds?: components.SendFundsError | undefined;
   cardIssuing?: components.CardIssuingError | undefined;
@@ -23,19 +35,40 @@ export type UpsertUnderwritingErrorData = {
   error?: string | undefined;
   averageTransactionSize?: string | undefined;
   maxTransactionSize?: string | undefined;
+  /**
+   * Validation errors for `volumeByCustomerType`.
+   */
   volumeByCustomerType?: components.VolumeByCustomerTypeError | undefined;
+  /**
+   * Validation errors for `cardVolumeDistribution`.
+   */
   cardVolumeDistribution?: components.CardVolumeDistributionError | undefined;
+  /**
+   * Validation errors for `fulfillment`.
+   */
   fulfillment?: components.FulfillmentDetailsError | undefined;
 };
 
 export class UpsertUnderwritingError extends MoovError {
+  /**
+   * Error message for `geographicReach`.
+   */
   geographicReach?: string | undefined;
+  /**
+   * Error message for `businessPresence`.
+   */
   businessPresence?: string | undefined;
   pendingLitigation?: string | undefined;
+  /**
+   * Validation errors for `volumeShareByCustomerType`.
+   */
   volumeShareByCustomerType?:
     | components.VolumeShareByCustomerTypeError
     | undefined;
   collectFunds?: components.CollectFundsError | undefined;
+  /**
+   * Validation errors for `moneyTransfer`.
+   */
   moneyTransfer?: components.MoneyTransferError | undefined;
   sendFunds?: components.SendFundsError | undefined;
   cardIssuing?: components.CardIssuingError | undefined;
@@ -43,8 +76,17 @@ export class UpsertUnderwritingError extends MoovError {
   error?: string | undefined;
   averageTransactionSize?: string | undefined;
   maxTransactionSize?: string | undefined;
+  /**
+   * Validation errors for `volumeByCustomerType`.
+   */
   volumeByCustomerType?: components.VolumeByCustomerTypeError | undefined;
+  /**
+   * Validation errors for `cardVolumeDistribution`.
+   */
   cardVolumeDistribution?: components.CardVolumeDistributionError | undefined;
+  /**
+   * Validation errors for `fulfillment`.
+   */
   fulfillment?: components.FulfillmentDetailsError | undefined;
 
   /** The original data that was passed to this error instance. */

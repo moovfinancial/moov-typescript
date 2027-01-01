@@ -10,6 +10,7 @@ let value: GetOnboardingInviteResponse = {
   result: {
     code: "N1IA5eWYNh",
     link: "https://decisive-disk.net/",
+    termsOfServiceURL: "https://example.com/terms-of-service",
     scopes: [
       "accounts.read",
     ],
@@ -36,7 +37,7 @@ let value: GetOnboardingInviteResponse = {
       accountMode: "production",
       displayName: "Bob's Widgets",
     },
-    createdOn: new Date("2026-04-10T10:25:23.393Z"),
+    createdOn: new Date("2027-04-10T16:14:18.500Z"),
   },
 };
 ```

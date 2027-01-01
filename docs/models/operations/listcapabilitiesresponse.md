@@ -17,8 +17,8 @@ let value: ListCapabilitiesResponse = {
       capability: "send-funds.instant-bank",
       accountID: "<id>",
       status: "in-review",
-      createdOn: new Date("2026-09-22T23:59:04.800Z"),
-      updatedOn: new Date("2025-02-17T07:49:20.437Z"),
+      createdOn: new Date("2027-09-23T02:10:28.062Z"),
+      updatedOn: new Date("2026-02-17T22:46:17.079Z"),
     },
   ],
 };

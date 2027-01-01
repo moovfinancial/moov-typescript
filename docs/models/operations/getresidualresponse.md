@@ -16,8 +16,8 @@ let value: GetResidualResponse = {
   result: {
     residualID: "<id>",
     partnerAccountID: "<id>",
-    periodStart: new Date("2025-10-19T03:09:51.352Z"),
-    periodEnd: new Date("2024-04-16T12:56:12.342Z"),
+    periodStart: new Date("2026-10-19T12:46:28.258Z"),
+    periodEnd: new Date("2025-04-17T10:36:13.644Z"),
     merchantFees: {
       currency: "USD",
       valueDecimal: "12.987654321",
@@ -35,8 +35,8 @@ let value: GetResidualResponse = {
       currency: "USD",
       valueDecimal: "12.987654321",
     },
-    createdOn: new Date("2024-12-12T15:51:06.813Z"),
-    updatedOn: new Date("2026-02-14T01:01:45.152Z"),
+    createdOn: new Date("2025-12-13T08:15:38.833Z"),
+    updatedOn: new Date("2027-02-14T08:03:26.881Z"),
   },
 };
 ```

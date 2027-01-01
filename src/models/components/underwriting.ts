@@ -80,22 +80,58 @@ import {
  * Describes underwriting values (in USD) used for card payment acceptance.
  */
 export type Underwriting = {
+  /**
+   * The average transaction amount, in whole US dollars.
+   */
   averageTransactionSize?: number | undefined;
+  /**
+   * The largest single transaction amount, in whole US dollars.
+   */
   maxTransactionSize?: number | undefined;
+  /**
+   * The average total transaction volume per month, in whole US dollars.
+   */
   averageMonthlyTransactionVolume?: number | undefined;
   /**
    * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
    */
   status?: UnderwritingStatus | undefined;
+  /**
+   * The percentage of transactions by customer type. Should total 100.
+   */
   volumeByCustomerType?: VolumeByCustomerType | undefined;
+  /**
+   * Describes the distribution of card transactions by payment type. Should total 100.
+   */
   cardVolumeDistribution?: CardVolumeDistribution | undefined;
+  /**
+   * Details about how the business fulfills orders.
+   */
   fulfillment?: FulfillmentDetails | undefined;
+  /**
+   * Where the business's customers are located.
+   */
   geographicReach?: GeographicReach | undefined;
+  /**
+   * How the business operates and interacts with its customers.
+   */
   businessPresence?: BusinessPresence | undefined;
   pendingLitigation?: PendingLitigation | undefined;
+  /**
+   * The percentage of transactions by customer type. The percentages should total 100.
+   */
   volumeShareByCustomerType?: VolumeShareByCustomerType | undefined;
+  /**
+   * Underwriting data for the collect-funds capabilities, grouped by payment method.
+   */
   collectFunds?: CollectFunds | undefined;
+  /**
+   * Underwriting details for the `money-transfer.push-to-card` and `money-transfer.pull-from-card` capabilities.
+   */
   moneyTransfer?: MoneyTransfer | undefined;
+  /**
+   * Underwriting data for the send-funds capabilities, grouped by payment method.
+   */
   sendFunds?: SendFunds | undefined;
   /**
    * Underwriting data for the `card-issuing` capability.

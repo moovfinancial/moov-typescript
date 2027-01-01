@@ -3,7 +3,7 @@
  */
 
 import { MoovCore } from "../core.js";
-import { encodeSimple } from "../lib/encodings.js";
+import { encodeJSON, encodeSimple } from "../lib/encodings.js";
 import { matchStatusCode } from "../lib/http.js";
 import * as M from "../lib/matchers.js";
 import { compactMap } from "../lib/primitives.js";
@@ -29,6 +29,11 @@ import { Result } from "../types/fp.js";
  * Create a simulated reversal for an authorization on an issued card in test mode. See our [test mode](https://docs.moov.io/guides/get-started/test-mode)
  * guide for more information.
  *
+ * To reverse part of the authorization, send an `amount`:
+ * - With an `amount` less than the authorized amount, the reversal is partial and the authorization stays `pending`.
+ * - If `amount` is omitted or equal to the authorized amount, the reversal is full and the status becomes `canceled`.
+ * - An amount greater than the authorized amount or less than or equal to zero returns an error.
+ *
  * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
  * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
  */
@@ -40,6 +45,7 @@ export function cardIssuingCreateReversal(
   Result<
     operations.CreateReversalSimulationResponse,
     | errors.GenericError
+    | errors.ReversalSimulationValidationError
     | MoovError
     | ResponseValidationError
     | ConnectionError
@@ -66,6 +72,7 @@ async function $do(
     Result<
       operations.CreateReversalSimulationResponse,
       | errors.GenericError
+      | errors.ReversalSimulationValidationError
       | MoovError
       | ResponseValidationError
       | ConnectionError
@@ -88,7 +95,9 @@ async function $do(
     return [parsed, { status: "invalid" }];
   }
   const payload = parsed.value;
-  const body = null;
+  const body = encodeJSON("body", payload.CreateReversalSimulation, {
+    explode: true,
+  });
 
   const pathParams = {
     accountID: encodeSimple("accountID", payload.accountID, {
@@ -110,6 +119,7 @@ async function $do(
   const path = pathResult.value;
 
   const headers = new Headers(compactMap({
+    "Content-Type": "application/json",
     Accept: "application/json",
   }));
 
@@ -165,6 +175,7 @@ async function $do(
   const [result] = await M.match<
     operations.CreateReversalSimulationResponse,
     | errors.GenericError
+    | errors.ReversalSimulationValidationError
     | MoovError
     | ResponseValidationError
     | ConnectionError
@@ -183,6 +194,9 @@ async function $do(
       key: "Result",
     }),
     M.jsonErr([400, 409], errors.GenericError$inboundSchema, { hdrs: true }),
+    M.jsonErr(422, errors.ReversalSimulationValidationError$inboundSchema, {
+      hdrs: true,
+    }),
     M.fail([401, 403, 404, 429]),
     M.fail([500, 504]),
     M.fail("4XX"),

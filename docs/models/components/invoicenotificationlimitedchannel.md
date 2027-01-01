@@ -7,7 +7,7 @@ import { InvoiceNotificationLimitedChannel } from "@moovio/sdk/models/components
 
 let value: InvoiceNotificationLimitedChannel = {
   channel: "email",
-  availableOn: new Date("2025-01-21T15:59:01.394Z"),
+  availableOn: new Date("2026-01-22T07:30:59.696Z"),
 };
 ```
 

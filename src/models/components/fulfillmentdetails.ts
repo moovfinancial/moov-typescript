@@ -13,10 +13,25 @@ import {
   ReturnPolicyType$outboundSchema,
 } from "./returnpolicytype.js";
 
+/**
+ * Details about how the business fulfills orders.
+ */
 export type FulfillmentDetails = {
+  /**
+   * Whether the business sells physical goods.
+   */
   hasPhysicalGoods: boolean;
+  /**
+   * Whether the business ships products to its customers.
+   */
   isShippingProduct: boolean;
+  /**
+   * The typical number of days it takes to ship an order.
+   */
   shipmentDurationDays: number;
+  /**
+   * The business's return policy.
+   */
   returnPolicy: ReturnPolicyType;
 };
 

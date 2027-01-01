@@ -49,8 +49,8 @@ let value: CreateProductResponse = {
       fullName: "Food, Beverages & Tobacco > Beverages",
       level: 2,
     },
-    createdOn: new Date("2026-03-01T18:29:56.552Z"),
-    updatedOn: new Date("2026-06-08T19:52:23.368Z"),
+    createdOn: new Date("2027-03-02T01:10:58.417Z"),
+    updatedOn: new Date("2027-06-09T00:23:16.339Z"),
   },
 };
 ```

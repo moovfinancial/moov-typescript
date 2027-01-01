@@ -14,7 +14,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type FileUploadMetadata = {
   /**
-   * The representative ID that the file is for. Required when filePurpose is `representativeVerification`.
+   * The representative ID whom the file is for. Required when `filePurpose` is `representativeVerification`.
    */
   representativeId?: string | undefined;
   /**

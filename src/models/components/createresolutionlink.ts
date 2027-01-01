@@ -18,7 +18,7 @@ import {
  */
 export type CreateResolutionLink = {
   /**
-   * The recipient contact information for the resolution link.
+   * Contact information for the recipient of a resolution link. Provide either `email` or `phone`, but not both.
    */
   recipient: ResolutionLinkRecipient;
 };
