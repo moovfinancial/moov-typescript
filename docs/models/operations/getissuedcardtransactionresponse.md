@@ -25,7 +25,7 @@ let value: GetIssuedCardTransactionResponse = {
     issuedCardID: "<id>",
     fundingWalletID: "<id>",
     amount: "-14.89",
-    authorizedOn: new Date("2026-10-19T15:16:59.378Z"),
+    authorizedOn: new Date("2027-10-19T16:53:22.754Z"),
     merchantData: {
       networkID: "111111111111111",
       name: "Whole Body Fitness",
@@ -35,7 +35,7 @@ let value: GetIssuedCardTransactionResponse = {
       state: "CA",
       mcc: "7298",
     },
-    createdOn: new Date("2025-12-03T11:08:11.589Z"),
+    createdOn: new Date("2026-12-03T19:45:14.863Z"),
   },
 };
 ```

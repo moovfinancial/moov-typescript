@@ -31,9 +31,12 @@ export type RetrieveFeesRequest = {
    * Optional date-time to exclusively filter all fees created before this date-time.
    */
   endDateTime?: string | undefined;
+  /**
+   * The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.
+   */
   skip?: number | undefined;
   /**
-   * Page size. When omitted, the server defaults to `200`.
+   * Maximum number of results to return per page. When omitted, the server defaults to `200`.
    */
   count?: number | undefined;
 };

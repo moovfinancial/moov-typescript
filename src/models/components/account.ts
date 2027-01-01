@@ -62,6 +62,9 @@ export type Account = {
    * The type of entity represented by this account.
    */
   accountType: AccountType;
+  /**
+   * The account's display name, generated from its profile.
+   */
   displayName: string;
   /**
    * Describes a Moov account profile. A profile will have a business, individual, or guest depending on the account's type.

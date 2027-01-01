@@ -7,8 +7,17 @@ import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Validation errors for `fulfillment`.
+ */
 export type FulfillmentDetailsError = {
+  /**
+   * Error message for `shipmentDurationDays`.
+   */
   shipmentDurationDays?: string | undefined;
+  /**
+   * Error message for `returnPolicy`.
+   */
   returnPolicy?: string | undefined;
 };
 

@@ -7,7 +7,7 @@ import { AsyncTransfer } from "@moovio/sdk/models/components";
 
 let value: AsyncTransfer = {
   transferID: "<id>",
-  createdOn: new Date("2024-09-12T14:46:37.589Z"),
+  createdOn: new Date("2025-09-13T09:10:46.861Z"),
 };
 ```
 
