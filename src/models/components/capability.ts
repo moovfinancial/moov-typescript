@@ -49,6 +49,9 @@ export type Capability = {
    * Represents individual and business data necessary to facilitate the enabling of a capability for an account.
    */
   requirements?: CapabilityRequirement | undefined;
+  /**
+   * The reason the capability was disabled. Present when `status` is `disabled`.
+   */
   disabledReason?: string | undefined;
   createdOn: Date;
   updatedOn: Date;

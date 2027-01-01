@@ -52,12 +52,30 @@ import {
 } from "./volumesharebycustomertype.js";
 
 export type UpsertUnderwriting = {
+  /**
+   * Where the business's customers are located.
+   */
   geographicReach?: GeographicReach | undefined;
+  /**
+   * How the business operates and interacts with its customers.
+   */
   businessPresence?: BusinessPresence | undefined;
   pendingLitigation?: PendingLitigation | undefined;
+  /**
+   * The percentage of transactions by customer type. The percentages should total 100.
+   */
   volumeShareByCustomerType?: VolumeShareByCustomerType | undefined;
+  /**
+   * Underwriting data for the collect-funds capabilities, grouped by payment method.
+   */
   collectFunds?: CollectFunds | undefined;
+  /**
+   * Underwriting details for the `money-transfer.push-to-card` and `money-transfer.pull-from-card` capabilities.
+   */
   moneyTransfer?: MoneyTransfer | undefined;
+  /**
+   * Underwriting data for the send-funds capabilities, grouped by payment method.
+   */
   sendFunds?: SendFunds | undefined;
   /**
    * For most use cases, you can omit `submissionIntent`. Set it to `wait` to pause the account's underwriting approval process until you send a subsequent request with `submissionIntent` set to `submit`.

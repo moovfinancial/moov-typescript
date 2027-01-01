@@ -1,5 +1,7 @@
 # SendFundsInstantBank
 
+Underwriting data for the `send-funds.instant-bank` capability.
+
 ## Example Usage
 
 ```typescript
@@ -10,6 +12,6 @@ let value: SendFundsInstantBank = {};
 
 ## Fields
 
-| Field                                                                        | Type                                                                         | Required                                                                     | Description                                                                  |
-| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| `estimatedActivity`                                                          | [components.EstimatedActivity](../../models/components/estimatedactivity.md) | :heavy_minus_sign:                                                           | N/A                                                                          |
+| Field                                                                           | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `estimatedActivity`                                                             | [components.EstimatedActivity](../../models/components/estimatedactivity.md)    | :heavy_minus_sign:                                                              | Estimated transaction activity for sending funds through instant bank payments. |

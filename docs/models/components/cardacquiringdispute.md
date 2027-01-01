@@ -9,7 +9,7 @@ import { CardAcquiringDispute } from "@moovio/sdk/models/components";
 
 let value: CardAcquiringDispute = {
   disputeID: "<id>",
-  createdOn: new Date("2025-10-30T10:59:50.441Z"),
+  createdOn: new Date("2026-10-30T20:21:34.464Z"),
   amount: {
     currency: "USD",
     value: 1204,

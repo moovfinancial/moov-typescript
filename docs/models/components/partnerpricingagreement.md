@@ -9,7 +9,7 @@ let value: PartnerPricingAgreement = {
   agreementID: "<id>",
   planID: "<id>",
   name: "<value>",
-  acceptedOn: new Date("2025-10-20T05:54:48.430Z"),
+  acceptedOn: new Date("2026-10-20T15:29:57.474Z"),
   status: "terminated",
   cardAcquiringModel: "cost-plus",
   billableFees: [

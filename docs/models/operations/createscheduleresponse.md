@@ -19,7 +19,7 @@ let value: CreateScheduleResponse = {
     occurrences: [
       {
         mode: "production",
-        runOn: new Date("2024-12-06T16:58:18.357Z"),
+        runOn: new Date("2025-12-07T09:30:39.691Z"),
         runTransfer: {
           amount: {
             currency: "USD",
@@ -169,8 +169,8 @@ let value: CreateScheduleResponse = {
     },
     scheduleID: "c520f1b9-0ba7-42f5-b977-248cdbe41c69",
     sourceAccountID: "c520f1b9-0ba7-42f5-b977-248cdbe41c69",
-    createdOn: new Date("2025-01-13T23:54:26.206Z"),
-    updatedOn: new Date("2026-07-04T10:48:35.137Z"),
+    createdOn: new Date("2026-01-14T15:36:29.139Z"),
+    updatedOn: new Date("2027-07-04T14:45:48.244Z"),
   },
 };
 ```

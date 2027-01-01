@@ -29,7 +29,7 @@ let value: GetIssuedCardAuthorizationResponse = {
       state: "CA",
       mcc: "7298",
     },
-    createdOn: new Date("2025-08-13T06:00:53.535Z"),
+    createdOn: new Date("2026-08-13T17:05:22.829Z"),
   },
 };
 ```

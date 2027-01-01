@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 export type ListTicketsRequest = {
   cursor?: string | undefined;
   /**
-   * Page size. When omitted, the server defaults to `200`.
+   * Maximum number of results to return per page. When omitted, the server defaults to `200`.
    */
   count?: number | undefined;
   status?: components.TicketStatus | undefined;

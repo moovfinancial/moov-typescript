@@ -35,7 +35,7 @@ const value: components.AchDebitFundTransferPaymentMethod = {
     bankAccountType: "savings",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-11-26T20:14:56.616Z"),
+    updatedOn: new Date("2027-11-26T21:01:08.061Z"),
   },
 };
 ```
@@ -56,7 +56,7 @@ const value: components.AchDebitCollectTransferPaymentMethod = {
     bankAccountType: "savings",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-11-26T20:14:56.616Z"),
+    updatedOn: new Date("2027-11-26T21:01:08.061Z"),
   },
 };
 ```
@@ -77,7 +77,7 @@ const value: components.AchCreditStandardTransferPaymentMethod = {
     bankAccountType: "savings",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-11-26T20:14:56.616Z"),
+    updatedOn: new Date("2027-11-26T21:01:08.061Z"),
   },
 };
 ```
@@ -98,7 +98,7 @@ const value: components.AchCreditSameDayTransferPaymentMethod = {
     bankAccountType: "savings",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-11-26T20:14:56.616Z"),
+    updatedOn: new Date("2027-11-26T21:01:08.061Z"),
   },
 };
 ```
@@ -119,7 +119,7 @@ const value: components.RtpCreditTransferPaymentMethod = {
     bankAccountType: "savings",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-11-26T20:14:56.616Z"),
+    updatedOn: new Date("2027-11-26T21:01:08.061Z"),
   },
 };
 ```
@@ -328,7 +328,7 @@ const value: components.InstantBankCreditTransferPaymentMethod = {
     bankAccountType: "savings",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-11-26T20:14:56.616Z"),
+    updatedOn: new Date("2027-11-26T21:01:08.061Z"),
   },
 };
 ```

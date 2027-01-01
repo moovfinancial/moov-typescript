@@ -46,6 +46,9 @@ export type PatchIndividual = {
   email?: string | undefined;
   address?: AddressUpdate | undefined;
   birthDate?: BirthDateUpdate | undefined;
+  /**
+   * A government ID, such as an SSN or ITIN.
+   */
   governmentID?: GovernmentID | undefined;
 };
 

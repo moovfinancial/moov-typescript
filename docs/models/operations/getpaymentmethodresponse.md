@@ -22,7 +22,7 @@ let value: GetPaymentMethodResponse = {
       bankAccountType: "checking",
       routingNumber: "<value>",
       lastFourAccountNumber: "<value>",
-      updatedOn: new Date("2024-09-12T06:36:19.592Z"),
+      updatedOn: new Date("2025-09-13T01:00:55.706Z"),
     },
   },
 };

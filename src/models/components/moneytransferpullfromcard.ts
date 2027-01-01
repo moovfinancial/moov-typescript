@@ -14,6 +14,9 @@ import {
 } from "./estimatedactivity.js";
 
 export type MoneyTransferPullFromCard = {
+  /**
+   * Estimated transaction activity for pull-from-card transfers.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 
