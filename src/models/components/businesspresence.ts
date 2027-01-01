@@ -6,6 +6,9 @@ import * as z from "zod/v3";
 import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 
+/**
+ * How the business operates and interacts with its customers.
+ */
 export const BusinessPresence = {
   CommercialOffice: "commercial-office",
   HomeBased: "home-based",
@@ -14,6 +17,9 @@ export const BusinessPresence = {
   OnlineOnly: "online-only",
   RetailStorefront: "retail-storefront",
 } as const;
+/**
+ * How the business operates and interacts with its customers.
+ */
 export type BusinessPresence = ClosedEnum<typeof BusinessPresence>;
 
 /** @internal */

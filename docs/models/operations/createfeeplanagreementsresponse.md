@@ -15,7 +15,7 @@ let value: CreateFeePlanAgreementsResponse = {
     agreementID: "<id>",
     planID: "<id>",
     name: "<value>",
-    acceptedOn: new Date("2026-03-02T13:31:32.859Z"),
+    acceptedOn: new Date("2027-03-02T20:11:32.227Z"),
     status: "terminated",
     cardAcquiringModel: "cost-plus",
     billableFees: [

@@ -35,8 +35,8 @@ let value: IssuedCard = {
       },
     ],
   },
-  createdOn: new Date("2025-10-15T05:44:53.071Z"),
-  updatedOn: new Date("2025-01-09T09:41:42.495Z"),
+  createdOn: new Date("2026-10-15T15:26:36.818Z"),
+  updatedOn: new Date("2026-01-10T01:29:47.438Z"),
 };
 ```
 

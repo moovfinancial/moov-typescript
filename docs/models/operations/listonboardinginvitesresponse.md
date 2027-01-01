@@ -19,6 +19,7 @@ let value: ListOnboardingInvitesResponse = {
     {
       code: "N1IA5eWYNh",
       link: "https://gaseous-depot.net",
+      termsOfServiceURL: "https://example.com/terms-of-service",
       scopes: [
         "accounts.read",
       ],
@@ -45,7 +46,7 @@ let value: ListOnboardingInvitesResponse = {
         accountMode: "production",
         displayName: "Bob's Widgets",
       },
-      createdOn: new Date("2025-12-23T04:04:56.474Z"),
+      createdOn: new Date("2026-12-23T12:16:06.276Z"),
     },
   ],
 };

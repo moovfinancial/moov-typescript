@@ -13,7 +13,7 @@ let value: ListSweepsResponse = {
       status: "canceled",
       accruedAmount: "<value>",
       currency: "USD",
-      accrualStartedOn: new Date("2024-05-29T23:23:30.304Z"),
+      accrualStartedOn: new Date("2025-05-30T20:06:27.485Z"),
       subtotals: [
         {
           type: "moov-fee",

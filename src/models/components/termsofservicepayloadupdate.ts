@@ -13,7 +13,13 @@ import {
   ManualTermsOfServiceUpdate$outboundSchema,
 } from "./manualtermsofserviceupdate.js";
 
+/**
+ * Terms of service acceptance is required for every Moov account that uses wallets, send-funds or collect-funds capabilities.
+ */
 export type TermsOfServicePayloadUpdate = {
+  /**
+   * Generate a token with the [Terms of Service endpoint](https://docs.moov.io/api/moov-accounts/accounts/get-tos/).
+   */
   token?: string | undefined;
   /**
    * Describes the acceptance of the Terms of Service. All data is required, and must be from the user.

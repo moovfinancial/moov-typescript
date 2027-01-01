@@ -6,11 +6,17 @@ import * as z from "zod/v3";
 import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 
+/**
+ * Where the business's customers are located.
+ */
 export const GeographicReach = {
   InternationalOnly: "international-only",
   UsAndInternational: "us-and-international",
   UsOnly: "us-only",
 } as const;
+/**
+ * Where the business's customers are located.
+ */
 export type GeographicReach = ClosedEnum<typeof GeographicReach>;
 
 /** @internal */

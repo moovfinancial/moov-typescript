@@ -35,6 +35,9 @@ export type Itin = {
   lastFour?: string | undefined;
 };
 
+/**
+ * A government ID, such as an SSN or ITIN.
+ */
 export type GovernmentID = {
   /**
    * Social security number.
