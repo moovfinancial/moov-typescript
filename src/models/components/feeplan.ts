@@ -47,9 +47,6 @@ export type FeePlan = {
    * Specifies the card processing pricing model
    */
   cardAcquiringModel: CardAcquiringModel;
-  /**
-   * Additional usage-based fees for this plan.
-   */
   billableFees: Array<BillableFee>;
   /**
    * The minimum spending amount that must be met in the billing period. If actual usage is below the minimum amount, account is charged the difference.

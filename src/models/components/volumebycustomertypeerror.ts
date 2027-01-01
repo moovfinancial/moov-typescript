@@ -7,8 +7,17 @@ import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Validation errors for `volumeByCustomerType`.
+ */
 export type VolumeByCustomerTypeError = {
+  /**
+   * Error message for `businessToBusinessPercentage`.
+   */
   businessToBusinessPercentage?: string | undefined;
+  /**
+   * Error message for `consumerToBusinessPercentage`.
+   */
   consumerToBusinessPercentage?: string | undefined;
 };
 

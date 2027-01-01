@@ -26,11 +26,29 @@ import {
 } from "./volumebycustomertype.js";
 
 export type UpdateUnderwriting = {
+  /**
+   * The average transaction amount, in whole US dollars.
+   */
   averageTransactionSize: number;
+  /**
+   * The largest single transaction amount, in whole US dollars.
+   */
   maxTransactionSize: number;
+  /**
+   * The average total transaction volume per month, in whole US dollars.
+   */
   averageMonthlyTransactionVolume: number;
+  /**
+   * The percentage of transactions by customer type. Should total 100.
+   */
   volumeByCustomerType: VolumeByCustomerType;
+  /**
+   * Describes the distribution of card transactions by payment type. Should total 100.
+   */
   cardVolumeDistribution: CardVolumeDistribution;
+  /**
+   * Details about how the business fulfills orders.
+   */
   fulfillment: FulfillmentDetails;
 };
 

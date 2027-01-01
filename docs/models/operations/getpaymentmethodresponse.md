@@ -22,7 +22,7 @@ let value: GetPaymentMethodResponse = {
       bankAccountType: "loan",
       routingNumber: "<value>",
       lastFourAccountNumber: "<value>",
-      updatedOn: new Date("2026-10-09T09:15:43.090Z"),
+      updatedOn: new Date("2027-10-09T11:05:34.565Z"),
     },
   },
 };

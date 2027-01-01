@@ -32,8 +32,8 @@ let value: GetRepresentativeResponse = {
       ownershipPercentage: 38,
       jobTitle: "CEO",
     },
-    createdOn: new Date("2025-12-21T17:22:40.206Z"),
-    updatedOn: new Date("2026-02-15T00:56:15.037Z"),
+    createdOn: new Date("2026-12-22T01:35:44.001Z"),
+    updatedOn: new Date("2027-02-15T07:56:38.235Z"),
   },
 };
 ```

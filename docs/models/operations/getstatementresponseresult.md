@@ -11,8 +11,8 @@ const value: components.Statement = {
   statementName: "<value>",
   fileName: "example.file",
   fileSize: 353676,
-  billingPeriodStartDateTime: new Date("2025-02-23T14:24:09.014Z"),
-  billingPeriodEndDateTime: new Date("2026-06-27T04:23:41.659Z"),
+  billingPeriodStartDateTime: new Date("2026-02-24T05:12:51.050Z"),
+  billingPeriodEndDateTime: new Date("2027-06-27T08:30:27.661Z"),
   subscriptionIDs: [
     "<value 1>",
     "<value 2>",
@@ -763,8 +763,8 @@ const value: components.Statement = {
       },
     },
   },
-  createdOn: new Date("2026-07-12T04:30:34.060Z"),
-  updatedOn: new Date("2024-03-08T14:45:40.171Z"),
+  createdOn: new Date("2027-07-12T08:17:37.204Z"),
+  updatedOn: new Date("2025-03-09T13:16:49.934Z"),
 };
 ```
 

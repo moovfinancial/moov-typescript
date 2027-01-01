@@ -59,8 +59,8 @@ let value: CreateProductResponse = {
         publicID: "q7lKWleAy9fUNhEGezQ1g",
       },
     ],
-    createdOn: new Date("2025-06-12T00:16:40.280Z"),
-    updatedOn: new Date("2026-03-01T18:29:56.552Z"),
+    createdOn: new Date("2026-06-12T12:42:56.010Z"),
+    updatedOn: new Date("2027-03-02T01:10:58.417Z"),
   },
 };
 ```
