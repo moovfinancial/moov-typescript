@@ -18,8 +18,8 @@ let value: ListImageMetadataResponse = {
       imageID: "<id>",
       publicID: "<id>",
       link: "https://api.moov.io/images/qJRAaAwwF5hmfeAFdHjIb",
-      createdOn: new Date("2025-05-12T00:22:28.280Z"),
-      updatedOn: new Date("2025-03-30T11:26:15.967Z"),
+      createdOn: new Date("2026-05-12T13:29:27.487Z"),
+      updatedOn: new Date("2026-03-31T01:29:08.616Z"),
     },
   ],
 };

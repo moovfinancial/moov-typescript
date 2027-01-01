@@ -215,7 +215,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "Moov",
-    version: "26.5.17",
+    version: "26.5.18",
   });
 
   const client = new MoovCore({

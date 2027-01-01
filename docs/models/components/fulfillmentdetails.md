@@ -1,5 +1,7 @@
 # FulfillmentDetails
 
+Details about how the business fulfills orders.
+
 ## Example Usage
 
 ```typescript
@@ -17,7 +19,7 @@ let value: FulfillmentDetails = {
 
 | Field                                                                      | Type                                                                       | Required                                                                   | Description                                                                |
 | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| `hasPhysicalGoods`                                                         | *boolean*                                                                  | :heavy_check_mark:                                                         | N/A                                                                        |
-| `isShippingProduct`                                                        | *boolean*                                                                  | :heavy_check_mark:                                                         | N/A                                                                        |
-| `shipmentDurationDays`                                                     | *number*                                                                   | :heavy_check_mark:                                                         | N/A                                                                        |
-| `returnPolicy`                                                             | [components.ReturnPolicyType](../../models/components/returnpolicytype.md) | :heavy_check_mark:                                                         | N/A                                                                        |
+| `hasPhysicalGoods`                                                         | *boolean*                                                                  | :heavy_check_mark:                                                         | Whether the business sells physical goods.                                 |
+| `isShippingProduct`                                                        | *boolean*                                                                  | :heavy_check_mark:                                                         | Whether the business ships products to its customers.                      |
+| `shipmentDurationDays`                                                     | *number*                                                                   | :heavy_check_mark:                                                         | The typical number of days it takes to ship an order.                      |
+| `returnPolicy`                                                             | [components.ReturnPolicyType](../../models/components/returnpolicytype.md) | :heavy_check_mark:                                                         | The business's return policy.                                              |

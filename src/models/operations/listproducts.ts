@@ -15,9 +15,12 @@ export type ListProductsRequest = {
    * Allows filtering products by title. This supports partial matches and is case-insensitive
    */
   title?: string | undefined;
+  /**
+   * The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.
+   */
   skip?: number | undefined;
   /**
-   * Page size. When omitted, the server defaults to `200`.
+   * Maximum number of results to return per page. When omitted, the server defaults to `200`.
    */
   count?: number | undefined;
 };

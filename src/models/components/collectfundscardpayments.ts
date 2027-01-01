@@ -30,14 +30,29 @@ import {
   RefundPolicy$outboundSchema,
 } from "./refundpolicy.js";
 
+/**
+ * Underwriting data for the `collect-funds.card-payments` capability.
+ */
 export type CollectFundsCardPayments = {
   /**
-   * Describes the distribution of card transactions by payment method.
+   * How the business's card transactions are split across in-person, mail or phone, and online payments. The percentages must total 100.
    */
   cardAcceptanceMethods?: CardAcceptanceMethods | undefined;
+  /**
+   * Whether the business currently accepts card payments.
+   */
   currentlyAcceptsCards?: boolean | undefined;
+  /**
+   * Estimated transaction activity for accepting card payments.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
+  /**
+   * How and when customers receive what they purchase. May be required when `cardAcceptanceMethods.inPersonPercentage` is less than 80.
+   */
   fulfillment?: Fulfillment | undefined;
+  /**
+   * The business's refund policy. May be required when `cardAcceptanceMethods.inPersonPercentage` is less than 80.
+   */
   refundPolicy?: RefundPolicy | undefined;
 };
 

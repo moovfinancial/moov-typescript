@@ -9,8 +9,8 @@ let value: DisputeEvidenceResponse = {
   evidenceID: "<id>",
   disputeID: "<id>",
   evidenceType: "other",
-  createdOn: new Date("2025-07-28T11:27:55.704Z"),
-  updatedOn: new Date("2024-03-21T03:48:11.832Z"),
+  createdOn: new Date("2026-07-28T22:53:08.408Z"),
+  updatedOn: new Date("2025-03-22T02:02:52.770Z"),
 };
 ```
 

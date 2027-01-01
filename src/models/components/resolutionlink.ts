@@ -37,7 +37,7 @@ export type ResolutionLink = {
    */
   url: string;
   /**
-   * The current status of the resolution link.
+   * The status of a resolution link.
    */
   status: ResolutionLinkStatus;
   /**

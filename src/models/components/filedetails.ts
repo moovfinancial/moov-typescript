@@ -23,17 +23,26 @@ import {
 export type FileDetails = {
   fileID: string;
   fileName: string;
+  /**
+   * The ID of the account the file belongs to.
+   */
   accountID: string;
   /**
    * The purpose of the file being uploaded.
    */
   filePurpose: FilePurpose;
-  /**
-   * The file's status.
-   */
   fileStatus: FileStatus;
+  /**
+   * Additional metadata stored with the file, as a JSON-encoded string.
+   */
   metadata: string;
+  /**
+   * The reason for the review decision on the file, such as why it was rejected.
+   */
   decisionReason?: string | undefined;
+  /**
+   * The size of the file in bytes.
+   */
   fileSizeBytes: number;
   createdOn: Date;
   updatedOn: Date;

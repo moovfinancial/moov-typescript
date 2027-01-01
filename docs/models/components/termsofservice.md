@@ -8,7 +8,7 @@ Describes the acceptance of the Terms of Service.
 import { TermsOfService } from "@moovio/sdk/models/components";
 
 let value: TermsOfService = {
-  acceptedDate: new Date("2024-06-20T10:04:02.960Z"),
+  acceptedDate: new Date("2025-06-21T06:18:49.600Z"),
   acceptedIP: "2001:db8::1",
 };
 ```

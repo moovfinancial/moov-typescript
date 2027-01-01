@@ -18,8 +18,8 @@ let value: GetRefundResponse = {
   },
   result: {
     refundID: "<id>",
-    createdOn: new Date("2026-05-27T17:29:03.562Z"),
-    updatedOn: new Date("2024-12-13T01:02:52.257Z"),
+    createdOn: new Date("2027-05-27T22:15:50.365Z"),
+    updatedOn: new Date("2025-12-13T17:26:54.070Z"),
     status: "failed",
     amount: {
       currency: "USD",

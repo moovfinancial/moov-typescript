@@ -7,9 +7,21 @@ import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Validation errors for `volumeShareByCustomerType`.
+ */
 export type VolumeShareByCustomerTypeError = {
+  /**
+   * Error message for `business`.
+   */
   business?: string | undefined;
+  /**
+   * Error message for `consumer`.
+   */
   consumer?: string | undefined;
+  /**
+   * Error message for `p2p`.
+   */
   p2p?: string | undefined;
 };
 
