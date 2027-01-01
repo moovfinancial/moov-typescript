@@ -22,7 +22,7 @@ let value: GetSweepResponse = {
     status: "closed",
     accruedAmount: "<value>",
     currency: "USD",
-    accrualStartedOn: new Date("2026-08-09T15:26:11.381Z"),
+    accrualStartedOn: new Date("2027-08-09T18:35:51.334Z"),
     subtotals: [
       {
         type: "moov-fee",

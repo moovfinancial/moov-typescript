@@ -52,6 +52,9 @@ export type CreateRepresentative = {
   email?: string | undefined;
   address?: Address | undefined;
   birthDate?: BirthDate | undefined;
+  /**
+   * A government ID, such as an SSN or ITIN.
+   */
   governmentID?: GovernmentID | undefined;
   /**
    * Describes the job responsibilities of a business representative.

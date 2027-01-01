@@ -13,7 +13,13 @@ import {
   EstimatedActivity$outboundSchema,
 } from "./estimatedactivity.js";
 
+/**
+ * Underwriting data for the `send-funds.rtp` capability.
+ */
 export type SendFundsRtp = {
+  /**
+   * Estimated transaction activity for sending funds through RTP.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

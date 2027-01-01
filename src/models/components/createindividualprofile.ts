@@ -43,6 +43,9 @@ export type CreateIndividualProfile = {
   email?: string | undefined;
   address?: Address | undefined;
   birthDate?: BirthDate | undefined;
+  /**
+   * A government ID, such as an SSN or ITIN.
+   */
   governmentID?: GovernmentID | undefined;
 };
 

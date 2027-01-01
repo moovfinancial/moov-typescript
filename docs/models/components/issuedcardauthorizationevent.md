@@ -10,7 +10,7 @@ let value: IssuedCardAuthorizationEvent = {
   eventType: "clearing",
   amount: "-14.89",
   result: "declined",
-  createdOn: new Date("2025-12-05T15:27:04.534Z"),
+  createdOn: new Date("2026-12-06T00:01:15.971Z"),
 };
 ```
 

@@ -8,7 +8,7 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * The entity that generated the fee.
+ * Object indicating what generated the fee (TransferID, CardID, DisputeID, AccountID, or BankAccountID).
  */
 export type GeneratedBy = {
   /**

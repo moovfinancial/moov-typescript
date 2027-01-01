@@ -18,8 +18,8 @@ let value: UploadImageResponse = {
     imageID: "<id>",
     publicID: "<id>",
     link: "https://api.moov.io/images/qJRAaAwwF5hmfeAFdHjIb",
-    createdOn: new Date("2024-01-06T01:03:27.293Z"),
-    updatedOn: new Date("2026-07-11T08:19:34.577Z"),
+    createdOn: new Date("2025-01-06T00:56:49.658Z"),
+    updatedOn: new Date("2027-07-11T12:07:44.016Z"),
   },
 };
 ```

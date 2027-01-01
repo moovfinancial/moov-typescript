@@ -14,6 +14,9 @@ import {
 } from "./estimatedactivity.js";
 
 export type MoneyTransferPushToCard = {
+  /**
+   * Estimated transaction activity for push-to-card transfers.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

@@ -43,6 +43,7 @@ const moov = new Moov({
 
 async function run() {
   const result = await moov.onboarding.createInvite({
+    termsOfServiceURL: "https://example.com/terms-of-service",
     scopes: [
       "accounts.read",
     ],
@@ -90,6 +91,7 @@ const moov = new MoovCore({
 
 async function run() {
   const res = await onboardingCreateInvite(moov, {
+    termsOfServiceURL: "https://example.com/terms-of-service",
     scopes: [
       "accounts.read",
     ],

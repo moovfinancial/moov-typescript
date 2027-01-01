@@ -15,8 +15,8 @@ let value: Webhook = {
     "bankAccount.deleted",
   ],
   description: "overcook as loosely total gosh absent hmph for",
-  createdOn: new Date("2026-01-29T16:35:26.923Z"),
-  updatedOn: new Date("2026-12-04T00:18:18.481Z"),
+  createdOn: new Date("2027-01-29T23:57:18.851Z"),
+  updatedOn: new Date("2027-12-04T00:55:04.778Z"),
 };
 ```
 

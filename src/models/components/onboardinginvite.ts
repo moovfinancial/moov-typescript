@@ -43,7 +43,7 @@ export type OnboardingInvite = {
    */
   returnURL?: string | undefined;
   /**
-   * The terms of service URL set by the inviter.
+   * Your terms of service URL.
    */
   termsOfServiceURL?: string | undefined;
   /**
@@ -75,6 +75,9 @@ export type OnboardingInvite = {
    * The account ID of the account that redeemed the invite.
    */
   redeemedAccountID?: string | undefined;
+  /**
+   * Account details used to prefill the onboarding form for the invitee, as set by the inviter.
+   */
   prefill?: CreateAccount | undefined;
   /**
    * The account that created the onboarding invite.

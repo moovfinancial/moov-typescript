@@ -32,7 +32,7 @@ export type OnboardingInviteRequest = {
    */
   returnURL?: string | undefined;
   /**
-   * Optional URL to your organization's terms of service.
+   * Your terms of service URL.
    */
   termsOfServiceURL?: string | undefined;
   /**
@@ -60,6 +60,9 @@ export type OnboardingInviteRequest = {
    * List of fee plan codes to assign the account created by the invitee.
    */
   feePlanCodes: Array<string>;
+  /**
+   * Optional account details used to prefill the onboarding form for the invitee.
+   */
   prefill?: CreateAccount | undefined;
 };
 
