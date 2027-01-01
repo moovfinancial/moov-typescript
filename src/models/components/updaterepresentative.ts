@@ -62,6 +62,9 @@ export type UpdateRepresentativeItin = {
   lastFour?: string | undefined;
 };
 
+/**
+ * A government ID, such as an SSN or ITIN.
+ */
 export type UpdateRepresentativeGovernmentID = {
   /**
    * Social security number.

@@ -30,13 +30,29 @@ export type CreateTerminalApplication = {
    */
   packageName?: string | undefined;
   /**
-   * The SHA-256 digest of the signing key for the application. Required if platform is `android`.
+   * The SHA-256 fingerprint of the Play app signing key certificate. Register every SHA-256 fingerprint that Play Console lists for the Play app signing key. Do not register the upload key fingerprint, SHA-1 fingerprints, or fingerprints from local or debug keys (for example, those shown by `keytool -list`, `./gradlew signingReport`, or a debug keystore).
+   *
+   * @remarks
+   *
+   * Before v2027.01, this field is required for Android. From v2027.01 onward, Android requests must include at least one of `sha256Digest` and `sha256Digests`. If you send only `sha256Digest`, Moov stores that digest. If you send only `sha256Digests`, Moov stores all entries and uses the first as the original digest. If you send both, Moov stores `sha256Digest` first, then the list. Each fingerprint counts once.
+   *
+   * This field continues to work. In v2027.01 and later, use `sha256Digests`.
    */
   sha256Digest?: string | undefined;
   /**
    * The version code of the Android application. Required if platform is `android`.
    */
   versionCode?: string | undefined;
+  /**
+   * SHA-256 fingerprints of the Play app signing key certificates. For Android, send at least one of `sha256Digest` and `sha256Digests`. New integrations should use `sha256Digests` and register every SHA-256 fingerprint Play Console lists for the app signing key.
+   *
+   * @remarks
+   *
+   * If you send only `sha256Digest`, Moov stores that digest. If you send only `sha256Digests`, Moov stores all entries and uses the first as the original digest. If you send both, Moov stores `sha256Digest` first, then the list. Each fingerprint counts once.
+   *
+   * Each entry must be 64 hex characters or 32 pairs of hex characters joined by single colons. Uppercase and lowercase are accepted. In test mode, the same formats apply, and the fingerprint need not match the build.
+   */
+  sha256Digests?: Array<string> | undefined;
 };
 
 /** @internal */
@@ -51,6 +67,7 @@ export const CreateTerminalApplication$inboundSchema: z.ZodType<
     packageName: types.optional(types.string()),
     sha256Digest: types.optional(types.string()),
     versionCode: types.optional(types.string()),
+    sha256Digests: types.optional(z.array(types.string())),
   })
 );
 /** @internal */
@@ -60,6 +77,7 @@ export type CreateTerminalApplication$Outbound = {
   packageName?: string | undefined;
   sha256Digest?: string | undefined;
   versionCode?: string | undefined;
+  sha256Digests?: Array<string> | undefined;
 };
 
 /** @internal */
@@ -74,6 +92,7 @@ export const CreateTerminalApplication$outboundSchema: z.ZodType<
     packageName: z.string().optional(),
     sha256Digest: z.string().optional(),
     versionCode: z.string().optional(),
+    sha256Digests: z.array(z.string()).optional(),
   })
 );
 

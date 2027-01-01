@@ -7,9 +7,6 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import * as openEnums from "../../types/enums.js";
 import { OpenEnum } from "../../types/enums.js";
 
-/**
- * The status of a resolution link.
- */
 export const ResolutionLinkStatus = {
   Active: "active",
   Submitted: "submitted",
@@ -17,9 +14,6 @@ export const ResolutionLinkStatus = {
   Disabled: "disabled",
   Expired: "expired",
 } as const;
-/**
- * The status of a resolution link.
- */
 export type ResolutionLinkStatus = OpenEnum<typeof ResolutionLinkStatus>;
 
 /** @internal */

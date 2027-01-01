@@ -42,6 +42,9 @@ import {
   TaxID$outboundSchema,
 } from "./taxid.js";
 
+/**
+ * Note - Sole proprietors need to be onboarded as business accounts.
+ */
 export type CreateBusinessProfile = {
   /**
    * The legal name under which the entity is registered.
@@ -55,10 +58,16 @@ export type CreateBusinessProfile = {
    * The type of entity represented by this business.
    */
   businessType?: BusinessType | undefined;
+  /**
+   * Business address - cannot be a PO box, commercial mailing receiving agency, or registered agent.
+   */
   address?: Address | undefined;
   phone?: PhoneNumber | undefined;
   email?: string | undefined;
   website?: string | undefined;
+  /**
+   * A short description of the business.
+   */
   description?: string | undefined;
   /**
    * An EIN (employer identification number) for the business. For sole proprietors, an SSN can be used as the EIN.

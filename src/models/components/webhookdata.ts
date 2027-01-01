@@ -134,6 +134,18 @@ import {
   WebhookDataNetworkIDUpdated$outboundSchema,
 } from "./webhookdatanetworkidupdated.js";
 import {
+  WebhookDataPaymentLinkCreated,
+  WebhookDataPaymentLinkCreated$inboundSchema,
+  WebhookDataPaymentLinkCreated$Outbound,
+  WebhookDataPaymentLinkCreated$outboundSchema,
+} from "./webhookdatapaymentlinkcreated.js";
+import {
+  WebhookDataPaymentLinkUpdated,
+  WebhookDataPaymentLinkUpdated$inboundSchema,
+  WebhookDataPaymentLinkUpdated$Outbound,
+  WebhookDataPaymentLinkUpdated$outboundSchema,
+} from "./webhookdatapaymentlinkupdated.js";
+import {
   WebhookDataPaymentMethodDisabled,
   WebhookDataPaymentMethodDisabled$inboundSchema,
   WebhookDataPaymentMethodDisabled$Outbound,
@@ -254,6 +266,8 @@ import {
 export type WebhookData =
   | WebhookDataDisputeCreated
   | WebhookDataDisputeUpdated
+  | WebhookDataPaymentLinkUpdated
+  | WebhookDataPaymentLinkCreated
   | WebhookDataTransferUpdated
   | WebhookDataBankAccountUpdated
   | WebhookDataCaptureUpdated
@@ -302,6 +316,8 @@ export const WebhookData$inboundSchema: z.ZodType<
   smartUnion([
     WebhookDataDisputeCreated$inboundSchema,
     WebhookDataDisputeUpdated$inboundSchema,
+    WebhookDataPaymentLinkUpdated$inboundSchema,
+    WebhookDataPaymentLinkCreated$inboundSchema,
     WebhookDataTransferUpdated$inboundSchema,
     WebhookDataBankAccountUpdated$inboundSchema,
     WebhookDataCaptureUpdated$inboundSchema,
@@ -346,6 +362,8 @@ export const WebhookData$inboundSchema: z.ZodType<
 export type WebhookData$Outbound =
   | WebhookDataDisputeCreated$Outbound
   | WebhookDataDisputeUpdated$Outbound
+  | WebhookDataPaymentLinkUpdated$Outbound
+  | WebhookDataPaymentLinkCreated$Outbound
   | WebhookDataTransferUpdated$Outbound
   | WebhookDataBankAccountUpdated$Outbound
   | WebhookDataCaptureUpdated$Outbound
@@ -394,6 +412,8 @@ export const WebhookData$outboundSchema: z.ZodType<
   smartUnion([
     WebhookDataDisputeCreated$outboundSchema,
     WebhookDataDisputeUpdated$outboundSchema,
+    WebhookDataPaymentLinkUpdated$outboundSchema,
+    WebhookDataPaymentLinkCreated$outboundSchema,
     WebhookDataTransferUpdated$outboundSchema,
     WebhookDataBankAccountUpdated$outboundSchema,
     WebhookDataCaptureUpdated$outboundSchema,

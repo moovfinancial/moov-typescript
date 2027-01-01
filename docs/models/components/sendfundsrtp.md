@@ -1,5 +1,7 @@
 # SendFundsRtp
 
+Underwriting data for the `send-funds.rtp` capability.
+
 ## Example Usage
 
 ```typescript
@@ -12,4 +14,4 @@ let value: SendFundsRtp = {};
 
 | Field                                                                        | Type                                                                         | Required                                                                     | Description                                                                  |
 | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| `estimatedActivity`                                                          | [components.EstimatedActivity](../../models/components/estimatedactivity.md) | :heavy_minus_sign:                                                           | N/A                                                                          |
+| `estimatedActivity`                                                          | [components.EstimatedActivity](../../models/components/estimatedactivity.md) | :heavy_minus_sign:                                                           | Estimated transaction activity for sending funds through RTP.                |

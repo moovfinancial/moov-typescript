@@ -20,8 +20,17 @@ import {
   CollectFundsCardPayments$outboundSchema,
 } from "./collectfundscardpayments.js";
 
+/**
+ * Underwriting data for the collect-funds capabilities, grouped by payment method.
+ */
 export type CollectFunds = {
+  /**
+   * Underwriting data for the `collect-funds.ach` capability.
+   */
   ach?: CollectFundsAch | undefined;
+  /**
+   * Underwriting data for the `collect-funds.card-payments` capability.
+   */
   cardPayments?: CollectFundsCardPayments | undefined;
 };
 

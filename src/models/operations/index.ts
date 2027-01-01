@@ -3,6 +3,7 @@
  */
 
 export * from "./acceptdispute.js";
+export * from "./addterminalapplicationsigningdigests.js";
 export * from "./assignaccountcountries.js";
 export * from "./batchgettransfers.js";
 export * from "./cancelschedule.js";
@@ -20,6 +21,7 @@ export * from "./createcapture.js";
 export * from "./createclearingsimulation.js";
 export * from "./createdepositaccount.js";
 export * from "./createfeeplanagreements.js";
+export * from "./createincrementalsimulation.js";
 export * from "./createinvoice.js";
 export * from "./createinvoicenotification.js";
 export * from "./createinvoicepayment.js";

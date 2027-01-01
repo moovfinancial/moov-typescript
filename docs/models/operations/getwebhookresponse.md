@@ -14,11 +14,11 @@ let value: GetWebhookResponse = {
     url: "https://upbeat-duffel.info/",
     status: "disabled",
     eventTypes: [
-      "bankAccount.updated",
+      "bankAccount.deleted",
     ],
     description: "till cuddly likewise quickly",
-    createdOn: new Date("2026-07-10T10:38:57.655Z"),
-    updatedOn: new Date("2026-03-26T19:47:11.043Z"),
+    createdOn: new Date("2027-07-10T14:28:18.296Z"),
+    updatedOn: new Date("2027-03-27T01:55:17.876Z"),
   },
 };
 ```

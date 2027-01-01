@@ -8,8 +8,17 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * The percentage of transactions by customer type. Should total 100.
+ */
 export type VolumeByCustomerType = {
+  /**
+   * Percentage of transactions that are business-to-business (B2B). Minimum value is 0, maximum is 100.
+   */
   businessToBusinessPercentage: number;
+  /**
+   * Percentage of transactions that are consumer-to-business (C2B). Minimum value is 0, maximum is 100.
+   */
   consumerToBusinessPercentage: number;
 };
 

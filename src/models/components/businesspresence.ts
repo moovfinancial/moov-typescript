@@ -7,6 +7,9 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import * as openEnums from "../../types/enums.js";
 import { OpenEnum } from "../../types/enums.js";
 
+/**
+ * How the business operates and interacts with its customers.
+ */
 export const BusinessPresence = {
   CommercialOffice: "commercial-office",
   HomeBased: "home-based",
@@ -15,6 +18,9 @@ export const BusinessPresence = {
   OnlineOnly: "online-only",
   RetailStorefront: "retail-storefront",
 } as const;
+/**
+ * How the business operates and interacts with its customers.
+ */
 export type BusinessPresence = OpenEnum<typeof BusinessPresence>;
 
 /** @internal */

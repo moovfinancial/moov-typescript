@@ -37,8 +37,8 @@ let value: FullIssuedCard = {
       },
     ],
   },
-  createdOn: new Date("2025-08-07T09:30:24.129Z"),
-  updatedOn: new Date("2026-11-20T18:46:15.775Z"),
+  createdOn: new Date("2026-08-07T20:42:34.947Z"),
+  updatedOn: new Date("2027-11-20T19:40:25.067Z"),
   pan: "<value>",
   cvv: "226",
 };

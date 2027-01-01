@@ -28,8 +28,8 @@ let value: ListSweepConfigsResponse = {
         cutoffTime: "<value>",
         timezone: "America/New_York",
       },
-      createdOn: new Date("2026-03-06T11:27:32.268Z"),
-      updatedOn: new Date("2025-01-15T06:29:08.249Z"),
+      createdOn: new Date("2027-03-06T18:02:23.097Z"),
+      updatedOn: new Date("2026-01-15T22:09:30.741Z"),
     },
   ],
 };

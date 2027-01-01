@@ -42,8 +42,8 @@ let value: UpdateIssuedCardResponse = {
         },
       ],
     },
-    createdOn: new Date("2025-03-14T17:50:56.897Z"),
-    updatedOn: new Date("2026-08-27T12:03:48.707Z"),
+    createdOn: new Date("2026-03-15T08:14:29.801Z"),
+    updatedOn: new Date("2027-08-27T14:50:00.761Z"),
   },
 };
 ```

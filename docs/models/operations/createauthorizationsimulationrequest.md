@@ -19,6 +19,10 @@ let value: CreateAuthorizationSimulationRequest = {
       state: "CA",
       mcc: "7298",
     },
+    verificationData: {
+      address: "123 Main St, Suite 400",
+      postalCode: "94107",
+    },
   },
 };
 ```

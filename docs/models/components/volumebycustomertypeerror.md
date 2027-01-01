@@ -1,5 +1,7 @@
 # VolumeByCustomerTypeError
 
+Validation errors for `volumeByCustomerType`.
+
 ## Example Usage
 
 ```typescript
@@ -10,7 +12,7 @@ let value: VolumeByCustomerTypeError = {};
 
 ## Fields
 
-| Field                          | Type                           | Required                       | Description                    |
-| ------------------------------ | ------------------------------ | ------------------------------ | ------------------------------ |
-| `businessToBusinessPercentage` | *string*                       | :heavy_minus_sign:             | N/A                            |
-| `consumerToBusinessPercentage` | *string*                       | :heavy_minus_sign:             | N/A                            |
+| Field                                             | Type                                              | Required                                          | Description                                       |
+| ------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------- |
+| `businessToBusinessPercentage`                    | *string*                                          | :heavy_minus_sign:                                | Error message for `businessToBusinessPercentage`. |
+| `consumerToBusinessPercentage`                    | *string*                                          | :heavy_minus_sign:                                | Error message for `consumerToBusinessPercentage`. |

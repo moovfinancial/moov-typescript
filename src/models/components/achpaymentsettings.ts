@@ -8,9 +8,12 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * User provided settings to manage ACH payments.
+ */
 export type ACHPaymentSettings = {
   /**
-   * The description that shows up on ACH transactions. This will default to the account's display name on account creation.
+   * The description that shows up on ACH transactions. This will default to the account's display name on account creation. If `displayName` is longer than 16 characters, it will be truncated.
    */
   companyName: string;
 };

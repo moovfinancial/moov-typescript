@@ -8,10 +8,25 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * Describes the distribution of card transactions by payment type. Should total 100.
+ */
 export type CardVolumeDistribution = {
+  /**
+   * Percentage of card transactions that are online (e-commerce) payments. Minimum value is 0, maximum is 100.
+   */
   ecommercePercentage: number;
+  /**
+   * Percentage of card transactions that are in-person payments with the card present. Minimum value is 0, maximum is 100.
+   */
   cardPresentPercentage: number;
+  /**
+   * Percentage of card transactions that are mail or phone payments. Minimum value is 0, maximum is 100.
+   */
   mailOrPhonePercentage: number;
+  /**
+   * Percentage of card transactions that are debt repayments. Minimum value is 0, maximum is 100.
+   */
   debtRepaymentPercentage: number;
 };
 

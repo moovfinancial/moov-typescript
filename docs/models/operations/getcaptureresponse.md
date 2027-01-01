@@ -15,7 +15,7 @@ let value: GetCaptureResponse = {
     },
     isFinal: true,
     status: "pending",
-    createdOn: new Date("2024-02-18T07:44:09.783Z"),
+    createdOn: new Date("2025-02-18T06:40:40.431Z"),
     description: "Pay Instructor for May 15 Class",
     metadata: {
       "optional": "metadata",

@@ -1,5 +1,7 @@
 # CardVolumeDistributionError
 
+Validation errors for `cardVolumeDistribution`.
+
 ## Example Usage
 
 ```typescript
@@ -10,9 +12,9 @@ let value: CardVolumeDistributionError = {};
 
 ## Fields
 
-| Field                     | Type                      | Required                  | Description               |
-| ------------------------- | ------------------------- | ------------------------- | ------------------------- |
-| `ecommercePercentage`     | *string*                  | :heavy_minus_sign:        | N/A                       |
-| `cardPresentPercentage`   | *string*                  | :heavy_minus_sign:        | N/A                       |
-| `mailOrPhonePercentage`   | *string*                  | :heavy_minus_sign:        | N/A                       |
-| `debtRepaymentPercentage` | *string*                  | :heavy_minus_sign:        | N/A                       |
+| Field                                        | Type                                         | Required                                     | Description                                  |
+| -------------------------------------------- | -------------------------------------------- | -------------------------------------------- | -------------------------------------------- |
+| `ecommercePercentage`                        | *string*                                     | :heavy_minus_sign:                           | Error message for `ecommercePercentage`.     |
+| `cardPresentPercentage`                      | *string*                                     | :heavy_minus_sign:                           | Error message for `cardPresentPercentage`.   |
+| `mailOrPhonePercentage`                      | *string*                                     | :heavy_minus_sign:                           | Error message for `mailOrPhonePercentage`.   |
+| `debtRepaymentPercentage`                    | *string*                                     | :heavy_minus_sign:                           | Error message for `debtRepaymentPercentage`. |

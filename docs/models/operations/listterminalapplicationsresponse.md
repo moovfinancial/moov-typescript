@@ -31,6 +31,13 @@ let value: ListTerminalApplicationsResponse = {
       sha256Digest:
         "AA:BB:CC:DD:EE:FF:AA:BB:CC:DD:EE:FF:AA:BB:CC:DD:AA:BB:CC:DD:EE:FF:AA:BB:CC:DD:EE:FF:AA:BB:CC:DD",
       versionCode: "20332277",
+      sha256Digests: [
+        {
+          sha256Digest:
+            "AA:BB:CC:DD:EE:FF:AA:BB:CC:DD:EE:FF:AA:BB:CC:DD:AA:BB:CC:DD:EE:FF:AA:BB:CC:DD:EE:FF:AA:BB:CC:DD",
+          status: "pending",
+        },
+      ],
     },
   ],
 };

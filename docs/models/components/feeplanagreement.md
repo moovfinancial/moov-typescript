@@ -9,7 +9,7 @@ let value: FeePlanAgreement = {
   agreementID: "<id>",
   planID: "<id>",
   name: "<value>",
-  acceptedOn: new Date("2026-03-16T07:09:49.539Z"),
+  acceptedOn: new Date("2027-03-16T13:31:46.155Z"),
   status: "active",
   cardAcquiringModel: "cost-plus",
   billableFees: [

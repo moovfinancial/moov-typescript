@@ -60,6 +60,7 @@ import { tool$capabilitiesList } from "./tools/capabilitiesList.js";
 import { tool$capabilitiesRequest } from "./tools/capabilitiesRequest.js";
 import { tool$cardIssuingCreateAuthorization } from "./tools/cardIssuingCreateAuthorization.js";
 import { tool$cardIssuingCreateClearing } from "./tools/cardIssuingCreateClearing.js";
+import { tool$cardIssuingCreateIncremental } from "./tools/cardIssuingCreateIncremental.js";
 import { tool$cardIssuingCreateReversal } from "./tools/cardIssuingCreateReversal.js";
 import { tool$cardIssuingGet } from "./tools/cardIssuingGet.js";
 import { tool$cardIssuingGetFull } from "./tools/cardIssuingGetFull.js";
@@ -178,6 +179,7 @@ import { tool$sweepsGetConfig } from "./tools/sweepsGetConfig.js";
 import { tool$sweepsList } from "./tools/sweepsList.js";
 import { tool$sweepsListConfigs } from "./tools/sweepsListConfigs.js";
 import { tool$sweepsUpdateConfig } from "./tools/sweepsUpdateConfig.js";
+import { tool$terminalApplicationsAddSigningDigests } from "./tools/terminalApplicationsAddSigningDigests.js";
 import { tool$terminalApplicationsCreate } from "./tools/terminalApplicationsCreate.js";
 import { tool$terminalApplicationsCreateVersion } from "./tools/terminalApplicationsCreateVersion.js";
 import { tool$terminalApplicationsDelete } from "./tools/terminalApplicationsDelete.js";
@@ -233,7 +235,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "Moov",
-    version: "27.1.0-dev.2",
+    version: "27.1.0-dev.3",
   });
 
   const client = new MoovCore({
@@ -444,6 +446,7 @@ export function createMCPServer(deps: {
   tool(tool$cardIssuingListMerchantCategories);
   tool(tool$cardIssuingCreateAuthorization);
   tool(tool$cardIssuingCreateClearing);
+  tool(tool$cardIssuingCreateIncremental);
   tool(tool$cardIssuingCreateReversal);
   tool(tool$cardIssuingRequest);
   tool(tool$cardIssuingList);
@@ -470,6 +473,7 @@ export function createMCPServer(deps: {
   tool(tool$terminalApplicationsList);
   tool(tool$terminalApplicationsGet);
   tool(tool$terminalApplicationsDelete);
+  tool(tool$terminalApplicationsAddSigningDigests);
   tool(tool$terminalApplicationsCreateVersion);
   tool(tool$depositViewCreate);
 

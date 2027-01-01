@@ -16,10 +16,10 @@ let value: ListFilesResponse = {
       fileStatus: "pending",
       metadata:
         "{\"error_code\": \"document-name-mismatch\", \"requirement_id\": \"document.individual.verification\", \"representative_id\": \"c63ab175-251d-497e-a267-7346d087e180\", \"comment\": \"testing comment\"",
-      decisionReason: "not correct file",
+      decisionReason: "Incorrect file",
       fileSizeBytes: 972306,
-      createdOn: new Date("2024-04-24T09:54:24.185Z"),
-      updatedOn: new Date("2025-12-23T15:09:30.574Z"),
+      createdOn: new Date("2025-04-25T07:24:04.783Z"),
+      updatedOn: new Date("2026-12-23T23:20:03.995Z"),
     },
   ],
 };

@@ -11,8 +11,8 @@ let value: GetCapabilityResponse = {
     capability: "production-app",
     accountID: "<id>",
     status: "in-review",
-    createdOn: new Date("2026-10-28T06:12:31.429Z"),
-    updatedOn: new Date("2025-09-16T17:37:03.228Z"),
+    createdOn: new Date("2027-10-28T07:37:35.123Z"),
+    updatedOn: new Date("2026-09-17T03:56:14.119Z"),
   },
 };
 ```

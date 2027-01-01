@@ -14,7 +14,13 @@ import {
   EstimatedActivity$outboundSchema,
 } from "./estimatedactivity.js";
 
+/**
+ * Underwriting data for the `send-funds.ach` capability.
+ */
 export type SendFundsAch = {
+  /**
+   * Estimated transaction activity for sending funds through ACH.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

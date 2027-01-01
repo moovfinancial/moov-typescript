@@ -1,0 +1,28 @@
+# WebhookDataPaymentLinkUpdated
+
+## Example Usage
+
+```typescript
+import { WebhookDataPaymentLinkUpdated } from "@moovio/sdk/models/components";
+
+let value: WebhookDataPaymentLinkUpdated = {
+  code: "uc7ZYKrMhi",
+  partnerAccountID: "<id>",
+  merchantAccountID: "<id>",
+  paymentLinkType: "payout",
+  status: "expired",
+  uses: 523648,
+};
+```
+
+## Fields
+
+| Field                                                                                                               | Type                                                                                                                | Required                                                                                                            | Description                                                                                                         | Example                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `code`                                                                                                              | *string*                                                                                                            | :heavy_check_mark:                                                                                                  | Unique code identifying this payment link.                                                                          | uc7ZYKrMhi                                                                                                          |
+| `partnerAccountID`                                                                                                  | *string*                                                                                                            | :heavy_check_mark:                                                                                                  | The partner's Moov account ID.                                                                                      |                                                                                                                     |
+| `merchantAccountID`                                                                                                 | *string*                                                                                                            | :heavy_check_mark:                                                                                                  | The merchant's Moov account ID.                                                                                     |                                                                                                                     |
+| `paymentLinkType`                                                                                                   | [components.PaymentLinkType](../../models/components/paymentlinktype.md)                                            | :heavy_check_mark:                                                                                                  | N/A                                                                                                                 |                                                                                                                     |
+| `status`                                                                                                            | [components.PaymentLinkStatus](../../models/components/paymentlinkstatus.md)                                        | :heavy_check_mark:                                                                                                  | N/A                                                                                                                 |                                                                                                                     |
+| `uses`                                                                                                              | *number*                                                                                                            | :heavy_check_mark:                                                                                                  | The number of times this payment link has been used. Decreases when a failed or reversed transfer gives a use back. |                                                                                                                     |
+| `transferID`                                                                                                        | *string*                                                                                                            | :heavy_minus_sign:                                                                                                  | The transfer that caused this update. Omitted when the payment link was edited or disabled.                         |                                                                                                                     |
