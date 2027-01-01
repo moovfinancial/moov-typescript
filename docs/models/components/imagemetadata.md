@@ -11,8 +11,8 @@ let value: ImageMetadata = {
   imageID: "<id>",
   publicID: "<id>",
   link: "https://api.moov.io/images/qJRAaAwwF5hmfeAFdHjIb",
-  createdOn: new Date("2026-08-24T20:18:27.569Z"),
-  updatedOn: new Date("2025-01-14T09:16:31.038Z"),
+  createdOn: new Date("2027-08-24T23:08:09.040Z"),
+  updatedOn: new Date("2026-01-15T00:58:03.199Z"),
 };
 ```
 

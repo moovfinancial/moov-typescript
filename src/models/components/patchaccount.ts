@@ -62,7 +62,13 @@ export type PatchAccount = {
    */
   profile?: PatchProfile | undefined;
   metadata?: { [k: string]: string } | null | undefined;
+  /**
+   * Terms of service acceptance is required for every Moov account that uses wallets, send-funds or collect-funds capabilities.
+   */
   termsOfService?: TermsOfServicePayloadUpdate | undefined;
+  /**
+   * Optional alias from a foreign/external system which can be used to reference this resource.
+   */
   foreignID?: string | undefined;
   customerSupport?: PatchAccountCustomerSupport | null | undefined;
   settings?: CreateAccountSettings | undefined;

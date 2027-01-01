@@ -18,7 +18,7 @@ let value: RtpCreditPaymentMethod = {
     bankAccountType: "checking",
     routingNumber: "<value>",
     lastFourAccountNumber: "<value>",
-    updatedOn: new Date("2026-02-19T23:59:30.429Z"),
+    updatedOn: new Date("2027-02-20T06:53:22.573Z"),
   },
 };
 ```

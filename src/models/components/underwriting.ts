@@ -34,15 +34,33 @@ import {
  * Describes underwriting values (in USD) used for card payment acceptance.
  */
 export type Underwriting = {
+  /**
+   * The average transaction amount, in whole US dollars.
+   */
   averageTransactionSize: number;
+  /**
+   * The largest single transaction amount, in whole US dollars.
+   */
   maxTransactionSize: number;
+  /**
+   * The average total transaction volume per month, in whole US dollars.
+   */
   averageMonthlyTransactionVolume: number;
   /**
    * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
    */
   status: UnderwritingStatus;
+  /**
+   * The percentage of transactions by customer type. Should total 100.
+   */
   volumeByCustomerType: VolumeByCustomerType;
+  /**
+   * Describes the distribution of card transactions by payment type. Should total 100.
+   */
   cardVolumeDistribution: CardVolumeDistribution;
+  /**
+   * Details about how the business fulfills orders.
+   */
   fulfillment: FulfillmentDetails;
 };
 

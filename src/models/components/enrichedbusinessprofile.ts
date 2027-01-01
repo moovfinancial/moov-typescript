@@ -29,6 +29,9 @@ export type EnrichedBusinessProfile = {
   address?: Address | undefined;
   email?: string | undefined;
   industryCodes?: EnrichedIndustryCodes | undefined;
+  /**
+   * The legal name under which the entity is registered.
+   */
   legalBusinessName?: string | undefined;
   phone?: PhoneNumber | undefined;
   website?: string | undefined;

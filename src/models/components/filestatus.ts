@@ -6,17 +6,11 @@ import * as z from "zod/v3";
 import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 
-/**
- * The file's status.
- */
 export const FileStatus = {
   Pending: "pending",
   Approved: "approved",
   Rejected: "rejected",
 } as const;
-/**
- * The file's status.
- */
 export type FileStatus = ClosedEnum<typeof FileStatus>;
 
 /** @internal */
