@@ -14,8 +14,17 @@ export type UpdateUnderwritingErrorError = {
   averageMonthlyTransactionVolume?: string | undefined;
   averageTransactionSize?: string | undefined;
   maxTransactionSize?: string | undefined;
+  /**
+   * Validation errors for `volumeByCustomerType`.
+   */
   volumeByCustomerType?: components.VolumeByCustomerTypeError | undefined;
+  /**
+   * Validation errors for `cardVolumeDistribution`.
+   */
   cardVolumeDistribution?: components.CardVolumeDistributionError | undefined;
+  /**
+   * Validation errors for `fulfillment`.
+   */
   fulfillment?: components.FulfillmentDetailsError | undefined;
 };
 

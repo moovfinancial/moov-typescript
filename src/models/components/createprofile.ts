@@ -22,6 +22,9 @@ import {
 
 export type CreateProfile = {
   individual?: CreateIndividualProfile | undefined;
+  /**
+   * Note - Sole proprietors need to be onboarded as business accounts.
+   */
   business?: CreateBusinessProfile | undefined;
 };
 

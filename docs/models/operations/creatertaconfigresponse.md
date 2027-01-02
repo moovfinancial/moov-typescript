@@ -26,8 +26,8 @@ let value: CreateRTAConfigResponse = {
       invalid: "use-preliminary",
     },
     ledgerType: "external",
-    createdOn: new Date("2025-02-01T00:27:52.278Z"),
-    updatedOn: new Date("2026-07-14T10:29:42.773Z"),
+    createdOn: new Date("2026-02-01T15:46:14.402Z"),
+    updatedOn: new Date("2027-07-14T14:13:48.592Z"),
   },
 };
 ```

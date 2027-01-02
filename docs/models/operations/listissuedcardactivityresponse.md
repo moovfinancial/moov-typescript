@@ -18,7 +18,7 @@ let value: ListIssuedCardActivityResponse = {
       issuedCardID: "<id>",
       authorizedAmount: "-14.89",
       clearedAmount: "-14.89",
-      createdOn: new Date("2026-10-22T07:16:04.694Z"),
+      createdOn: new Date("2027-10-22T08:48:57.901Z"),
       merchantData: {
         networkID: "111111111111111",
         name: "Whole Body Fitness",

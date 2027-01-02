@@ -21,7 +21,7 @@ let value: IssuedCardAuthorization = {
     state: "CA",
     mcc: "7298",
   },
-  createdOn: new Date("2024-03-29T08:26:55.869Z"),
+  createdOn: new Date("2025-03-30T06:30:50.891Z"),
 };
 ```
 

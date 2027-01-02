@@ -20,6 +20,7 @@ export type CreateReversalSimulationRequest = {
    * The ID of the authorization to reverse.
    */
   authorizationID: string;
+  createReversalSimulation?: components.CreateReversalSimulation | undefined;
 };
 
 export type CreateReversalSimulationResponseResult =
@@ -42,12 +43,22 @@ export const CreateReversalSimulationRequest$inboundSchema: z.ZodType<
   z.object({
     accountID: types.string(),
     authorizationID: types.string(),
+    CreateReversalSimulation: types.optional(
+      components.CreateReversalSimulation$inboundSchema,
+    ),
+  }).transform((v) => {
+    return remap$(v, {
+      "CreateReversalSimulation": "createReversalSimulation",
+    });
   })
 );
 /** @internal */
 export type CreateReversalSimulationRequest$Outbound = {
   accountID: string;
   authorizationID: string;
+  CreateReversalSimulation?:
+    | components.CreateReversalSimulation$Outbound
+    | undefined;
 };
 
 /** @internal */
@@ -59,6 +70,12 @@ export const CreateReversalSimulationRequest$outboundSchema: z.ZodType<
   z.object({
     accountID: z.string(),
     authorizationID: z.string(),
+    createReversalSimulation: components.CreateReversalSimulation$outboundSchema
+      .optional(),
+  }).transform((v) => {
+    return remap$(v, {
+      createReversalSimulation: "CreateReversalSimulation",
+    });
   })
 );
 

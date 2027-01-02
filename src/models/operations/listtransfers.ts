@@ -63,9 +63,12 @@ export type ListTransfersRequest = {
    * Optional, comma-separated transfer types by which the response is filtered.
    */
   transferTypes?: Array<components.TransferType> | undefined;
+  /**
+   * The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.
+   */
   skip?: number | undefined;
   /**
-   * Page size. When omitted, the server defaults to `200`.
+   * Maximum number of results to return per page. When omitted, the server defaults to `200`.
    */
   count?: number | undefined;
   /**

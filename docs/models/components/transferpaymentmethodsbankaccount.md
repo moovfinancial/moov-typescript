@@ -17,7 +17,7 @@ let value: TransferPaymentMethodsBankAccount = {
   bankAccountType: "general-ledger",
   routingNumber: "<value>",
   lastFourAccountNumber: "<value>",
-  updatedOn: new Date("2024-01-15T04:05:04.119Z"),
+  updatedOn: new Date("2025-01-15T03:46:27.053Z"),
 };
 ```
 

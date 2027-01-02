@@ -28,6 +28,9 @@ export type Settings = {
    * User provided settings to manage card payments. This data is only allowed on a business account.
    */
   cardPayment?: CardPaymentSettings | undefined;
+  /**
+   * User provided settings to manage ACH payments.
+   */
   achPayment?: ACHPaymentSettings | undefined;
 };
 

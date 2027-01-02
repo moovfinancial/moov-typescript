@@ -18,7 +18,7 @@ let value: CreatePaymentTokenResponse = {
   result: {
     token: "<value>",
     type: "card",
-    expiresOn: new Date("2025-09-29T23:31:58.733Z"),
+    expiresOn: new Date("2026-09-30T09:33:45.376Z"),
   },
 };
 ```

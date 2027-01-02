@@ -14,7 +14,13 @@ import {
   EstimatedActivity$outboundSchema,
 } from "./estimatedactivity.js";
 
+/**
+ * Underwriting data for the `send-funds.wire` capability.
+ */
 export type SendFundsWire = {
+  /**
+   * Estimated transaction activity for sending funds by wire.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

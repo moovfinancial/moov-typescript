@@ -17,3 +17,4 @@ import { TerminalApplicationError } from "@moovio/sdk/models/errors";
 | `packageName`      | *string*           | :heavy_minus_sign: | N/A                |
 | `sha256Digest`     | *string*           | :heavy_minus_sign: | N/A                |
 | `versionCode`      | *string*           | :heavy_minus_sign: | N/A                |
+| `sha256Digests`    | *string*           | :heavy_minus_sign: | N/A                |

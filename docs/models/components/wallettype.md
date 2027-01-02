@@ -18,5 +18,5 @@ let value: WalletType = "general";
 ## Values
 
 ```typescript
-"default" | "general" | "card-issuing" | Unrecognized<string>
+"default" | "general" | "card-issuing" | "fee" | Unrecognized<string>
 ```

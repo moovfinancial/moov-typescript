@@ -10,7 +10,7 @@ import { CreatedRTASigningSecret } from "@moovio/sdk/models/components";
 let value: CreatedRTASigningSecret = {
   signingSecretID: "<id>",
   status: "retired",
-  createdOn: new Date("2025-01-15T07:35:22.699Z"),
+  createdOn: new Date("2026-01-15T23:15:41.565Z"),
   secret: "<value>",
 };
 ```

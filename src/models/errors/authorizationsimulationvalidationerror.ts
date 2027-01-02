@@ -14,6 +14,9 @@ export type AuthorizationSimulationValidationErrorData = {
   merchantData?:
     | components.SimulationIssuingMerchantDataValidationError
     | undefined;
+  verificationData?:
+    | components.SimulationVerificationDataValidationError
+    | undefined;
 };
 
 export class AuthorizationSimulationValidationError extends MoovError {
@@ -21,6 +24,9 @@ export class AuthorizationSimulationValidationError extends MoovError {
   amount?: string | undefined;
   merchantData?:
     | components.SimulationIssuingMerchantDataValidationError
+    | undefined;
+  verificationData?:
+    | components.SimulationVerificationDataValidationError
     | undefined;
 
   /** The original data that was passed to this error instance. */
@@ -38,6 +44,9 @@ export class AuthorizationSimulationValidationError extends MoovError {
     if (err.issuedCardID != null) this.issuedCardID = err.issuedCardID;
     if (err.amount != null) this.amount = err.amount;
     if (err.merchantData != null) this.merchantData = err.merchantData;
+    if (err.verificationData != null) {
+      this.verificationData = err.verificationData;
+    }
 
     this.name = "AuthorizationSimulationValidationError";
   }
@@ -54,6 +63,9 @@ export const AuthorizationSimulationValidationError$inboundSchema: z.ZodType<
     amount: types.optional(types.string()),
     merchantData: types.optional(
       components.SimulationIssuingMerchantDataValidationError$inboundSchema,
+    ),
+    verificationData: types.optional(
+      components.SimulationVerificationDataValidationError$inboundSchema,
     ),
     request$: z.instanceof(Request),
     response$: z.instanceof(Response),
@@ -77,6 +89,9 @@ export type AuthorizationSimulationValidationError$Outbound = {
   merchantData?:
     | components.SimulationIssuingMerchantDataValidationError$Outbound
     | undefined;
+  verificationData?:
+    | components.SimulationVerificationDataValidationError$Outbound
+    | undefined;
 };
 
 /** @internal */
@@ -92,5 +107,7 @@ export const AuthorizationSimulationValidationError$outboundSchema: z.ZodType<
       amount: z.string().optional(),
       merchantData: components
         .SimulationIssuingMerchantDataValidationError$outboundSchema.optional(),
+      verificationData: components
+        .SimulationVerificationDataValidationError$outboundSchema.optional(),
     }))
 );

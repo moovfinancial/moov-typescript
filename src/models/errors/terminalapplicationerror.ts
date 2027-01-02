@@ -13,6 +13,7 @@ export type TerminalApplicationErrorData = {
   packageName?: string | undefined;
   sha256Digest?: string | undefined;
   versionCode?: string | undefined;
+  sha256Digests?: string | undefined;
 };
 
 export class TerminalApplicationError extends MoovError {
@@ -21,6 +22,7 @@ export class TerminalApplicationError extends MoovError {
   packageName?: string | undefined;
   sha256Digest?: string | undefined;
   versionCode?: string | undefined;
+  sha256Digests?: string | undefined;
 
   /** The original data that was passed to this error instance. */
   data$: TerminalApplicationErrorData;
@@ -39,6 +41,7 @@ export class TerminalApplicationError extends MoovError {
     if (err.packageName != null) this.packageName = err.packageName;
     if (err.sha256Digest != null) this.sha256Digest = err.sha256Digest;
     if (err.versionCode != null) this.versionCode = err.versionCode;
+    if (err.sha256Digests != null) this.sha256Digests = err.sha256Digests;
 
     this.name = "TerminalApplicationError";
   }
@@ -56,6 +59,7 @@ export const TerminalApplicationError$inboundSchema: z.ZodType<
     packageName: types.optional(types.string()),
     sha256Digest: types.optional(types.string()),
     versionCode: types.optional(types.string()),
+    sha256Digests: types.optional(types.string()),
     request$: z.instanceof(Request),
     response$: z.instanceof(Response),
     body$: z.string(),
@@ -78,6 +82,7 @@ export type TerminalApplicationError$Outbound = {
   packageName?: string | undefined;
   sha256Digest?: string | undefined;
   versionCode?: string | undefined;
+  sha256Digests?: string | undefined;
 };
 
 /** @internal */
@@ -94,5 +99,6 @@ export const TerminalApplicationError$outboundSchema: z.ZodType<
       packageName: z.string().optional(),
       sha256Digest: z.string().optional(),
       versionCode: z.string().optional(),
+      sha256Digests: z.string().optional(),
     }))
 );

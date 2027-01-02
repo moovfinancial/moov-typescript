@@ -4,6 +4,7 @@
 
 import { cardIssuingCreateAuthorization } from "../funcs/cardIssuingCreateAuthorization.js";
 import { cardIssuingCreateClearing } from "../funcs/cardIssuingCreateClearing.js";
+import { cardIssuingCreateIncremental } from "../funcs/cardIssuingCreateIncremental.js";
 import { cardIssuingCreateReversal } from "../funcs/cardIssuingCreateReversal.js";
 import { cardIssuingGet } from "../funcs/cardIssuingGet.js";
 import { cardIssuingGetFull } from "../funcs/cardIssuingGetFull.js";
@@ -70,8 +71,31 @@ export class CardIssuing extends ClientSDK {
   }
 
   /**
+   * Create a simulated incremental authorization on an issued card in test mode. See our [test mode](https://docs.moov.io/guides/get-started/test-mode)
+   * guide for more information.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async createIncremental(
+    request: operations.CreateIncrementalSimulationRequest,
+    options?: RequestOptions,
+  ): Promise<operations.CreateIncrementalSimulationResponse> {
+    return unwrapAsync(cardIssuingCreateIncremental(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
    * Create a simulated reversal for an authorization on an issued card in test mode. See our [test mode](https://docs.moov.io/guides/get-started/test-mode)
    * guide for more information.
+   *
+   * To reverse part of the authorization, send an `amount`:
+   * - With an `amount` less than the authorized amount, the reversal is partial and the authorization stays `pending`.
+   * - If `amount` is omitted or equal to the authorized amount, the reversal is full and the status becomes `canceled`.
+   * - An amount greater than the authorized amount or less than or equal to zero returns an error.
    *
    * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
    * you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.

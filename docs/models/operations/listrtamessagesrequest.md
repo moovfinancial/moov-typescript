@@ -1,0 +1,24 @@
+# ListRTAMessagesRequest
+
+## Example Usage
+
+```typescript
+import { ListRTAMessagesRequest } from "@moovio/sdk/models/operations";
+
+let value: ListRTAMessagesRequest = {
+  accountID: "<id>",
+  count: 20,
+};
+```
+
+## Fields
+
+| Field                                                                                              | Type                                                                                               | Required                                                                                           | Description                                                                                        | Example                                                                                            |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `accountID`                                                                                        | *string*                                                                                           | :heavy_check_mark:                                                                                 | The Moov account that receives real-time authorization (RTA) messages.                             |                                                                                                    |
+| `afterMessageID`                                                                                   | *string*                                                                                           | :heavy_minus_sign:                                                                                 | Optional `messageID` of one of the account's messages. Returns only the messages created after it. |                                                                                                    |
+| `count`                                                                                            | *number*                                                                                           | :heavy_minus_sign:                                                                                 | Page size. Defaults to `20`, maximum `200`.                                                        | 20                                                                                                 |
+| `startDateTime`                                                                                    | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)      | :heavy_minus_sign:                                                                                 | Optional date-time which inclusively filters all messages created after this date-time.            |                                                                                                    |
+| `endDateTime`                                                                                      | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)      | :heavy_minus_sign:                                                                                 | Optional date-time which exclusively filters all messages created before this date-time.           |                                                                                                    |
+| `statuses`                                                                                         | [components.RTADeliveryStatus](../../models/components/rtadeliverystatus.md)[]                     | :heavy_minus_sign:                                                                                 | Optional, comma-separated delivery statuses to filter results.                                     |                                                                                                    |
+| `authorizationID`                                                                                  | *string*                                                                                           | :heavy_minus_sign:                                                                                 | Optional ID of an authorization to return the messages about.                                      |                                                                                                    |

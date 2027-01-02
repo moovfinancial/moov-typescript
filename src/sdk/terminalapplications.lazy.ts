@@ -84,6 +84,26 @@ const terminalApplicationsDelete =
       ),
     )) as typeof import("../funcs/terminalApplicationsDelete.js").terminalApplicationsDelete;
 
+let terminalApplicationsAddSigningDigests$module:
+  | Promise<typeof import("../funcs/terminalApplicationsAddSigningDigests.js")>
+  | undefined;
+const terminalApplicationsAddSigningDigests =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/terminalApplicationsAddSigningDigests.js").terminalApplicationsAddSigningDigests
+    >
+  ) =>
+    new APIPromise(
+      (terminalApplicationsAddSigningDigests$module ??= import(
+        "../funcs/terminalApplicationsAddSigningDigests.js"
+      ).catch((error: unknown) => {
+        terminalApplicationsAddSigningDigests$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.terminalApplicationsAddSigningDigests(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/terminalApplicationsAddSigningDigests.js").terminalApplicationsAddSigningDigests;
+
 let terminalApplicationsCreateVersion$module:
   | Promise<typeof import("../funcs/terminalApplicationsCreateVersion.js")>
   | undefined;
@@ -165,6 +185,23 @@ export class TerminalApplications extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.DeleteTerminalApplicationResponse | undefined> {
     return unwrapAsync(terminalApplicationsDelete(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Add signing digests to an Android terminal application.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+   * you'll need to specify the `/terminal-applications.write` scope.
+   */
+  async addSigningDigests(
+    request: operations.AddTerminalApplicationSigningDigestsRequest,
+    options?: RequestOptions,
+  ): Promise<operations.AddTerminalApplicationSigningDigestsResponse> {
+    return unwrapAsync(terminalApplicationsAddSigningDigests(
       this,
       request,
       options,

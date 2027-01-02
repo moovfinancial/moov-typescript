@@ -8,6 +8,12 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import {
+  SigningDigest,
+  SigningDigest$inboundSchema,
+  SigningDigest$Outbound,
+  SigningDigest$outboundSchema,
+} from "./signingdigest.js";
+import {
   TerminalApplicationPlatform,
   TerminalApplicationPlatform$inboundSchema,
   TerminalApplicationPlatform$outboundSchema,
@@ -43,13 +49,23 @@ export type TerminalApplication = {
    */
   packageName?: string | undefined;
   /**
-   * A cryptographic hash of the signing key for the application. Will be returned if platform is `android`.
+   * For Android, this field returns the original SHA-256 fingerprint as stored.
+   *
+   * @remarks
+   *
+   * Register every SHA-256 fingerprint that Play Console lists for the Play app signing key certificate. Do not register the upload key fingerprint, SHA-1 fingerprints, or fingerprints from local or debug keys (for example, those shown by `keytool -list`, `./gradlew signingReport`, or a debug keystore).
+   *
+   * From v2027.01 onward, Android responses also include `sha256Digests` with all digests and their registration statuses. In v2027.01 and later, use `sha256Digests`.
    */
   sha256Digest?: string | undefined;
   /**
    * The app version code of the terminal application. Will be returned if platform is `android`.
    */
   versionCode?: string | undefined;
+  /**
+   * All signing digests and their registration statuses. Android responses include both `sha256Digest` and `sha256Digests`. The original digest is first in the list, and `sha256Digest` returns it as stored. New integrations should read `sha256Digests`.
+   */
+  sha256Digests?: Array<SigningDigest> | undefined;
 };
 
 /** @internal */
@@ -66,6 +82,7 @@ export const TerminalApplication$inboundSchema: z.ZodType<
     packageName: types.optional(types.string()),
     sha256Digest: types.optional(types.string()),
     versionCode: types.optional(types.string()),
+    sha256Digests: types.optional(z.array(SigningDigest$inboundSchema)),
   })
 );
 /** @internal */
@@ -77,6 +94,7 @@ export type TerminalApplication$Outbound = {
   packageName?: string | undefined;
   sha256Digest?: string | undefined;
   versionCode?: string | undefined;
+  sha256Digests?: Array<SigningDigest$Outbound> | undefined;
 };
 
 /** @internal */
@@ -93,6 +111,7 @@ export const TerminalApplication$outboundSchema: z.ZodType<
     packageName: z.string().optional(),
     sha256Digest: z.string().optional(),
     versionCode: z.string().optional(),
+    sha256Digests: z.array(SigningDigest$outboundSchema).optional(),
   })
 );
 

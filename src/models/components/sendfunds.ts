@@ -38,11 +38,29 @@ import {
   SendFundsWire$outboundSchema,
 } from "./sendfundswire.js";
 
+/**
+ * Underwriting data for the send-funds capabilities, grouped by payment method.
+ */
 export type SendFunds = {
+  /**
+   * Underwriting data for the `send-funds.ach` capability.
+   */
   ach?: SendFundsAch | undefined;
+  /**
+   * Underwriting data for the `send-funds.push-to-card` capability.
+   */
   pushToCard?: SendFundsPushToCard | undefined;
+  /**
+   * Underwriting data for the `send-funds.rtp` capability.
+   */
   rtp?: SendFundsRtp | undefined;
+  /**
+   * Underwriting data for the `send-funds.instant-bank` capability.
+   */
   instantBank?: SendFundsInstantBank | undefined;
+  /**
+   * Underwriting data for the `send-funds.wire` capability.
+   */
   wire?: SendFundsWire | undefined;
 };
 

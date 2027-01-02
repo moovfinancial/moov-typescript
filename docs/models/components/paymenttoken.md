@@ -10,7 +10,7 @@ import { PaymentToken } from "@moovio/sdk/models/components";
 let value: PaymentToken = {
   token: "<value>",
   type: "card",
-  expiresOn: new Date("2026-06-28T22:51:02.537Z"),
+  expiresOn: new Date("2027-06-29T02:55:29.086Z"),
 };
 ```
 

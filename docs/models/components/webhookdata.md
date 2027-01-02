@@ -182,6 +182,31 @@ const value: components.WebhookDataNetworkIDUpdated = {
 };
 ```
 
+### `components.WebhookDataPaymentLinkCreated`
+
+```typescript
+const value: components.WebhookDataPaymentLinkCreated = {
+  code: "uc7ZYKrMhi",
+  partnerAccountID: "<id>",
+  merchantAccountID: "<id>",
+  paymentLinkType: "payment",
+  status: "disabled",
+};
+```
+
+### `components.WebhookDataPaymentLinkUpdated`
+
+```typescript
+const value: components.WebhookDataPaymentLinkUpdated = {
+  code: "uc7ZYKrMhi",
+  partnerAccountID: "<id>",
+  merchantAccountID: "<id>",
+  paymentLinkType: "payout",
+  status: "expired",
+  uses: 523648,
+};
+```
+
 ### `components.WebhookDataPaymentMethodEnabled`
 
 ```typescript
@@ -396,7 +421,7 @@ const value: components.WebhookDataAuthorizationExpiring = {
   merchantAccountID: "<id>",
   partnerAccountID: "<id>",
   authorizationID: "<id>",
-  expiresOn: new Date("2026-07-21T20:32:06.125Z"),
+  expiresOn: new Date("2027-07-22T00:06:27.141Z"),
 };
 ```
 

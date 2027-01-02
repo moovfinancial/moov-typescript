@@ -19,8 +19,8 @@ let value: SweepConfig = {
     cutoffTime: "<value>",
     timezone: "America/New_York",
   },
-  createdOn: new Date("2024-07-15T09:58:23.682Z"),
-  updatedOn: new Date("2024-01-15T19:41:23.149Z"),
+  createdOn: new Date("2025-07-16T05:40:19.828Z"),
+  updatedOn: new Date("2025-01-15T19:21:54.825Z"),
 };
 ```
 

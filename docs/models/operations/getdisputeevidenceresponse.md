@@ -22,8 +22,8 @@ let value: GetDisputeEvidenceResponse = {
     evidenceID: "<id>",
     disputeID: "<id>",
     evidenceType: "cancelation-policy",
-    createdOn: new Date("2025-07-01T09:35:33.368Z"),
-    updatedOn: new Date("2026-08-23T09:02:43.095Z"),
+    createdOn: new Date("2026-07-01T21:36:20.692Z"),
+    updatedOn: new Date("2027-08-23T11:54:20.391Z"),
   },
 };
 ```

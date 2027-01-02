@@ -60,6 +60,7 @@ import { tool$capabilitiesList } from "./tools/capabilitiesList.js";
 import { tool$capabilitiesRequest } from "./tools/capabilitiesRequest.js";
 import { tool$cardIssuingCreateAuthorization } from "./tools/cardIssuingCreateAuthorization.js";
 import { tool$cardIssuingCreateClearing } from "./tools/cardIssuingCreateClearing.js";
+import { tool$cardIssuingCreateIncremental } from "./tools/cardIssuingCreateIncremental.js";
 import { tool$cardIssuingCreateReversal } from "./tools/cardIssuingCreateReversal.js";
 import { tool$cardIssuingGet } from "./tools/cardIssuingGet.js";
 import { tool$cardIssuingGetFull } from "./tools/cardIssuingGetFull.js";
@@ -129,11 +130,15 @@ import { tool$issuingTransactionsGet } from "./tools/issuingTransactionsGet.js";
 import { tool$issuingTransactionsGetActivity } from "./tools/issuingTransactionsGetActivity.js";
 import { tool$issuingTransactionsGetAuthorization } from "./tools/issuingTransactionsGetAuthorization.js";
 import { tool$issuingTransactionsGetRTAConfig } from "./tools/issuingTransactionsGetRTAConfig.js";
+import { tool$issuingTransactionsGetRTAMessage } from "./tools/issuingTransactionsGetRTAMessage.js";
 import { tool$issuingTransactionsList } from "./tools/issuingTransactionsList.js";
 import { tool$issuingTransactionsListActivity } from "./tools/issuingTransactionsListActivity.js";
 import { tool$issuingTransactionsListAuthorizationEvents } from "./tools/issuingTransactionsListAuthorizationEvents.js";
 import { tool$issuingTransactionsListAuthorizations } from "./tools/issuingTransactionsListAuthorizations.js";
+import { tool$issuingTransactionsListRTADeliveryStates } from "./tools/issuingTransactionsListRTADeliveryStates.js";
+import { tool$issuingTransactionsListRTAMessages } from "./tools/issuingTransactionsListRTAMessages.js";
 import { tool$issuingTransactionsListRTASigningSecrets } from "./tools/issuingTransactionsListRTASigningSecrets.js";
+import { tool$issuingTransactionsReplayRTAMessages } from "./tools/issuingTransactionsReplayRTAMessages.js";
 import { tool$issuingTransactionsRetireRTASigningSecret } from "./tools/issuingTransactionsRetireRTASigningSecret.js";
 import { tool$issuingTransactionsUpdateRTAConfig } from "./tools/issuingTransactionsUpdateRTAConfig.js";
 import { tool$onboardingCreateInvite } from "./tools/onboardingCreateInvite.js";
@@ -185,6 +190,7 @@ import { tool$sweepsGetConfig } from "./tools/sweepsGetConfig.js";
 import { tool$sweepsList } from "./tools/sweepsList.js";
 import { tool$sweepsListConfigs } from "./tools/sweepsListConfigs.js";
 import { tool$sweepsUpdateConfig } from "./tools/sweepsUpdateConfig.js";
+import { tool$terminalApplicationsAddSigningDigests } from "./tools/terminalApplicationsAddSigningDigests.js";
 import { tool$terminalApplicationsCreate } from "./tools/terminalApplicationsCreate.js";
 import { tool$terminalApplicationsCreateVersion } from "./tools/terminalApplicationsCreateVersion.js";
 import { tool$terminalApplicationsDelete } from "./tools/terminalApplicationsDelete.js";
@@ -240,7 +246,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "Moov",
-    version: "0.0.0-dev.40",
+    version: "0.0.0-dev.41",
   });
 
   const client = new MoovCore({
@@ -452,6 +458,7 @@ export function createMCPServer(deps: {
   tool(tool$cardIssuingListMerchantCategories);
   tool(tool$cardIssuingCreateAuthorization);
   tool(tool$cardIssuingCreateClearing);
+  tool(tool$cardIssuingCreateIncremental);
   tool(tool$cardIssuingCreateReversal);
   tool(tool$cardIssuingRequest);
   tool(tool$cardIssuingList);
@@ -461,6 +468,10 @@ export function createMCPServer(deps: {
   tool(tool$issuingTransactionsCreateRTAConfig);
   tool(tool$issuingTransactionsGetRTAConfig);
   tool(tool$issuingTransactionsUpdateRTAConfig);
+  tool(tool$issuingTransactionsListRTADeliveryStates);
+  tool(tool$issuingTransactionsListRTAMessages);
+  tool(tool$issuingTransactionsGetRTAMessage);
+  tool(tool$issuingTransactionsReplayRTAMessages);
   tool(tool$issuingTransactionsCreateRTASigningSecret);
   tool(tool$issuingTransactionsListRTASigningSecrets);
   tool(tool$issuingTransactionsRetireRTASigningSecret);
@@ -484,6 +495,7 @@ export function createMCPServer(deps: {
   tool(tool$terminalApplicationsList);
   tool(tool$terminalApplicationsGet);
   tool(tool$terminalApplicationsDelete);
+  tool(tool$terminalApplicationsAddSigningDigests);
   tool(tool$terminalApplicationsCreateVersion);
   tool(tool$depositViewCreate);
 

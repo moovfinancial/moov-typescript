@@ -18,7 +18,7 @@ let value: CreateRTASigningSecretResponse = {
   result: {
     signingSecretID: "<id>",
     status: "secondary",
-    createdOn: new Date("2024-08-12T14:29:51.191Z"),
+    createdOn: new Date("2025-08-13T09:34:45.177Z"),
     secret: "<value>",
   },
 };

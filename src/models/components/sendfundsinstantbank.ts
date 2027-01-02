@@ -14,7 +14,13 @@ import {
   EstimatedActivity$outboundSchema,
 } from "./estimatedactivity.js";
 
+/**
+ * Underwriting data for the `send-funds.instant-bank` capability.
+ */
 export type SendFundsInstantBank = {
+  /**
+   * Estimated transaction activity for sending funds through instant bank payments.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

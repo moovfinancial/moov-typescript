@@ -13,6 +13,12 @@ import {
   SimulationIssuingMerchantData$Outbound,
   SimulationIssuingMerchantData$outboundSchema,
 } from "./simulationissuingmerchantdata.js";
+import {
+  SimulationVerificationData,
+  SimulationVerificationData$inboundSchema,
+  SimulationVerificationData$Outbound,
+  SimulationVerificationData$outboundSchema,
+} from "./simulationverificationdata.js";
 
 export type CreateAuthorizationSimulation = {
   issuedCardID: string;
@@ -21,6 +27,21 @@ export type CreateAuthorizationSimulation = {
    */
   amount: string;
   merchantData?: SimulationIssuingMerchantData | undefined;
+  /**
+   * Address verification (AVS) data that the merchant sends with the authorization.
+   *
+   * @remarks
+   *
+   * When provided, at least one of `address` or `postalCode` must be set.
+   *
+   * Moov compares this data with the card's billing address, the account's address,
+   * and the authorized user's address if there is one.
+   *
+   * The result is in `avsResult` on the corresponding authorization and its activity record.
+   *
+   * To get a match, send values that match one of those addresses. You cannot request a specific result directly.
+   */
+  verificationData?: SimulationVerificationData | undefined;
 };
 
 /** @internal */
@@ -33,6 +54,7 @@ export const CreateAuthorizationSimulation$inboundSchema: z.ZodType<
     issuedCardID: types.string(),
     amount: types.string(),
     merchantData: types.optional(SimulationIssuingMerchantData$inboundSchema),
+    verificationData: types.optional(SimulationVerificationData$inboundSchema),
   })
 );
 /** @internal */
@@ -40,6 +62,7 @@ export type CreateAuthorizationSimulation$Outbound = {
   issuedCardID: string;
   amount: string;
   merchantData?: SimulationIssuingMerchantData$Outbound | undefined;
+  verificationData?: SimulationVerificationData$Outbound | undefined;
 };
 
 /** @internal */
@@ -52,6 +75,7 @@ export const CreateAuthorizationSimulation$outboundSchema: z.ZodType<
     issuedCardID: z.string(),
     amount: z.string(),
     merchantData: SimulationIssuingMerchantData$outboundSchema.optional(),
+    verificationData: SimulationVerificationData$outboundSchema.optional(),
   })
 );
 

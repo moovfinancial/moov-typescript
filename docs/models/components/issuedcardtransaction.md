@@ -10,7 +10,7 @@ let value: IssuedCardTransaction = {
   issuedCardID: "<id>",
   fundingWalletID: "<id>",
   amount: "-14.89",
-  authorizedOn: new Date("2025-05-05T02:33:49.501Z"),
+  authorizedOn: new Date("2026-05-05T15:49:53.343Z"),
   merchantData: {
     networkID: "111111111111111",
     name: "Whole Body Fitness",
@@ -20,7 +20,7 @@ let value: IssuedCardTransaction = {
     state: "CA",
     mcc: "7298",
   },
-  createdOn: new Date("2024-05-23T02:42:03.351Z"),
+  createdOn: new Date("2025-05-23T23:34:01.487Z"),
 };
 ```
 

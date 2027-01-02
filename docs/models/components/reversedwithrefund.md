@@ -8,8 +8,8 @@ import { ReversedWithRefund } from "@moovio/sdk/models/components";
 let value: ReversedWithRefund = {
   refund: {
     refundID: "<id>",
-    createdOn: new Date("2024-03-29T04:09:57.414Z"),
-    updatedOn: new Date("2025-03-05T10:28:51.213Z"),
+    createdOn: new Date("2025-03-30T02:14:06.504Z"),
+    updatedOn: new Date("2026-03-06T01:04:37.808Z"),
     status: "created",
     amount: {
       currency: "USD",

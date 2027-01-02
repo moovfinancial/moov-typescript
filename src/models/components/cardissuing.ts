@@ -22,6 +22,9 @@ import {
  * Issued cards are funded from the account's card-issuing wallet before they can be spent, so estimated activity is the only data collected.
  */
 export type CardIssuing = {
+  /**
+   * Estimated transaction activity for spending on issued cards.
+   */
   estimatedActivity?: EstimatedActivity | undefined;
 };
 

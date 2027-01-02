@@ -8,11 +8,15 @@ import { issuingTransactionsGet } from "../funcs/issuingTransactionsGet.js";
 import { issuingTransactionsGetActivity } from "../funcs/issuingTransactionsGetActivity.js";
 import { issuingTransactionsGetAuthorization } from "../funcs/issuingTransactionsGetAuthorization.js";
 import { issuingTransactionsGetRTAConfig } from "../funcs/issuingTransactionsGetRTAConfig.js";
+import { issuingTransactionsGetRTAMessage } from "../funcs/issuingTransactionsGetRTAMessage.js";
 import { issuingTransactionsList } from "../funcs/issuingTransactionsList.js";
 import { issuingTransactionsListActivity } from "../funcs/issuingTransactionsListActivity.js";
 import { issuingTransactionsListAuthorizationEvents } from "../funcs/issuingTransactionsListAuthorizationEvents.js";
 import { issuingTransactionsListAuthorizations } from "../funcs/issuingTransactionsListAuthorizations.js";
+import { issuingTransactionsListRTADeliveryStates } from "../funcs/issuingTransactionsListRTADeliveryStates.js";
+import { issuingTransactionsListRTAMessages } from "../funcs/issuingTransactionsListRTAMessages.js";
 import { issuingTransactionsListRTASigningSecrets } from "../funcs/issuingTransactionsListRTASigningSecrets.js";
+import { issuingTransactionsReplayRTAMessages } from "../funcs/issuingTransactionsReplayRTAMessages.js";
 import { issuingTransactionsRetireRTASigningSecret } from "../funcs/issuingTransactionsRetireRTASigningSecret.js";
 import { issuingTransactionsUpdateRTAConfig } from "../funcs/issuingTransactionsUpdateRTAConfig.js";
 import { ClientSDK, RequestOptions } from "../lib/sdks.js";
@@ -65,6 +69,78 @@ export class IssuingTransactions extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.UpdateRTAConfigResponse> {
     return unwrapAsync(issuingTransactionsUpdateRTAConfig(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * List the delivery state of each of the account's endpoints. A delivery state shows whether Moov is sending messages to the endpoint or has paused after repeated failures.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async listRTADeliveryStates(
+    request: operations.ListRTADeliveryStatesRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ListRTADeliveryStatesResponse> {
+    return unwrapAsync(issuingTransactionsListRTADeliveryStates(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * List the account's real-time authorization (RTA) messages, oldest first, with their delivery status.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async listRTAMessages(
+    request: operations.ListRTAMessagesRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ListRTAMessagesResponse> {
+    return unwrapAsync(issuingTransactionsListRTAMessages(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Retrieve a real-time authorization (RTA) message with its delivery status.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async getRTAMessage(
+    request: operations.GetRTAMessageRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetRTAMessageResponse> {
+    return unwrapAsync(issuingTransactionsGetRTAMessage(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Replay real-time authorization (RTA) messages. Moov delivers them to the endpoint again with the same `messageID`.
+   *
+   * Moov may deliver a replayed message more than once, so use the `messageID` to ignore duplicates.
+   *
+   * Requires an existing configuration with `notificationsEnabled` set to `true`.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async replayRTAMessages(
+    request: operations.ReplayRTAMessagesRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ReplayRTAMessagesResponse> {
+    return unwrapAsync(issuingTransactionsReplayRTAMessages(
       this,
       request,
       options,

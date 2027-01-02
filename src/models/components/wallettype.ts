@@ -19,6 +19,7 @@ export const WalletType = {
   Default: "default",
   General: "general",
   CardIssuing: "card-issuing",
+  Fee: "fee",
 } as const;
 /**
  * Type of a wallet.

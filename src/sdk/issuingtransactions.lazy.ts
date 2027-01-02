@@ -67,6 +67,88 @@ const issuingTransactionsUpdateRTAConfig =
       ),
     )) as typeof import("../funcs/issuingTransactionsUpdateRTAConfig.js").issuingTransactionsUpdateRTAConfig;
 
+let issuingTransactionsListRTADeliveryStates$module:
+  | Promise<
+    typeof import("../funcs/issuingTransactionsListRTADeliveryStates.js")
+  >
+  | undefined;
+const issuingTransactionsListRTADeliveryStates =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsListRTADeliveryStates.js").issuingTransactionsListRTADeliveryStates
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsListRTADeliveryStates$module ??= import(
+        "../funcs/issuingTransactionsListRTADeliveryStates.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsListRTADeliveryStates$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsListRTADeliveryStates(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsListRTADeliveryStates.js").issuingTransactionsListRTADeliveryStates;
+
+let issuingTransactionsListRTAMessages$module:
+  | Promise<typeof import("../funcs/issuingTransactionsListRTAMessages.js")>
+  | undefined;
+const issuingTransactionsListRTAMessages =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsListRTAMessages.js").issuingTransactionsListRTAMessages
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsListRTAMessages$module ??= import(
+        "../funcs/issuingTransactionsListRTAMessages.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsListRTAMessages$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsListRTAMessages(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsListRTAMessages.js").issuingTransactionsListRTAMessages;
+
+let issuingTransactionsGetRTAMessage$module:
+  | Promise<typeof import("../funcs/issuingTransactionsGetRTAMessage.js")>
+  | undefined;
+const issuingTransactionsGetRTAMessage =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsGetRTAMessage.js").issuingTransactionsGetRTAMessage
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsGetRTAMessage$module ??= import(
+        "../funcs/issuingTransactionsGetRTAMessage.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsGetRTAMessage$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsGetRTAMessage(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsGetRTAMessage.js").issuingTransactionsGetRTAMessage;
+
+let issuingTransactionsReplayRTAMessages$module:
+  | Promise<typeof import("../funcs/issuingTransactionsReplayRTAMessages.js")>
+  | undefined;
+const issuingTransactionsReplayRTAMessages =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/issuingTransactionsReplayRTAMessages.js").issuingTransactionsReplayRTAMessages
+    >
+  ) =>
+    new APIPromise(
+      (issuingTransactionsReplayRTAMessages$module ??= import(
+        "../funcs/issuingTransactionsReplayRTAMessages.js"
+      ).catch((error: unknown) => {
+        issuingTransactionsReplayRTAMessages$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.issuingTransactionsReplayRTAMessages(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/issuingTransactionsReplayRTAMessages.js").issuingTransactionsReplayRTAMessages;
+
 let issuingTransactionsCreateRTASigningSecret$module:
   | Promise<
     typeof import("../funcs/issuingTransactionsCreateRTASigningSecret.js")
@@ -317,6 +399,78 @@ export class IssuingTransactions extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.UpdateRTAConfigResponse> {
     return unwrapAsync(issuingTransactionsUpdateRTAConfig(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * List the delivery state of each of the account's endpoints. A delivery state shows whether Moov is sending messages to the endpoint or has paused after repeated failures.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async listRTADeliveryStates(
+    request: operations.ListRTADeliveryStatesRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ListRTADeliveryStatesResponse> {
+    return unwrapAsync(issuingTransactionsListRTADeliveryStates(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * List the account's real-time authorization (RTA) messages, oldest first, with their delivery status.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async listRTAMessages(
+    request: operations.ListRTAMessagesRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ListRTAMessagesResponse> {
+    return unwrapAsync(issuingTransactionsListRTAMessages(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Retrieve a real-time authorization (RTA) message with its delivery status.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.read` scope.
+   */
+  async getRTAMessage(
+    request: operations.GetRTAMessageRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetRTAMessageResponse> {
+    return unwrapAsync(issuingTransactionsGetRTAMessage(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Replay real-time authorization (RTA) messages. Moov delivers them to the endpoint again with the same `messageID`.
+   *
+   * Moov may deliver a replayed message more than once, so use the `messageID` to ignore duplicates.
+   *
+   * Requires an existing configuration with `notificationsEnabled` set to `true`.
+   *
+   * To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+   * specify the `/accounts/{accountID}/issued-cards.write` scope.
+   */
+  async replayRTAMessages(
+    request: operations.ReplayRTAMessagesRequest,
+    options?: RequestOptions,
+  ): Promise<operations.ReplayRTAMessagesResponse> {
+    return unwrapAsync(issuingTransactionsReplayRTAMessages(
       this,
       request,
       options,

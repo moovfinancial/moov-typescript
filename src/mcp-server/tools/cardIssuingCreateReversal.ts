@@ -16,6 +16,11 @@ export const tool$cardIssuingCreateReversal: ToolDefinition<typeof args> = {
     `Create a simulated reversal for an authorization on an issued card in test mode. See our [test mode](https://docs.moov.io/guides/get-started/test-mode)
 guide for more information.
 
+To reverse part of the authorization, send an \`amount\`:
+- With an \`amount\` less than the authorized amount, the reversal is partial and the authorization stays \`pending\`.
+- If \`amount\` is omitted or equal to the authorized amount, the reversal is full and the status becomes \`canceled\`.
+- An amount greater than the authorized amount or less than or equal to zero returns an error.
+
 To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/) 
 you'll need to specify the \`/accounts/{accountID}/issued-cards.write\` scope.`,
   args,
